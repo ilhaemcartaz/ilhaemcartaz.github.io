@@ -3,7 +3,7 @@
 // O código de acesso nunca chega aqui: o navegador envia só uma chave derivada dele,
 // e o banco guarda apenas o resumo (SHA-256) dessa chave.
 // os endereços antigos continuam aceitos: quem está com a página velha aberta não perde marcações
-const ORIGENS = ['https://ilhaemcartaz.github.io', 'https://radarculturalfloripa.github.io', 'https://heberalvares.github.io'];
+const ORIGENS = ['https://ilhaemcartaz.com.br', 'https://ilhaemcartaz.github.io', 'https://radarculturalfloripa.github.io', 'https://heberalvares.github.io'];
 const MAX_ERROS = 10, JANELA = 15 * 60 * 1000, MAX_ITENS = 500, MAX_BYTES = 300000;
 const CONVITE_DIAS = 30;
 const DECISOES = ['', 'vou', 'talvez', 'nao', 'fui'];
