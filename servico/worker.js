@@ -1,11 +1,11 @@
 // Ilha em Cartaz: guarda as marcações e notas de cada perfil em um banco D1 (binding "DB").
-// Cada pessoa tem um perfil próprio. Criar perfil exige um convite, que só o dono gera.
+// Cada pessoa tem um perfil próprio. Criar perfil é aberto, com verificação contra robôs (Turnstile, segredo em TURNSTILE_SECRET) e limite por dia.
 // O código de acesso nunca chega aqui: o navegador envia só uma chave derivada dele,
 // e o banco guarda apenas o resumo (SHA-256) dessa chave.
 // os endereços antigos continuam aceitos: quem está com a página velha aberta não perde marcações
 const ORIGENS = ['https://ilhaemcartaz.com.br', 'https://ilhaemcartaz.github.io', 'https://radarculturalfloripa.github.io', 'https://heberalvares.github.io'];
 const MAX_ERROS = 10, JANELA = 15 * 60 * 1000, MAX_ITENS = 500, MAX_BYTES = 300000;
-const CONVITE_DIAS = 30;
+const DIA = 864e5, MAX_CADASTROS_IP = 10, MAX_CADASTROS = 300; // perfis novos em 24 horas: por conexão e no total
 const DECISOES = ['', 'vou', 'talvez', 'nao', 'fui'];
 
 const cab = { 'Vary': 'Origin', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
@@ -26,28 +26,57 @@ function limpa(x) {
 const nomeId = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/\s+/g, ' ');
 const publico = p => ({ id: p.id, nome: p.nome, dono: !!p.dono, ...('reserva' in p && { reserva: !!p.reserva }) });
 
-async function criar(env, h, c) {
+/* uma conexão IPv6 tem endereços quase infinitos: vale o começo, que é o mesmo para a casa toda */
+function conexao(ip) {
+  if (!ip.includes(':')) return ip;
+  const [a, b] = ip.toLowerCase().split('::'), e = a ? a.split(':') : [], d = b ? b.split(':') : [];
+  if (b !== undefined) while (e.length + d.length < 8) e.push('0');
+  return [...e, ...d].slice(0, 4).map(x => x.replace(/^0+(?=.)/, '')).join(':');
+}
+
+/* true: é uma pessoa; false: recusado; null: a verificação não respondeu. Sem o segredo configurado, ninguém cria perfil */
+async function pessoa(env, token, ip, origem) {
+  if (!env.TURNSTILE_SECRET) return null;
+  if (typeof token !== 'string' || !token || token.length > 2048) return false;
+  try {
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token, remoteip: ip }), signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return null;
+    const d = await r.json();
+    return d.success === true && d.action === 'criar-perfil' && d.hostname === new URL(origem).hostname;
+  } catch (e) {
+    console.error(e);
+    return null;
+  }
+}
+
+async function criar(env, h, c, { ip, ipTxt, origem }) {
   const nome = typeof c.nome === 'string' ? c.nome.normalize('NFC').trim().replace(/\s+/g, ' ') : '', nid = nomeId(nome);
   if (nome.length > 30 || !/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nid)) return json({ erro: 'nome_invalido' }, 400);
   /* repetir o mesmo pedido (internet caiu na volta) não dá erro */
   const ja = await env.DB.prepare('SELECT id, nome, dono FROM perfis WHERE acesso = ?1 AND nome_id = ?2').bind(h, nid).first();
   if (ja) return json({ perfil: publico(ja) });
-  const cv = await resumo('convite:' + (typeof c.convite === 'string' ? c.convite : '')), agora = Date.now();
-  const vale = await env.DB.prepare('SELECT 1 AS ok FROM convites_links WHERE resumo = ?1 AND ate > ?2').bind(cv, agora).first();
-  if (!vale) return null;
+  const agora = Date.now(), desde = agora - DIA;
+  const n = await env.DB.prepare('SELECT COUNT(*) AS todos, COALESCE(SUM(ip = ?1), 0) AS daqui FROM cadastros WHERE em > ?2').bind(ip, desde).first();
+  if (n.daqui >= MAX_CADASTROS_IP || n.todos >= MAX_CADASTROS) return json({ erro: 'limite' }, 429);
+  const ok = await pessoa(env, c.prova, ipTxt, origem);
+  if (ok === null) return json({ erro: 'verificacao' }, 503);
+  if (!ok) return null;
   if (await env.DB.prepare('SELECT 1 AS ok FROM perfis WHERE nome_id = ?').bind(nid).first()) return json({ erro: 'nome' }, 409);
   const id = crypto.randomUUID();
   try {
-    await env.DB.prepare('INSERT INTO perfis (id, nome, nome_id, acesso, dono, criado) SELECT ?1, ?2, ?3, ?4, 0, ?5 WHERE EXISTS (SELECT 1 FROM convites_links WHERE resumo = ?6 AND ate > ?7)').bind(id, nome, nid, h, new Date(agora).toISOString(), cv, agora).run();
+    /* o limite é conferido de novo ao gravar, para pedidos simultâneos não passarem dele */
+    await env.DB.batch([
+      env.DB.prepare('DELETE FROM cadastros WHERE em <= ?').bind(desde),
+      env.DB.prepare('INSERT INTO perfis (id, nome, nome_id, acesso, dono, criado) SELECT ?1, ?2, ?3, ?4, 0, ?5 WHERE (SELECT COUNT(*) FROM cadastros) < ?6 AND (SELECT COUNT(*) FROM cadastros WHERE ip = ?7) < ?8').bind(id, nome, nid, h, new Date(agora).toISOString(), MAX_CADASTROS, ip, MAX_CADASTROS_IP),
+      env.DB.prepare('INSERT INTO cadastros (ip, em) SELECT ?1, ?2 WHERE EXISTS (SELECT 1 FROM perfis WHERE id = ?3)').bind(ip, agora, id)
+    ]);
   } catch (e) {
     if (/UNIQUE/i.test(String(e))) return json({ erro: 'nome' }, 409);
     throw e;
   }
   const p = await env.DB.prepare('SELECT id, nome, dono FROM perfis WHERE id = ?').bind(id).first();
-  return p ? json({ perfil: publico(p) }) : null;
+  return p ? json({ perfil: publico(p) }) : json({ erro: 'limite' }, 429);
 }
-
-const sorteia = () => [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join('');
 
 /* quem está conectado troca o próprio código; os outros aparelhos dele precisam entrar de novo */
 async function trocar(env, p, c) {
@@ -85,22 +114,7 @@ async function redefinir(env, h, c) {
   return typeof c.reserva === 'string' ? usarReserva(env, h, nid, c.reserva) : null;
 }
 
-/* o dono cria quantos links quiser; cada um vale 30 dias, sem limite de pessoas, e não cancela os outros */
-async function convidar(env) {
-  const token = sorteia(), agora = Date.now(), ate = agora + CONVITE_DIAS * 864e5;
-  await env.DB.batch([
-    env.DB.prepare('DELETE FROM convites_links WHERE ate <= ?').bind(agora),
-    env.DB.prepare('INSERT INTO convites_links (resumo, ate) VALUES (?1, ?2)').bind(await resumo('convite:' + token), ate)
-  ]);
-  return json({ convite: token, ate: new Date(ate).toISOString() });
-}
-
-async function cancelarConvites(env) {
-  await env.DB.prepare('DELETE FROM convites_links').run();
-  return json({ cancelados: true });
-}
-
-/* a própria pessoa apaga tudo o que é dela; o nome confirma o pedido. O perfil do dono fica fora: sem ele ninguém convida */
+/* a própria pessoa apaga tudo o que é dela; o nome confirma o pedido. O perfil do dono, que administra o site, fica fora */
 async function excluir(env, p, c) {
   if (p.dono) return json({ erro: 'dono' }, 403);
   if (nomeId(typeof c.nome === 'string' ? c.nome : '') !== nomeId(p.nome)) return json({ erro: 'nome' }, 400);
@@ -130,20 +144,20 @@ export default {
   async fetch(req, env) {
     const origem = req.headers.get('Origin');
     if (!ORIGENS.includes(origem)) return json({ erro: 'origem' }, 403);
-    const r = await this.responder(req, env);
+    const r = await this.responder(req, env, origem);
     r.headers.set('Access-Control-Allow-Origin', origem);
     return r;
   },
-  async responder(req, env) {
+  async responder(req, env, origem) {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...cab, 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Max-Age': '86400' } });
     const rota = new URL(req.url).pathname;
-    if (req.method !== 'POST' || !['/criar', '/sync', '/convite', '/trocar', '/redefinir', '/reserva', '/excluir', '/cancelar-convites'].includes(rota)) return json({ erro: 'rota' }, 404);
+    if (req.method !== 'POST' || !['/criar', '/sync', '/trocar', '/redefinir', '/reserva', '/excluir'].includes(rota)) return json({ erro: 'rota' }, 404);
     try {
       const chave = /^Bearer ([0-9a-f]{64})$/.exec(req.headers.get('Authorization') || '')?.[1];
       if (!chave) return json({ erro: 'codigo' }, 401);
       if (+(req.headers.get('Content-Length') || 0) > MAX_BYTES) return json({ erro: 'tamanho' }, 413);
 
-      const ip = await resumo('radar:' + (req.headers.get('CF-Connecting-IP') || '')), agora = Date.now();
+      const ipTxt = req.headers.get('CF-Connecting-IP') || '', ip = await resumo('radar:' + conexao(ipTxt)), agora = Date.now();
       const t = await env.DB.prepare('SELECT erros, desde FROM tentativas WHERE ip = ?').bind(ip).first();
       if (t && t.erros >= MAX_ERROS && agora - t.desde < JANELA) return json({ erro: 'espera' }, 429);
       const falhou = async erro => {
@@ -154,19 +168,17 @@ export default {
       const h = await resumo(chave), txt = await req.text();
       if (txt.length > MAX_BYTES) return json({ erro: 'tamanho' }, 413);
       const c = JSON.parse(txt || '{}') || {};
-      if (rota === '/criar') return await criar(env, h, c) || await falhou('convite');
+      if (rota === '/criar') return await criar(env, h, c, { ip, ipTxt, origem }) || await falhou('robo');
       if (rota === '/redefinir') return await redefinir(env, h, c) || await falhou('reserva');
 
       const p = await env.DB.prepare('SELECT id, nome, dono, EXISTS (SELECT 1 FROM reservas r WHERE r.perfil = perfis.id) AS reserva FROM perfis WHERE acesso = ?').bind(h).first();
       if (!p) return await falhou('codigo');
       if (t) await env.DB.prepare('DELETE FROM tentativas WHERE ip = ?').bind(ip).run();
-      /* registro de erros não fica guardado: some depois de um dia */
-      await env.DB.prepare('DELETE FROM tentativas WHERE desde < ?').bind(agora - 864e5).run();
+      /* registros de erros e de cadastros não ficam guardados: somem depois de um dia */
+      await env.DB.batch([env.DB.prepare('DELETE FROM tentativas WHERE desde < ?').bind(agora - DIA), env.DB.prepare('DELETE FROM cadastros WHERE em <= ?').bind(agora - DIA)]);
       if (rota === '/excluir') return await excluir(env, p, c);
       if (rota === '/trocar') return await trocar(env, p, c);
       if (rota === '/reserva') return await reservar(env, p);
-      if (rota === '/convite') return p.dono ? await convidar(env) : json({ erro: 'dono' }, 403);
-      if (rota === '/cancelar-convites') return p.dono ? await cancelarConvites(env) : json({ erro: 'dono' }, 403);
       return await sincronizar(env, p, c);
     } catch (e) {
       console.error(e);
