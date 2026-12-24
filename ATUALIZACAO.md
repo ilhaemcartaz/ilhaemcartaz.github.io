@@ -1,5 +1,7 @@
 # Como atualizar os eventos do Ilha em Cartaz
 
+Endereço do site: **https://ilhaemcartaz.com.br/** (dados em https://ilhaemcartaz.com.br/events.json). O endereço antigo, ilhaemcartaz.github.io, só redireciona: confira a publicação sempre no novo.
+
 Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, se necessário, `img/`. Nunca altere `index.html`, `servico/` ou `ferramentas/`.
 
 ## O que entra

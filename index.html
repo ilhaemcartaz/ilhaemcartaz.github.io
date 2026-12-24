@@ -667,7 +667,7 @@ nav.w{padding-top:18px}
 #exDlg [hidden]{display:none}
 #syDlg,#cvDlg,#rvDlg,#exDlg,#pvDlg{width:min(440px,calc(100vw - 32px));max-width:none;padding:0;border:0;border-radius:22px;background:var(--sheet);color:var(--ink)}#syDlg::backdrop,#cvDlg::backdrop,#rvDlg::backdrop,#exDlg::backdrop,#pvDlg::backdrop{background:rgba(14,38,46,.45)}
 #pvDlg{width:min(600px,calc(100vw - 32px))}.pv h3{margin:22px 0 6px;font:700 17px/1.3 var(--head)}.pv h2:focus{outline:none}.pv a{color:var(--act);font-weight:600;text-underline-offset:4px}.evd.pv{padding-top:0}.pv .top{position:sticky;top:0;z-index:2;margin:0 0 4px;padding:18px 0 12px;background:var(--sheet)}.pv p{margin-bottom:10px;overflow-wrap:anywhere}.syf .btn.perigo{border-color:#a3321c;background:#a3321c;color:#fff}
-.evd.syf{display:block;padding:26px}.syf .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px}.syf h2{margin:0;font:800 24px/1.1 var(--head);letter-spacing:-.03em}
+.evd.syf{display:block;padding:26px}.syf .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px}.syf h2:focus{outline:none}.syf h2{margin:0;font:800 24px/1.1 var(--head);letter-spacing:-.03em}
 .syf p{margin:0 0 16px;color:var(--soft);font-size:15px;line-height:1.5}
 .syf label{display:block;margin:0 0 6px;font-weight:700;font-size:14px}
 .syf input:not([type=checkbox]){width:100%;box-sizing:border-box;height:48px;margin:0 0 14px;padding:0 14px;border:1px solid var(--line2);border-radius:12px;background:var(--sheet);color:var(--ink);font:500 16px/1 var(--head)}
@@ -675,8 +675,11 @@ nav.w{padding-top:18px}
 .syaj{padding:14px 16px 2px;border-radius:12px;background:light-dark(#fdeedd,#1d434e)}.rvu{min-height:32px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.syf .syaj p{margin:0 0 12px;font-size:14px;color:var(--ink)}
 .syf .syv{display:flex;align-items:center;gap:10px;min-height:44px;margin:0;font-weight:500}.syv input{width:20px;height:20px;margin:0;accent-color:var(--act)}
 .syf .sye{margin:0 0 10px;min-height:22px;color:light-dark(#a3321c,#ffb8a6);font-weight:600;font-size:14px}
-.syf .btn.pri{width:100%;justify-content:center}
-.syf .syn{margin:6px 0 10px;font-size:13.5px}.sytroca{display:block;width:100%;min-height:44px;margin-top:6px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.sytroca[hidden]{display:none}
+.syabas{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 16px;padding:4px;border-radius:14px;background:light-dark(#f6ece5,#1d434e)}.syabas[hidden],.syben[hidden]{display:none}
+.syabas button{min-height:44px;padding:0 8px;border:0;border-radius:11px;background:none;color:var(--ink);font:600 14.5px/1.2 var(--head);cursor:pointer}.syabas button[aria-pressed=true]{background:var(--act);color:light-dark(#fff,#132f39)}
+.syben{list-style:none;margin:0 0 16px;padding:14px 16px;border-radius:12px;background:light-dark(#fdeedd,#1d434e);color:var(--ink);font-size:14.5px;line-height:1.45}.syben li{display:flex;gap:10px;align-items:flex-start}.syben li+li{margin-top:8px}.syben .ic{flex:none;width:18px;height:18px;margin-top:1px;color:var(--act)}
+#syBot:not(:empty){margin:4px 0 8px}.syf .btn.pri{width:100%;justify-content:center}
+.syf .syn{margin:14px 0 0;font-size:13.5px}.sytroca{display:block;width:100%;min-height:44px;margin-top:6px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.sytroca[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.rot,.rw{transition:none}}
 /* ---------- grade ---------- */
 .gs+.gs{margin-top:72px}
@@ -851,7 +854,6 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  </div>
  <h2 class="sr">Eventos</h2>
  <div class="sybar" id="rvBar" hidden><span>Crie uma chave reserva para não perder o acesso se esquecer o código.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
- <div class="sybar" id="syBar" hidden><span >Você recebeu um convite. Com um perfil, suas marcações aparecem no celular e no computador.</span><button type="button" class="btn" id="syOpen">Criar meu perfil</button></div>
  <div id="out" class="grid" tabindex="-1"></div>
 </main>
 <section id="depois" class="depois" aria-labelledby="dpT" hidden></section>
@@ -865,18 +867,21 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </div></dialog>
 <dialog id="syDlg" aria-labelledby="syTitle"><form class="evd syf" id="syForm" novalidate>
  <div class="top"><h2 id="syTitle">Entrar no meu perfil</h2><button type="button" class="xbtn" id="syClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+ <div class="syabas" id="syAbas" role="group" aria-label="Perfil"><button type="button" id="syAbaC">Criar perfil</button><button type="button" id="syAbaE">Já tenho perfil</button></div>
  <p id="syTxt"></p>
+ <ul class="syben" id="syBen"><li><svg class="ic" aria-hidden="true"><use href="#i-bm"/></svg><span>Salve o que você quer ver</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><span>Abra no celular e no computador</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Troque de aparelho sem perder nada</span></li></ul>
  <div id="syNomeBox"><label for="syNome">Nome</label><input id="syNome" type="text" maxlength="30" autocomplete="username" autocapitalize="words" spellcheck="false" aria-describedby="syErr"></div>
  <div id="syResBox" hidden><label for="syRes">Chave reserva</label><input id="syRes" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="syErr"></div>
- <label for="syCod" id="syCodL">Código</label><p class="syd" id="syDica" hidden>Funciona como uma senha: protege seu perfil e abre suas marcações em outros aparelhos. Use pelo menos 10 caracteres.</p><input id="syCod" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="syDica syErr">
+ <label for="syCod" id="syCodL">Código</label><p class="syd" id="syDica" hidden>É a sua senha para entrar em outros aparelhos. Use pelo menos 10 caracteres.</p><input id="syCod" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="syDica syErr">
  <div id="syRep" hidden><label for="syCod2">Repita o código</label><input id="syCod2" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"></div>
  <label class="syv"><input type="checkbox" id="syVer"> Mostrar código</label>
- <p class="syn" id="syNota" hidden>No próximo passo, você recebe uma chave reserva para o caso de esquecer o código. As outras pessoas não veem suas marcações e notas, mas quem administra a agenda tem acesso ao banco de dados. <button type="button" class="rvu" id="syPriv">Ver privacidade</button></p>
+ <div id="syBot" hidden></div>
  <p class="sye" id="syErr" aria-live="polite"></p>
  <button type="submit" class="btn pri" id="syOk">Entrar</button>
+ <p class="syn" id="syNota" hidden>As outras pessoas não veem suas marcações e notas, mas quem administra a agenda tem acesso ao banco de dados. <button type="button" class="rvu" id="syPriv">Ver privacidade</button></p>
  <button type="button" class="sytroca" id="syEsq" aria-expanded="false" aria-controls="syAjuda">Esqueci meu código</button>
- <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Ainda está conectado em outro aparelho?</b> Abra o site nele, clique no seu nome, no topo, e escolha “Trocar meu código”.</p><p><b>Nenhum dos dois?</b> Não dá para recuperar o acesso. Você pode criar outro perfil, com outro nome, usando um link de convite.</p></div>
- <button type="button" class="sytroca" id="syTroca"></button>
+ <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Ainda está conectado em outro aparelho?</b> Abra o site nele, clique no seu nome, no topo, e escolha “Trocar meu código”.</p><p><b>Nenhum dos dois?</b> Não dá para recuperar o acesso. Você pode criar outro perfil, com outro nome, em “Criar perfil”.</p></div>
+ <button type="button" class="sytroca" id="syTroca">Voltar</button>
 </form></dialog>
 <dialog id="rvDlg" aria-labelledby="rvTitle"><div class="evd syf">
  <div class="top"><h2 id="rvTitle">Chave reserva</h2><button type="button" class="xbtn" id="rvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -888,11 +893,9 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </div></dialog>
 <dialog id="cvDlg" aria-labelledby="cvTitle"><div class="evd syf">
  <div class="top"><h2 id="cvTitle">Convidar amigos</h2><button type="button" class="xbtn" id="cvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p id="cvTxt"></p>
- <div id="cvBox" hidden><label for="cvLink" >Link de convite</label><input id="cvLink" type="text" readonly></div>
- <p class="sye" id="cvErr" aria-live="polite"></p>
- <button type="button" class="btn pri" id="cvOk">Criar link de convite</button>
- <button type="button" class="sytroca" id="cvCanc">Cancelar os links já enviados</button>
+ <p>Quem abrir o link vê a agenda na hora. Só cria um perfil quem quiser. As outras pessoas não veem suas marcações.</p>
+ <label for="cvLink">Link da agenda</label><input id="cvLink" type="text" readonly>
+ <button type="button" class="btn pri" id="cvOk">Copiar link</button>
 </div></dialog>
 <dialog id="exDlg" aria-labelledby="exTitle"><form class="evd syf" id="exForm" novalidate>
  <div class="top"><h2 id="exTitle">Excluir meu perfil</h2><button type="button" class="xbtn" id="exClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -912,13 +915,15 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <h3>Com perfil</h3>
  <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações, suas notas e até quando você viu as novidades. O código e a chave reserva ficam embaralhados: não dá para ler nenhum dos dois.</p>
  <p>Se alguém erra o código, guardamos por cerca de um dia um registro embaralhado do endereço de internet, para barrar tentativas repetidas.</p>
+ <p>Quando alguém cria um perfil, guardamos o mesmo tipo de registro por cerca de um dia, para limitar cadastros em massa. Nessa hora, a Cloudflare também confere se é uma pessoa, com uma ferramenta chamada Turnstile, que analisa dados do navegador e do aparelho. Quem não cria perfil não passa por essa verificação.</p>
  <h3>Quem tem acesso</h3>
  <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados, então não escreva nada íntimo nas notas.</p>
  <p>Os dados dos perfis ficam na Cloudflare, e a página, no GitHub. As letras vêm do Google. Essas empresas recebem seu endereço de internet quando você abre o site e podem guardar dados fora do Brasil. O Claude, da Anthropic, ajuda a cuidar da agenda e lê o nome e o horário dos cadastros novos.</p>
  <h3>Como excluir</h3>
- <p>Clique no seu nome, no topo, e em “Excluir meu perfil”. O perfil some na hora. Cópias de segurança automáticas podem durar até 30 dias. Em outros aparelhos seus, limpe também os dados do site. Só o perfil que administra o site não pode ser excluído, porque é ele que cria os convites.</p>
+ <p>Clique no seu nome, no topo, e em “Excluir meu perfil”. O perfil some na hora. Cópias de segurança automáticas podem durar até 30 dias. Em outros aparelhos seus, limpe também os dados do site. Só o perfil que administra o site não pode ser excluído por ali.</p>
  <h3>Responsável e contato</h3>
  <p>Responsável: Heber Alvares. Para ver, corrigir ou excluir seus dados, ou falar sobre alguma informação da agenda, escreva para <a href="mailto:heber.alvares@gmail.com">heber.alvares@gmail.com</a>.</p>
+ <p>Se você escrever ou comentar no nosso Instagram, a mensagem fica no Instagram e segue as regras de privacidade de lá. Usamos só para responder e corrigir a agenda. Para assuntos sobre seus dados, prefira o e-mail.</p>
  <p class="syd">Atualizado em 23/12/2026.</p>
 </div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -1498,7 +1503,7 @@ function patchItem(id,p){items[id]={...(items[id]||{}),...p,updatedAt:new Date()
 const API='https://radar-cultural-api.heber-alvares.workers.dev';
 let chave=null,pend=new Set(),syT,syOn=false,syDe=false;
 const pendSet=()=>{try{localStorage.setItem('radar-pend',JSON.stringify([...pend]))}catch{}};
-let perfil=null,convite='';
+let perfil=null;
 const NADA='marcações salvas só neste navegador';
 const guarda=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}};
 const le=k=>{try{return localStorage.getItem(k)}catch{return null}};
@@ -1518,10 +1523,9 @@ async function api(rota,k,corpo){
   return d;
 }
 function syUI(){
-  $('syBar').hidden=!API||mode!=='local'||!convite;
   $('rvBar').hidden=mode!=='sync'||!perfil||perfil.reserva!==false||le('radar-sem-reserva')===perfil.id;
   const nm=perfil?perfil.nome:'Meu perfil';
-  $('pf').innerHTML=!API?'':mode==='local'?'<button type="button" class="pfb entra" id="pfEntrar">Entrar</button>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden>${perfil&&perfil.dono?'<button type="button" id="syConv">Convidar amigos</button>':''}<button type="button" id="syCodT">Trocar meu código</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
+  $('pf').innerHTML=!API?'':mode==='local'?'<button type="button" class="pfb entra" id="pfEntrar">Entrar</button>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar meu código</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
 }
 function setPerfil(p){if(!p)return;if(perfil&&perfil.id===p.id)p={...perfil,...p};const t=JSON.stringify(p),mudou=t!==JSON.stringify(perfil);perfil=p;guarda('radar-perfil',t);if(mudou)syUI()}
 function syncJa(ms=500){clearTimeout(syT);syT=setTimeout(sincronizar,ms)}
@@ -1570,42 +1574,69 @@ async function sair(){
   toast('Aparelho desconectado. Suas marcações continuam salvas no seu perfil.');
 }
 function limparLocal(){items={};meta=structuredClone(DEFAULT_META);lote=null;lsSet();guarda('radar-perfil',null)}
+/* verificação contra robôs (Cloudflare Turnstile): só carrega para quem vai criar um perfil, e só aparece se precisar de um clique */
+const TURNSTILE='0x4AAAAAAG--JQKLSCp7c4GR';
+let botLib=null,botId=null,botTok='',botEsp=null;
+const botFim=t=>{botTok=t;if(t!==''&&botEsp){botEsp(t);botEsp=null}};
+function botLiga(){
+  $('syBot').hidden=false;
+  botLib??=new Promise((ok,ruim)=>{const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';s.onload=ok;s.onerror=()=>{s.remove();botLib=null;ruim()};document.head.append(s)});
+  botLib.then(()=>{
+    if(syM!=='criar'||!$('syDlg').open||botId!==null)return;
+    botId=turnstile.render('#syBot',{sitekey:TURNSTILE,action:'criar-perfil',language:'pt-br',theme:document.documentElement.dataset.theme||'auto',size:$('syBot').clientWidth<300?'compact':'flexible',appearance:'interaction-only','response-field':false,
+      callback:botFim,'expired-callback':()=>botFim(''),'error-callback':()=>{botFim(null);return true},
+      'before-interactive-callback':()=>{$('syErr').textContent='Marque a caixa acima para confirmar que você é uma pessoa.'},'after-interactive-callback':()=>{$('syErr').textContent=''}});
+  }).catch(()=>botFim(null));
+}
+function botDesliga(){if(botId!==null)turnstile.remove(botId);botId=null;botFim(null);botTok='';$('syBot').hidden=true}
+/* cada verificação vale para uma tentativa só */
+function botNova(){if(botId!==null){botTok='';turnstile.reset(botId)}else if($('syDlg').open){botTok='';botLiga()}}
+async function botProva(){
+  if(botTok===null)botNova(); /* a anterior falhou: tenta de novo antes de avisar */
+  const t=botTok===''?await new Promise(ok=>{botEsp=ok;setTimeout(()=>{if(botEsp===ok){botEsp=null;ok(null)}},60000)}):botTok;
+  if(!t)throw Object.assign(new Error('verificacao'),{cod:'verificacao'});
+  return t;
+}
 /* usos da mesma janela: entrar, criar, trocar (já conectado), e reserva (pela chave) */
 const MODOS={
   entrar:{t:'Entrar no meu perfil',ok:'Entrar',vai:'Entrando...'},
-  criar:{t:'Criar meu perfil',ok:'Criar perfil',vai:'Criando...'},
+  criar:{t:'Crie seu perfil',ok:'Criar perfil',vai:'Criando...'},
   trocar:{t:'Trocar meu código',ok:'Salvar código novo',vai:'Salvando...'},
   reserva:{t:'Usar chave reserva',ok:'Salvar e entrar',vai:'Salvando...'}
 };
 let syM='entrar';
 function syModo(m){
   syM=m;const novo=m!=='entrar',semNome=m==='trocar';
-  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=$('syDica').hidden=!novo;$('syNota').hidden=m!=='criar';$('syErr').textContent='';
+  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=!novo||m==='criar';$('syDica').hidden=!novo;$('syAbas').hidden=m!=='criar'&&m!=='entrar';$('syBen').hidden=m!=='criar';$('syAbaC').setAttribute('aria-pressed',m==='criar');$('syAbaE').setAttribute('aria-pressed',m==='entrar');$('syNota').hidden=m!=='criar';$('syErr').textContent='';
   $('syTitle').textContent=MODOS[m].t;$('syOk').textContent=MODOS[m].ok;
   $('syCodL').textContent=semNome||m==='reserva'?'Código novo':'Código';
-  $('syTxt').textContent=m==='criar'?'Escolha um nome e um código. Você vai usar os dois no celular e no computador.':
+  $('syTxt').textContent=m==='criar'?'É grátis e fica pronto na hora. Não pedimos e-mail nem telefone.':
     m==='reserva'?'Digite seu nome, a chave que você guardou e um código novo. Suas marcações continuam salvas.':
     m==='trocar'?'Seus outros aparelhos vão pedir o código novo. Suas marcações continuam salvas.':
-    convite?'Use o nome e o código que você criou.':'Use o nome e o código que você criou. Ainda não tem perfil? Peça um link de convite a quem te enviou o site.';
+    'Use o nome e o código que você criou.';
   $('syCod').autocomplete=novo?'new-password':'current-password';
   $('syEsq').hidden=novo;$('syEsq').setAttribute('aria-expanded','false');$('syAjuda').hidden=true;
-  $('syTroca').hidden=semNome||(!convite&&m!=='reserva');$('syTroca').textContent=m==='criar'?'Já tenho perfil':m==='reserva'?'Voltar':'Criar um perfil novo';
+  m==='criar'?botLiga():botDesliga();
+  $('syTroca').hidden=m!=='reserva';
 }
 const syFoco=()=>$($('syNomeBox').hidden?'syCod':'syNome').focus();
 function syAbrir(m){
   $('syForm').reset();$('syCod').type=$('syCod2').type='password';syModo(m);
   if(m==='trocar')$('syNome').value=perfil?.nome||'';
-  if(!$('syDlg').open)$('syDlg').showModal();syFoco();
+  if(!$('syDlg').open)$('syDlg').showModal();
+  /* no celular, o teclado cobriria a explicação de quem vai criar */
+  if(m==='criar'&&mqCoarse.matches){$('syTitle').tabIndex=-1;$('syTitle').focus()}else syFoco();
 }
-$('syOpen').addEventListener('click',()=>syAbrir('criar'));
-$('syTroca').addEventListener('click',()=>{syModo(syM==='entrar'?'criar':'entrar');syFoco()});
+$('syTroca').addEventListener('click',()=>{syModo('entrar');syFoco()});
+$('syAbaC').addEventListener('click',()=>{if(syM!=='criar')syModo('criar')});$('syAbaE').addEventListener('click',()=>{if(syM!=='entrar')syModo('entrar')});
 $('syUsa').addEventListener('click',()=>{syModo('reserva');$($('syNome').value.trim()?'syRes':'syNome').focus()});
 $('syEsq').addEventListener('click',()=>{const a=$('syAjuda').hidden;$('syAjuda').hidden=!a;$('syEsq').setAttribute('aria-expanded',a);if(a)$('syAjuda').scrollIntoView({block:'nearest'})});
 $('syClose').addEventListener('click',()=>$('syDlg').close());
+$('syDlg').addEventListener('close',botDesliga);
 function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre}
 $('pf').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.id==='pfEntrar')syAbrir(convite?'criar':'entrar');
+  if(b.id==='pfEntrar')syAbrir('criar');
   else if(b.id==='pfBtn')pfMenu($('pfMenu').hidden);
   else{pfMenu(false);$('pfBtn').focus();if(b.id==='sySair')sair();else if(b.id==='syCodT')syAbrir('trocar');else if(b.id==='syRsv')rvAbrir();else if(b.id==='syExc')exAbrir();else cvAbrir()}
 });
@@ -1620,9 +1651,9 @@ $('syForm').addEventListener('submit',async e=>{
   if(!/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nomeId(nome)))return er('Digite um nome de 2 a 30 letras ou números.','syNome');
   if(m==='reserva'&&$('syRes').value.replace(/[^a-z0-9]/gi,'').length!==20)return er('A chave reserva tem 20 letras e números. Confira se está completa.','syRes');
   if(c.length<10)return er('O código precisa ter pelo menos 10 caracteres.','syCod');
-  if(novo&&$('syCod2').value.trim()!==c)return er('Os dois códigos não são iguais.','syCod2');
+  if(novo&&m!=='criar'&&$('syCod2').value.trim()!==c)return er('Os dois códigos não são iguais.','syCod2');
   if(ok.getAttribute('aria-busy')==='true')return;
-  ok.setAttribute('aria-busy','true');ok.textContent=MODOS[m].vai;
+  ok.setAttribute('aria-busy','true');ok.textContent=MODOS[m].vai;$('syErr').textContent='';
   try{
     const k=await derivar(nome,c);
     if(m==='trocar'){
@@ -1631,17 +1662,17 @@ $('syForm').addEventListener('submit',async e=>{
       chave=k;guarda('radar-chave',k);setPerfil(d.perfil);$('syDlg').close();syncJa(0);
       toast('Código trocado. Nos outros aparelhos, entre com o código novo.');return;
     }
-    const d=m==='criar'?await api('/criar',k,{nome,convite}):m==='reserva'?await api('/redefinir',k,{nome,reserva:$('syRes').value}):await api('/sync',k,{});
+    const d=m==='criar'?await api('/criar',k,{nome,prova:await botProva()}):m==='reserva'?await api('/redefinir',k,{nome,reserva:$('syRes').value}):await api('/sync',k,{});
     /* aparelho que era de outro perfil: não mistura as marcações */
     let antes=null;try{antes=JSON.parse(le('radar-perfil')||'null')}catch{}
     if(antes&&antes.id!==d.perfil.id)limparLocal();
-    guarda('radar-chave',k);guarda('radar-convite',null);convite='';
+    guarda('radar-chave',k);guarda('radar-convite',null);
     $('syDlg').close();setPerfil(d.perfil);await ligar(k,true);render();
     if(novo){rvAbrir(m==='criar'?`Perfil criado, ${d.perfil.nome}! `:`Código novo salvo, ${d.perfil.nome}! `);return}
     toast(`Você entrou como ${d.perfil.nome}.`);
   }catch(err){
-    er({codigo:m==='trocar'?'Este aparelho não está mais conectado. Entre de novo.':'Nome ou código incorreto.',reserva:'Nome ou chave reserva incorretos.',convite:'Este convite não vale mais. Peça um novo link.',nome:'Esse nome já está em uso. Escolha outro.',nome_invalido:'Esse nome não pode ser usado. Escolha outro.',espera:'Muitas tentativas. Espere 15 minutos.'}[err.cod]||'Não consegui conectar. Confira a internet e tente de novo.',err.cod==='nome'?'syNome':'');
-  }finally{ok.removeAttribute('aria-busy');ok.textContent=MODOS[syM].ok}
+    er({codigo:m==='trocar'?'Este aparelho não está mais conectado. Entre de novo.':'Nome ou código incorreto.',reserva:'Nome ou chave reserva incorretos.',robo:'Não consegui confirmar que você é uma pessoa. Tente de novo.',verificacao:'A verificação contra robôs não respondeu. Se você usa bloqueador de anúncios, pause para este site e tente de novo.',limite:'Muitos perfis foram criados hoje. Tente de novo amanhã. Enquanto isso, suas marcações ficam salvas neste navegador.',nome:'Esse nome já está em uso. Escolha outro.',nome_invalido:'Esse nome não pode ser usado. Escolha outro.',espera:'Muitas tentativas. Espere 15 minutos.'}[err.cod]||'Não consegui conectar. Confira a internet e tente de novo.',err.cod==='nome'?'syNome':'');
+  }finally{ok.removeAttribute('aria-busy');ok.textContent=MODOS[syM].ok;if(syM==='criar'&&botTok)botNova()}
 });
 /* chave reserva: aparece só uma vez; vem = frase de quem acabou de criar o perfil ou o código */
 let rvVez=0;
@@ -1676,7 +1707,7 @@ $('pvClose').addEventListener('click',()=>$('pvDlg').close());
 const EXTXT=$('exTxt').textContent;
 /* o perfil que administra o site não pode ser excluído: a janela explica em vez de esconder a opção */
 function exAbrir(){const dono=!!perfil.dono;$('exForm').reset();$('exErr').textContent='';
-  $('exTxt').textContent=dono?'Este perfil administra o site e cria os convites. Se ele fosse excluído, ninguém mais conseguiria entrar, por isso ele não pode ser apagado por aqui. Os perfis dos convidados podem.':EXTXT;
+  $('exTxt').textContent=dono?'Este perfil administra o site, por isso não pode ser apagado por aqui. Todos os outros perfis podem.':EXTXT;
   for(const i of ['exNomeL','exNome','exErr','exOk'])$(i).hidden=dono;$('exNao').textContent=dono?'Entendi':'Manter meu perfil';
   $('exNomeL').textContent=`Digite ${perfil.nome} para confirmar`;$('exDlg').showModal();$(dono?'exNao':'exNome').focus()}
 for(const i of ['exClose','exNao'])$(i).addEventListener('click',()=>$('exDlg').close());
@@ -1695,52 +1726,22 @@ $('exForm').addEventListener('submit',async e=>{
   }catch(err){$('exErr').textContent=err.cod==='codigo'?'Este aparelho não está mais conectado. Entre de novo.':'Não consegui excluir. Confira a internet e tente de novo.'}
   finally{ok.removeAttribute('aria-busy');ok.textContent='Excluir para sempre'}
 });
-/* convite: o código vai depois do #, que o navegador não envia ao site */
+/* links para criar perfil: o novo (#criar-perfil) e os convites antigos, que continuam abrindo a mesma janela */
 function lerConvite(){
-  const m=/^#convite=([0-9a-f]{32})$/.exec(location.hash);
-  if(m)history.replaceState(null,'',location.pathname+location.search);
-  if(le('radar-chave')){if(m)toast('Você já está conectado neste aparelho.');return}
-  if(m)guarda('radar-convite',m[1]);
-  convite=le('radar-convite')||'';
-  if(m){syUI();syAbrir('criar')}
+  if(!/^#(criar-perfil$|convite=)/.test(location.hash))return;
+  history.replaceState(null,'',location.pathname+location.search);
+  if(le('radar-chave'))toast('Você já está conectado neste aparelho.');else if(API)syAbrir('criar');
 }
-let cvVez=0;
-function cvAbrir(){
-  cvVez++;$('cvOk').removeAttribute('aria-busy');$('cvLink').value='';$('cvBox').hidden=true;$('cvErr').textContent='';$('cvOk').textContent='Criar link de convite';cvPede(false);
-  $('cvTxt').textContent='Quem abrir o link pode criar um perfil próprio, separado do seu. Cada link vale por 30 dias, para quantas pessoas você quiser. Criar outro não cancela os anteriores.';
-  $('cvDlg').showModal();
-}
+const cvEnvia=()=>!!navigator.share&&mqCoarse.matches;
+function cvAbrir(){$('cvLink').value=location.origin+location.pathname;$('cvOk').textContent=cvEnvia()?'Enviar link':'Copiar link';$('cvDlg').showModal()}
 $('cvClose').addEventListener('click',()=>$('cvDlg').close());
-/* cancelar pede um segundo clique, porque quem recebeu os links não consegue mais entrar com eles */
-let cvCerteza=false;
-function cvPede(p){cvCerteza=p;$('cvCanc').textContent=p?'Confirmar: cancelar todos os links':'Cancelar os links já enviados'}
-$('cvCanc').addEventListener('click',async()=>{
-  if(!cvCerteza){cvPede(true);$('cvErr').textContent='Quem ainda não criou o perfil vai precisar de um link novo.';return}
-  const b=$('cvCanc'),vez=cvVez;if(b.getAttribute('aria-busy')==='true')return;
-  b.setAttribute('aria-busy','true');b.textContent='Cancelando...';
-  try{await api('/cancelar-convites',chave);if(vez===cvVez){$('cvDlg').close();toast('Links cancelados. Os perfis já criados continuam valendo.')}}
-  catch{if(vez===cvVez)$('cvErr').textContent='Não consegui cancelar. Confira a internet e tente de novo.'}
-  finally{b.removeAttribute('aria-busy');cvPede(false)}
-});
 $('cvOk').addEventListener('click',async()=>{
-  const b=$('cvOk');
-  if(!$('cvBox').hidden){
-    const url=$('cvLink').value;
-    if(navigator.share&&mqCoarse.matches){try{await navigator.share({title:'Ilha em Cartaz',text:'Entre na minha agenda de eventos em Florianópolis:',url})}catch{}return}
-    let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{$('cvLink').select();try{ok=document.execCommand('copy')}catch{}}
-    b.textContent=ok?'Link copiado':'Selecione o link e copie';setTimeout(()=>{if(!$('cvBox').hidden)b.textContent='Copiar link'},2500);return;
-  }
-  if(b.getAttribute('aria-busy')==='true')return;
-  b.setAttribute('aria-busy','true');b.textContent='Criando...';$('cvErr').textContent='';let feito=false;const vez=cvVez;
-  try{
-    const d=await api('/convite',chave);if(vez!==cvVez)return;
-    $('cvLink').value=location.origin+location.pathname+'#convite='+d.convite;
-    $('cvTxt').textContent=`Envie este link aos seus amigos. Ele vale até ${br(d.ate.slice(0,10))}, para quantas pessoas você quiser.`;
-    $('cvBox').hidden=false;feito=true;
-  }catch{if(vez===cvVez)$('cvErr').textContent='Não consegui criar o link. Confira a internet e tente de novo.'}
-  finally{if(vez===cvVez){b.removeAttribute('aria-busy');b.textContent=feito?(navigator.share&&mqCoarse.matches?'Enviar link':'Copiar link'):'Criar link de convite'}}
+  const b=$('cvOk'),url=$('cvLink').value;
+  if(cvEnvia()){try{await navigator.share({title:'Ilha em Cartaz',text:'Agenda de teatro, shows e exposições em Florianópolis:',url})}catch{}return}
+  let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{$('cvLink').select();try{ok=document.execCommand('copy')}catch{}}
+  b.textContent=ok?'Link copiado':'Selecione o link e copie';setTimeout(()=>{b.textContent='Copiar link'},2500);
 });
-addEventListener('hashchange',()=>{if(mode!=='db'&&/^#convite=/.test(location.hash))lerConvite()});
+addEventListener('hashchange',()=>{if(mode!=='db')lerConvite()});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncJa(100)});
 addEventListener('online',()=>syncJa(100));
 setInterval(()=>{if(document.visibilityState==='visible')syncJa(0)},60000);
@@ -1789,7 +1790,7 @@ function trazer(){
     if(!aqui&&d.perfil)guarda('radar-perfil',JSON.stringify(d.perfil));
     guarda('radar-chave',k);
   }
-  for(const c of ['radar-view','radar-sem-reserva','radar-convite'])if(typeof d[c]==='string'&&!le(c))guarda(c,d[c]);
+  for(const c of ['radar-view','radar-sem-reserva'])if(typeof d[c]==='string'&&!le(c))guarda(c,d[c]);
   guarda('radar-mudou','1');
   if(k||novos.length)toast('A agenda mudou de endereço. '+(k?'Você continua conectado':'Suas marcações vieram junto')+'. Atualize seus favoritos.');
 }
@@ -1815,7 +1816,7 @@ function useLocal(msg){
   const k=le('radar-chave');
   if(k)try{perfil=JSON.parse(le('radar-perfil')||'null')}catch{}
   if(API&&/^[0-9a-f]{64}$/.test(k||''))ligar(k,!!mk);
-  syUI();render();lerConvite();syUI();
+  syUI();render();lerConvite();
 }
 
 /* ---------- eventos da interface ---------- */
