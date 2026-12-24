@@ -11,9 +11,10 @@ Agenda de teatro, shows e exposições em Florianópolis.
 - `servico/`: cópia do serviço de sincronização (Cloudflare Worker e tabelas do D1). Não é publicado a partir daqui.
 
 ## Perfis
-Qualquer pessoa vê a agenda. Para usar as marcações em mais de um aparelho, cada uma cria um perfil (nome e código) no botão Entrar, no topo. O cadastro é aberto. Contra cadastros falsos, há a verificação do Cloudflare Turnstile (chave pública na constante `TURNSTILE` da página, segredo em `TURNSTILE_SECRET` no serviço) e um limite por dia (`MAX_CADASTROS_IP` e `MAX_CADASTROS` no `worker.js`). Sem o segredo, o serviço não cria perfis.
-Quem esquece o código usa a chave reserva (criada no menu do perfil, vale uma vez) ou troca o código por um aparelho ainda conectado. Ninguém, nem o dono, abre o perfil de outra pessoa pelo site.
+Qualquer pessoa vê a agenda. Para acompanhar eventos, marcar se vai ou anotar, é preciso criar um perfil (nome e senha) no botão Criar perfil, no topo; quem já tem usa Entrar. Quem marca sem perfil cai na janela de criar, e a marcação é feita logo depois (`pedePerfil()`). O cadastro é aberto. Contra cadastros falsos, há a verificação do Cloudflare Turnstile (chave pública na constante `TURNSTILE` da página, segredo em `TURNSTILE_SECRET` no serviço) e um limite por dia (`MAX_CADASTROS_IP` e `MAX_CADASTROS` no `worker.js`). Sem o segredo, o serviço não cria perfis.
+Quem esquece a senha usa a chave reserva (criada no menu do perfil, vale uma vez) ou troca a senha por um aparelho ainda conectado. Ninguém, nem o dono, abre o perfil de outra pessoa pelo site.
 Cada pessoa pode excluir o próprio perfil no menu do nome (o dono vê a opção com a explicação de que o perfil dele não pode ser apagado, porque administra o site). O aviso de privacidade fica no rodapé: atualize o texto quando mudar o que é guardado.
+**Regra:** ninguém favorita, marca ou anota sem perfil. A trava fica em `patchItem()`, além dos botões.
 `servico/migracao-perfis.sql` leva o perfil único antigo para o novo formato, sem apagar nada.
 
 As marcações e notas não ficam neste repositório.

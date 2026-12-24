@@ -57,6 +57,42 @@ a{color:var(--act)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:600px){body{padding:8px}.sheet{border-radius:28px;padding-top:18px}}
+/* ---------- publicidade: medidas padrão do mercado (IAB). Sempre com etiqueta, sem código de terceiros e sem mudar a ordem da agenda ---------- */
+.ad{--w:320px;--h:100px;display:block;width:var(--w);max-width:100%;margin:0 auto;color:var(--ink);text-decoration:none}
+.ad small{display:block;margin-bottom:6px;font-size:12px;line-height:1.3;color:var(--soft);text-align:center}
+.adc{display:block;container-type:size;height:var(--h);overflow:hidden;border-radius:4px;background:light-dark(#fde6cf,#1b4350)}
+.adc img{display:block;width:100%;height:100%;object-fit:contain}
+.f-ret,.f-meia{--w:300px;--h:250px}.f-fixo{--h:50px}
+@media(min-width:776px){.f-topo,.f-faixa,.f-fixo{--w:728px;--h:90px}}
+@media(min-width:1018px){.f-topo{--w:970px;--h:250px}.f-faixa,.f-fixo{--w:970px;--h:90px}.f-meia{--w:300px;--h:600px}}
+.adtopo{margin:0 0 44px}.adfim{padding-top:56px}.dg+.adret{margin:0 0 30px}.cg .admeia{grid-column:1/-1}.adhz{padding:8px 0 40px}.adhz .ad,.adhz small{color:#fffaf7}
+.adret{display:flex;justify-content:center;gap:20px}.adret .ad{margin:0}.adret .so-lg{display:none}
+@media(min-width:1380px){.adret .so-lg{display:block}.adret.so-sm{display:none}}
+.gg .adret,.gg .admeia{grid-column:1/-1;margin:12px 0}.adgs{margin:64px 0}.adgs+.gs{margin-top:0}
+@media(min-width:700px){.gg .adret .so-lg{display:block}.gg .adret.so-sm{display:none}.gg .admeia{grid-column:span 2;grid-row:span 2;align-self:center;margin:0}}
+@media(max-width:640px){.adgs{margin:44px 0}}
+.dbd .adev{margin-top:26px}
+.adfixo{position:fixed;left:0;right:0;bottom:0;z-index:39;display:flex;justify-content:center;gap:8px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--sheet);box-shadow:0 -1px 0 var(--hair)}
+.adfixo[hidden]{display:none}.adfixo .ad{margin:0;flex:0 1 var(--w)}.adfixo small{margin-bottom:3px;font-size:11px}
+.adfixo button{flex:none;align-self:center;width:44px;height:44px;margin:0 -6px 0 0;border:0;border-radius:50%;background:none;color:var(--ink);display:grid;place-items:center}.adfixo button:hover{background:var(--actbg)}.adfixo .ic{width:18px;height:18px}
+.comfixo{padding-bottom:var(--fixo)}.comfixo .topbtn{bottom:calc(var(--fixo) + 14px)}.comfixo #toast{bottom:calc(var(--fixo) + 14px)}
+@media(max-width:600px){.adfixo{padding-inline:4px}.adfixo button{position:absolute;right:14px;top:-52px;margin:0;background:var(--sheet);box-shadow:0 0 0 1px var(--line2),0 6px 18px rgba(18,40,50,.14)}.comfixo .topbtn{bottom:calc(var(--fixo) + 62px)}}
+@media(max-height:480px){.adfixo{display:none}.comfixo{--fixo:0px!important}}
+/* arte de exemplo, só na página de teste */
+.adx{position:relative;display:flex;flex-direction:column;justify-content:center;gap:4px;height:100%;padding:10px 38% 10px 16px;isolation:isolate}
+.adx svg{position:absolute;z-index:-1;right:0;bottom:0;width:133cqh;height:100%}
+.adx b{font:800 17px/1.15 var(--head);letter-spacing:-.03em}.adx i{font-style:normal;font-size:13px;line-height:1.35;color:var(--soft)}
+@container (max-height:60px){.adx{padding-block:4px}.adx b{font-size:15px}}
+@container (min-height:240px){.adx{padding:22px 24px;justify-content:flex-start}.adx svg{width:100%;height:100%}.adx b{font-size:25px}.adx i{font-size:14.5px}}
+@container (min-height:500px){.adx svg{height:55%}}
+@container (min-height:240px) and (min-width:900px){.adx{padding:0 52% 0 48px;justify-content:center;gap:8px}.adx svg{width:52%;height:100%}.adx b{font-size:40px}.adx i{font-size:17px}}
+@container (min-height:80px) and (max-height:95px) and (min-width:700px){.adx{padding-left:28px}.adx b{font-size:24px}.adx i{font-size:14.5px}}
+.apoio{padding-top:48px;padding-bottom:130px;text-align:center}.apoio h2{margin-bottom:16px;font-weight:600;font-size:13px;letter-spacing:0;color:var(--soft)}
+.apoio ul{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0;padding:0;list-style:none}
+.apoio a{display:flex;align-items:center;justify-content:center;width:170px;height:72px;padding:12px;border-radius:18px;background:light-dark(#fff2e3,#1b4350);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}.apoio img{max-width:100%;max-height:100%}
+.fl-ad{background:light-dark(#fde6cf,#4a3a22);color:light-dark(#6b350a,#f9ca92)}
+.rw.prom{background:light-dark(#fff5ea,#1a3d49);padding-left:12px;padding-right:12px}
+@media(max-width:600px){.adtopo{margin-bottom:32px}.apoio{padding-bottom:104px}.apoio ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:10px}.apoio a{width:auto;height:64px;padding:8px;font-size:14px;line-height:1.25}}
 </style>
 <style>
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -656,7 +692,9 @@ nav.w{padding-top:18px}
 .pf{position:relative;margin-left:auto;min-height:44px;flex:0 1 auto;min-width:0}
 .cab .brand{flex:none}
 .pfb{max-width:100%;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:4px 14px 4px 5px;border:1px solid var(--line2);border-radius:99px;background:var(--sheet);color:var(--ink);font:600 14.5px/1.2 var(--head);cursor:pointer;transition:border-color .2s}
-.pfb:hover,.pfb[aria-expanded=true]{border-color:var(--act)}.pfb.entra{padding:4px 20px}
+.pfb:hover,.pfb[aria-expanded=true]{border-color:var(--act)}.pfb.cria{padding:4px 20px;border-color:var(--act);background:var(--act);color:var(--onact);white-space:nowrap}.pfb.cria:hover{border-color:var(--acth);background:var(--acth)}
+.pfd{display:flex;align-items:center;gap:6px}.pfl{min-height:44px;padding:0 14px;border:0;border-radius:99px;background:none;color:var(--act);font:600 14.5px/1.2 var(--head);white-space:nowrap;cursor:pointer}.pfl:hover{background:var(--actbg)}
+@media(max-width:640px){.cab .bar:has(.pfd){gap:8px}.cab .bar:has(.pfd) .logo{height:42px}.pfd{gap:2px}.pfl{padding:0 10px}.pfb.cria{padding:4px 15px;font-size:14px}}@media(max-width:374px){.cab .bar:has(.pfd) .logo{height:34px}.pfl{padding:0 7px;font-size:13.5px}.pfb.cria{padding:4px 11px;font-size:13px}}
 .pfb .nm{min-width:0;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pfb .ic{flex:none;width:16px;height:16px;transition:transform .2s}.pfb[aria-expanded=true] .ic{transform:rotate(180deg)}
 .pfa{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--act);color:var(--onact);font-weight:700;font-size:15px}
@@ -676,11 +714,34 @@ nav.w{padding-top:18px}
 .syaj{padding:14px 16px 2px;border-radius:12px;background:light-dark(#fdeedd,#1d434e)}.rvu{min-height:32px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.syf .syaj p{margin:0 0 12px;font-size:14px;color:var(--ink)}
 .syf .syv{display:flex;align-items:center;gap:10px;min-height:44px;margin:0;font-weight:500}.syv input{width:20px;height:20px;margin:0;accent-color:var(--act)}
 .syf .sye{margin:0 0 10px;min-height:22px;color:light-dark(#a3321c,#ffb8a6);font-weight:600;font-size:14px}
-.syabas{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 16px;padding:4px;border-radius:14px;background:light-dark(#f6ece5,#1d434e)}.syabas[hidden],.syben[hidden]{display:none}
-.syabas button{min-height:44px;padding:0 8px;border:0;border-radius:11px;background:none;color:var(--ink);font:600 14.5px/1.2 var(--head);cursor:pointer}.syabas button[aria-pressed=true]{background:var(--act);color:light-dark(#fff,#132f39)}
-.syben{list-style:none;margin:0 0 16px;padding:14px 16px;border-radius:12px;background:light-dark(#fdeedd,#1d434e);color:var(--ink);font-size:14.5px;line-height:1.45}.syben li{display:flex;gap:10px;align-items:flex-start}.syben li+li{margin-top:8px}.syben .ic{flex:none;width:18px;height:18px;margin-top:1px;color:var(--act)}
-#syBot:not(:empty){margin:4px 0 8px}.syf .btn.pri{width:100%;justify-content:center}
-.syf .syn{margin:14px 0 0;font-size:13.5px}.sytroca{display:block;width:100%;min-height:44px;margin-top:6px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.sytroca[hidden]{display:none}
+/* janela de perfil: o mesmo molde da janela do evento */
+dialog#syDlg{margin:auto;width:min(720px,calc(100% - 20px));max-height:calc(100dvh - 20px);border-radius:24px;overflow:auto;box-shadow:0 30px 80px -20px rgba(28,57,70,.35)}
+#syDlg:not([data-m=criar]){width:min(520px,calc(100% - 20px))}#cvDlg,#rvDlg,#exDlg,#pvDlg{border-radius:24px}
+#syDlg::backdrop,#cvDlg::backdrop,#rvDlg::backdrop,#exDlg::backdrop,#pvDlg::backdrop{background:rgba(28,57,70,.4);backdrop-filter:blur(3px)}
+.syph{position:relative;height:150px;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,light-dark(#fdeedd,#24505c),light-dark(#fbe3cd,#1d434e))}
+.syph i{position:absolute;left:58%;top:22px;width:74px;height:74px;border-radius:50%;background:#facc91;box-shadow:0 0 0 18px rgba(250,204,145,.32),0 0 0 40px rgba(250,204,145,.18)}
+.syph img{position:absolute;inset:auto 0 0;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:100% 100%}
+.syph .xbtn{position:absolute;z-index:2;right:16px;top:16px;width:44px;height:44px;background:var(--sheet);color:var(--ink);box-shadow:none}
+.sybd{padding:26px 40px 28px;display:grid;gap:18px}.sybd>[hidden],.syac [hidden]{display:none}
+.syf .sybd h2{font:800 clamp(25px,4.4vw,34px)/1.1 var(--head);letter-spacing:-.04em}.syf .sybd p{margin:0}.syf #syTxt{margin-top:8px;font-size:16px;color:var(--ink)}
+.syben{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;padding-top:18px;border-top:1px solid var(--ink)}.syben dt{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.3}.syben dd{margin:2px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+.sycp{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 20px}.sycp input:not([type=checkbox]){margin:0!important}.syf label .syd{margin:0 0 0 4px;font-weight:500;font-size:13px;color:var(--soft)}
+.sycx{position:relative}.sycx input{padding-right:92px!important}.syolho{position:absolute;right:4px;top:4px;height:40px;padding:0 12px;border:0;border-radius:9px;background:none;color:var(--act);font:700 14px/1 var(--head);cursor:pointer}
+.syf .sybd .sye{min-height:0}.sybd .sye:empty{display:none}
+.syac{display:flex;gap:10px}.sybd .syac .btn{flex:1 1 0;width:auto;justify-content:center;min-height:48px;padding:0 12px;border-radius:12px;font-weight:700;white-space:nowrap}.syac .btn:not(.pri){background:none;box-shadow:inset 0 0 0 1px var(--line2)}
+.syf .syn{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45}.syf .sybd .syn{color:var(--soft)}.syn .ic{flex:none;width:18px;height:18px;margin-top:1px;color:var(--act)}.syn .rvu{min-height:0;font-size:inherit}
+.sybd .sytroca{margin:0}.syf .sybd .syaj p{margin:0 0 12px}
+@media(max-width:699px) and (max-height:655px){#syDlg[data-m=criar] .syben dd{display:none}}
+@media(max-width:699px){
+ .syph{height:120px}.syph i{left:46%;top:16px;width:58px;height:58px}.sybd{padding:22px 20px 20px;gap:16px}.syben{gap:14px 18px;padding-top:16px}.syben dt{font-size:16px}.syben dd{font-size:13.5px;line-height:1.4}.sycp{grid-template-columns:1fr;gap:12px}
+ /* criar ocupa a altura da tela: a ilustração cresce ou encolhe para nada precisar rolar */
+ #syDlg[data-m=criar]{height:calc(100dvh - 20px)}#syDlg[data-m=criar] .syf{height:100%;display:flex;flex-direction:column}#syDlg[data-m=criar] .syph{flex:1 1 0;min-height:76px;height:auto}#syDlg[data-m=criar] .sybd{flex:none}
+}
+@media(max-width:699px) and (max-height:740px){#syDlg[data-m=criar] .syben{gap:8px 14px;padding-top:12px}.syben dd{margin:0;font-size:13px}.sybd{padding:18px 20px 16px;gap:13px}.syf .sybd h2{font-size:24px}.syf #syTxt{font-size:15px;margin-top:5px}}
+@media(max-width:699px) and (max-height:600px){#syDlg[data-m=criar] .syph{min-height:60px}.syph .xbtn{right:10px;top:8px}.sybd{padding:12px 18px 12px;gap:9px}.sycp{gap:8px}.syf label{margin-bottom:4px}.sycp input:not([type=checkbox]){height:44px!important}.syolho{top:2px}.sybd .syac .btn{min-height:44px}#syDlg[data-m=criar] .syben{padding-top:9px;gap:4px 14px}.syben dt{font-size:14.5px}.syf .syn{font-size:12.5px;line-height:1.35}}
+@media(min-width:700px) and (max-height:700px){.syph{height:84px}.syph i{top:8px;width:48px;height:48px}.sybd{padding:20px 40px;gap:14px}.syben{gap:10px 32px;padding-top:14px}}
+#syBot:not(:empty){margin:4px 0 8px}.evd.syf .btn.pri{width:100%;justify-content:center}
+.sytroca{display:block;width:100%;min-height:44px;margin-top:6px;padding:0;border:0;background:none;color:var(--act);font:600 14px/1.4 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.sytroca[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.rot,.rw{transition:none}}
 /* ---------- grade ---------- */
 .gs+.gs{margin-top:72px}
@@ -794,6 +855,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <symbol id="i-frame" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-5M12 20V8M19 20v-9"/></symbol>
  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+ <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -854,10 +916,14 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
   </div>
  </div>
  <h2 class="sr">Eventos</h2>
- <div class="sybar" id="rvBar" hidden><span>Crie uma chave reserva para não perder o acesso se esquecer o código.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
+ <div class="sybar" id="rvBar" hidden><span>Crie uma chave reserva para não perder o acesso se esquecer a senha.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
+ <div id="adTopo" class="adtopo" hidden></div>
  <div id="out" class="grid" tabindex="-1"></div>
+ <div id="adFim" class="adfim" hidden></div>
 </main>
 <section id="depois" class="depois" aria-labelledby="dpT" hidden></section>
+<section id="adApoio" class="w apoio" aria-labelledby="apT" hidden><h2 id="apT">Apoio (publicidade)</h2><ul id="adApoioL"></ul></section>
+<aside id="adFixo" class="adfixo" aria-label="Publicidade" hidden></aside>
 <button type="button" id="topBtn" class="topbtn" aria-label="Voltar ao topo" hidden><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <dialog id="evDlg" aria-label="Detalhes do evento"><div class="evd" id="evBody"></div></dialog>
 <dialog id="listDlg" aria-labelledby="listTitle"><div class="evd">
@@ -866,24 +932,25 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <label class="sr" for="listTxt">Lista</label><textarea id="listTxt" readonly></textarea>
  <div class="foot"><button type="button" class="btn pri" id="copyList">Copiar lista</button></div>
 </div></dialog>
-<dialog id="syDlg" aria-labelledby="syTitle"><form class="evd syf" id="syForm" novalidate>
- <div class="top"><h2 id="syTitle">Entrar no meu perfil</h2><button type="button" class="xbtn" id="syClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <div class="syabas" id="syAbas" role="group" aria-label="Perfil"><button type="button" id="syAbaC">Criar perfil</button><button type="button" id="syAbaE">Já tenho perfil</button></div>
- <p id="syTxt"></p>
- <ul class="syben" id="syBen"><li><svg class="ic" aria-hidden="true"><use href="#i-bm"/></svg><span>Salve o que você quer ver</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><span>Abra no celular e no computador</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Troque de aparelho sem perder nada</span></li></ul>
+<dialog id="syDlg" aria-labelledby="syTitle"><form class="syf" id="syForm" novalidate>
+ <div class="syph"><i aria-hidden="true"></i><img src="img/hero/ilha.svg" alt="" loading="lazy"><button type="button" class="xbtn" id="syClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+ <div class="sybd">
+ <div><h2 id="syTitle">Entrar no meu perfil</h2><p id="syTxt"></p></div>
+ <dl class="syben" id="syBen"><div><dt>Sua agenda</dt><dd>Guarde o que quer ver</dd></div><div><dt>Seu histórico</dt><dd>Lembre onde você já foi</dd></div><div><dt>Suas notas</dt><dd>Anote o que achou</dd></div><div><dt>Em todo lugar</dt><dd>Celular e computador</dd></div></dl>
+ <div class="sycp">
  <div id="syNomeBox"><label for="syNome">Nome</label><input id="syNome" type="text" maxlength="30" autocomplete="username" autocapitalize="words" spellcheck="false" aria-describedby="syErr"></div>
  <div id="syResBox" hidden><label for="syRes">Chave reserva</label><input id="syRes" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="syErr"></div>
- <label for="syCod" id="syCodL">Código</label><p class="syd" id="syDica" hidden>É a sua senha para entrar em outros aparelhos. Use pelo menos 10 caracteres.</p><input id="syCod" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="syDica syErr">
- <div id="syRep" hidden><label for="syCod2">Repita o código</label><input id="syCod2" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"></div>
- <label class="syv"><input type="checkbox" id="syVer"> Mostrar código</label>
+ <div><label for="syCod"><span id="syCodL">Senha</span> <span class="syd" id="syDica" hidden>mínimo de 10 caracteres</span></label><div class="sycx"><input id="syCod" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"><button type="button" class="syolho" id="syVer" aria-pressed="false" aria-label="Mostrar a senha">Mostrar</button></div></div>
+ <div id="syRep" hidden><label for="syCod2">Repita a senha</label><input id="syCod2" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"></div>
+ </div>
  <div id="syBot" hidden></div>
  <p class="sye" id="syErr" aria-live="polite"></p>
- <button type="submit" class="btn pri" id="syOk">Entrar</button>
- <p class="syn" id="syNota" hidden>As outras pessoas não veem suas marcações e notas, mas quem administra a agenda tem acesso ao banco de dados. <button type="button" class="rvu" id="syPriv">Ver privacidade</button></p>
- <button type="button" class="sytroca" id="syEsq" aria-expanded="false" aria-controls="syAjuda">Esqueci meu código</button>
- <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Ainda está conectado em outro aparelho?</b> Abra o site nele, clique no seu nome, no topo, e escolha “Trocar meu código”.</p><p><b>Nenhum dos dois?</b> Não dá para recuperar o acesso. Você pode criar outro perfil, com outro nome, em “Criar perfil”.</p></div>
+ <div class="syac"><button type="submit" class="btn pri" id="syOk">Entrar</button><button type="button" class="btn" id="syOuB"></button></div>
+ <p class="syn" id="syNota" hidden><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Outras pessoas não veem o que você salva, e nem nós conseguimos ler sua senha. <button type="button" class="rvu" id="syPriv">Ver privacidade</button></span></p>
+ <button type="button" class="sytroca" id="syEsq" aria-expanded="false" aria-controls="syAjuda">Esqueci minha senha</button>
+ <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Ainda está conectado em outro aparelho?</b> Abra o site nele, clique no seu nome, no topo, e escolha “Trocar minha senha”.</p><p><b>Nenhum dos dois?</b> Não dá para recuperar o acesso. Você pode criar outro perfil, com outro nome, no botão “Criar perfil”, no topo.</p></div>
  <button type="button" class="sytroca" id="syTroca">Voltar</button>
-</form></dialog>
+</div></form></dialog>
 <dialog id="rvDlg" aria-labelledby="rvTitle"><div class="evd syf">
  <div class="top"><h2 id="rvTitle">Chave reserva</h2><button type="button" class="xbtn" id="rvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
  <p id="rvTxt"></p>
@@ -894,13 +961,13 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </div></dialog>
 <dialog id="cvDlg" aria-labelledby="cvTitle"><div class="evd syf">
  <div class="top"><h2 id="cvTitle">Convidar amigos</h2><button type="button" class="xbtn" id="cvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p>Quem abrir o link vê a agenda na hora. Só cria um perfil quem quiser. As outras pessoas não veem suas marcações.</p>
+ <p>Quem abrir o link vê a agenda na hora. Para acompanhar eventos, é só criar um perfil. As outras pessoas não veem suas marcações.</p>
  <label for="cvLink">Link da agenda</label><input id="cvLink" type="text" readonly>
  <button type="button" class="btn pri" id="cvOk">Copiar link</button>
 </div></dialog>
 <dialog id="exDlg" aria-labelledby="exTitle"><form class="evd syf" id="exForm" novalidate>
  <div class="top"><h2 id="exTitle">Excluir meu perfil</h2><button type="button" class="xbtn" id="exClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p id="exTxt">Isso apaga seu nome, seu código, sua chave reserva, suas marcações e suas notas. Não dá para desfazer.</p>
+ <p id="exTxt">Isso apaga seu nome, sua senha, sua chave reserva, suas marcações e suas notas. Não dá para desfazer.</p>
  <label for="exNome" id="exNomeL">Digite seu nome para confirmar</label><input id="exNome" type="text" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="exErr">
  <p class="sye" id="exErr" aria-live="polite"></p>
  <button type="submit" class="btn pri perigo" id="exOk">Excluir para sempre</button>
@@ -908,16 +975,17 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </form></dialog>
 <dialog id="pvDlg" aria-labelledby="pvTitle"><div class="evd syf pv">
  <div class="top"><h2 id="pvTitle" tabindex="-1">Privacidade</h2><button type="button" class="xbtn" id="pvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p>O Ilha em Cartaz é gratuito, não tem anúncios e não vende dados.</p>
+ <p id="pvAd">O Ilha em Cartaz é gratuito, não tem anúncios e não vende dados.</p>
  <h3>Contagem de visitas</h3>
  <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações, notas e buscas não entram nessa contagem.</p>
  <h3>Como o site é usado</h3>
- <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome, código e notas. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
+ <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome, senha e notas. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
  <h3>Sem perfil</h3>
- <p>Suas marcações e notas ficam só no seu navegador. Para apagar, limpe os dados do site nele.</p>
+ <p>Você vê a agenda inteira, sem se identificar. Para acompanhar eventos, marcar se vai e escrever notas, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
- <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações, suas notas e até quando você viu as novidades. O código e a chave reserva ficam embaralhados: não dá para ler nenhum dos dois.</p>
- <p>Se alguém erra o código, guardamos por cerca de um dia um registro embaralhado do endereço de internet, para barrar tentativas repetidas.</p>
+ <p>Também contamos quantas pessoas marcaram cada evento, sem mostrar nomes, para saber quais despertam mais interesse.</p>
+ <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações, suas notas e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
+ <p>Se alguém erra a senha, guardamos por cerca de um dia um registro embaralhado do endereço de internet, para barrar tentativas repetidas.</p>
  <p>Quando alguém cria um perfil, guardamos o mesmo tipo de registro por cerca de um dia, para limitar cadastros em massa. Nessa hora, a Cloudflare também confere se é uma pessoa, com uma ferramenta chamada Turnstile, que analisa dados do navegador e do aparelho. Quem não cria perfil não passa por essa verificação.</p>
  <h3>Quem tem acesso</h3>
  <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados, então não escreva nada íntimo nas notas.</p>
@@ -927,7 +995,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <h3>Responsável e contato</h3>
  <p>Responsável: Heber Alvares. Para ver, corrigir ou excluir seus dados, ou falar sobre alguma informação da agenda, escreva para <a href="mailto:heber.alvares@gmail.com">heber.alvares@gmail.com</a>.</p>
  <p>Se você escrever ou comentar no nosso Instagram, a mensagem fica no Instagram e segue as regras de privacidade de lá. Usamos só para responder e corrigir a agenda. Para assuntos sobre seus dados, prefira o e-mail.</p>
- <p class="syd">Atualizado em 23/12/2026.</p>
+ <p class="syd">Atualizado em 24/12/2026.</p>
 </div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1137,6 +1205,7 @@ function tagsHtml(e,it){
   if(isNew(e)&&EV.some(x=>!isNew(x)))out.push(`<span class="tg s-new">${e.updated&&desde()&&e.added<=desde()?'Atualizado':'Novo'}</span>`);
   if(isPast(e))out.push('<span class="tg s-past">Já passou</span>');
   else if(!single&&left!==null&&left>=0&&left<=14)out.push(`<span class="tg s-warn">Termina ${left===0?'hoje':'em '+left+(left===1?' dia':' dias')}</span>`);
+  if(prom(e))out.push('<span class="tg fl-ad">Promovido</span>');
   if(e.free)out.push('<span class="tg p-free">Gratuito</span>');
   const d=it&&it.decision;
   if(d==='vou'||d==='talvez'||d==='fui')out.push(`<span class="tg m-dec">${d==='vou'?'Vou':d==='talvez'?'Talvez':'Fui'}</span>`);
@@ -1167,6 +1236,7 @@ const priceTxt=e=>e.free?'':e.inteira?cap(e.inteira):'';
 const bmk=(e,c)=>{const on=!!items[e.id]?.follow;return `<button type="button" class="${c}" data-a="follow" aria-pressed="${on}" aria-label="${on?'Deixar de acompanhar':'Acompanhar'}: ${esc(e.name)}" title="${on?'Acompanhando':'Acompanhar'}">${ic('bm')}</button>`};
 function flags(e){
   const it=items[e.id]||{},o=[];
+  if(prom(e))o.push('<span class="fl-ad">Promovido</span>');
   if(e.free)o.push('<span class="fl-free">Gratuito</span>');
   if(isNew(e)&&EV.some(x=>!isNew(x)))o.push(`<span class="fl-new">${e.updated&&desde()&&e.added<=desde()?'Atualizado':'Novo'}</span>`);
   if(dated(e)&&!hourOf(e))o.push('<span class="fl-warn">Horário a confirmar</span>');
@@ -1174,8 +1244,51 @@ function flags(e){
   if(it.note)o.push(`<span class="fl-note">${ic('note')}Nota</span>`);
   return o.length?`<span class="tl">${o.join('')}</span>`:'';
 }
+/* anúncios (anuncios.json): cada um tem lugar e período. Sem anúncio válido, o espaço some */
+let AD={anuncios:[],promovidos:[]};
+/* trava: anúncios só no ambiente de teste. No site oficial, nada é pedido nem mostrado. Só muda com o sim de Heber */
+const COM_AD=/^(dev\.ilhaemcartaz\.com\.br|([\w-]+\.)?ilhaemcartaz-dev\.pages\.dev|localhost|127\.0\.0\.1)$/.test(location.hostname);
+const vale=a=>a.de<=todayStr()&&a.ate>=todayStr();
+const adsDe=l=>AD.anuncios.filter(a=>a.local===l&&vale(a)&&/^https:\/\//.test(a.url));
+const prom=e=>AD.promovidos.some(p=>p.evento===e.id&&vale(p));
+const adImg=u=>/^img\/anuncios\/[\w-]+\.(svg|png|jpg|webp|gif)$/.test(u||'');
+/* medidas de cada formato: computador, tablet e celular. Cada anúncio traz uma arte por medida, em a.artes */
+const FMT={topo:['970x250','728x90','320x100'],faixa:['970x90','728x90','320x100'],ret:['300x250'],meia:['300x600','300x250'],fixo:['970x90','728x90','320x50']};
+const LOCAL={topo:'topo',ret1:'ret',ret2:'ret',meia:'meia',faixa1:'faixa',faixa2:'faixa',evento:'ret',fixo:'fixo'};
+const adOk=(a,f)=>a.exemplo===true||FMT[f].every(m=>adImg((a.artes||{})[m]));
+const adCena='<svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="285" cy="150" r="104" fill="#f7ab68" opacity=".25"/><circle cx="285" cy="150" r="70" fill="#f7ab68"/><path d="M0 230C90 202 170 206 250 220S360 226 400 210V300H0Z" fill="#8ecbc9"/><path d="M0 258C80 240 180 244 260 258S360 260 400 248V300H0Z" fill="#4fb5ad"/></svg>';
+function adPeca(a,f){
+  if(a.exemplo===true)return `<span class="adx">${adCena}<b>${esc(a.titulo)}</b><i class="adm" data-m="${FMT[f].join(' ')}"></i></span>`;
+  const m=FMT[f],u=m.map(x=>a.artes[x]),q=f==='meia'?[1018]:[1018,776];
+  return `<picture>${u.slice(0,-1).map((x,i)=>`<source media="(min-width:${q[i]}px)" srcset="${esc(x)}">`).join('')}<img src="${esc(u[u.length-1])}" alt="${esc(a.titulo||a.anunciante)}"></picture>`;
+}
+/* um anúncio por espaço; se houver mais de um, troca a cada dia */
+function adUm(l,c=''){
+  const f=LOCAL[l],x=adsDe(l).filter(a=>adOk(a,f));if(!x.length)return '';
+  const a=x[Math.floor(Date.now()/864e5)%x.length];
+  return `<a class="ad f-${f}${c}" href="${esc(a.url)}" target="_blank" rel="sponsored noopener" data-ad="${esc(a.id)}"><small>Publicidade</small><span class="adc">${adPeca(a,f)}</span></a>`;
+}
+const caixa=(h,c)=>h?`<div class="${c}">${h}</div>`:'';
+/* retângulos entre os dias: na tela larga os dois ficam lado a lado; nas outras, o segundo aparece mais adiante */
+const adDias=(i,n)=>i===1&&n>2?caixa(adUm('ret1')+adUm('ret2',' so-lg'),'adret'):i===4&&n>5?caixa(adUm('ret2'),'adret so-sm'):'';
+let adFechou=false;
+function adMedidas(){for(const e of document.querySelectorAll('.adm')){const c=e.closest('.adc'),r=getComputedStyle(c.parentElement);e.textContent=r.getPropertyValue('--w').replace('px','').trim()+' × '+r.getPropertyValue('--h').replace('px','').trim()}}
+function adFixar(){
+  const b=$('adFixo'),v=!adFechou&&!!b.firstChild&&scrollY>500;b.hidden=!v;
+  document.body.classList.toggle('comfixo',v);if(v)document.body.style.setProperty('--fixo',b.offsetHeight+'px');
+}
+function renderAds(n){
+  const p=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
+  p('adTopo',adUm('topo'));p('adFim',n>9&&!$('out').querySelector('.adgs')?adUm('faixa1'):'');
+  const h=adUm('fixo');$('adFixo').innerHTML=h?h+`<button type="button" id="adX" aria-label="Fechar anúncio">${ic('x')}</button>`:'';adFixar();
+  const ap=adsDe('apoio');
+  $('adApoioL').innerHTML=ap.map(a=>`<li><a href="${esc(a.url)}" target="_blank" rel="sponsored noopener" data-ad="${esc(a.id)}">${adImg(a.logo)?`<img src="${esc(a.logo)}" alt="${esc(a.anunciante)}">`:esc(a.anunciante)}</a></li>`).join('');$('adApoio').hidden=!ap.length;
+  adMedidas();
+}
+addEventListener('scroll',adFixar,{passive:true});addEventListener('resize',()=>{adFixar();adMedidas()});
+document.addEventListener('click',e=>{if(e.target.closest('#adX')){adFechou=true;adFixar()}});
 const nome=e=>`<h3 id="t-${esc(e.id)}"><button type="button" class="nm" data-a="more">${esc(e.name)}</button></h3>`;
-const noC=e=>items[e.id]?.decision==='nao'?' no':'';
+const noC=e=>(items[e.id]?.decision==='nao'?' no':'')+(prom(e)?' prom':'');
 function row(e){
   const h=hourOf(e),p=priceTxt(e);
   return `<article class="rw${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="hr" title="${esc(e.time||'')}">${h?h.h+(h.door?'<small>portões</small>':''):''}</div><div class="bd">${nome(e)}<p class="mt">${sessoes(e)?`<span>${sessoes(e)}</span>`:''}<span>${esc(placeOf(e))}</span>${p?`<b>${nb(p)}</b>`:''}${flags(e)}</p></div>${bmk(e,'bk')}</article>`;
@@ -1197,15 +1310,18 @@ function ficha(e){
   return `<article class="gz k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}<span class="tg t-${SLUG[e.cat]}">${esc(e.cat)}</span></div>${bmk(e,'bmk')}<div class="gb">${data}<div class="gi">${nome(e)}<p>${esc(placeOf(e))}</p>${quando?`<p class="gq">${quando}</p>`:''}</div></div><div class="gf">${preco?`<b>${nb(preco)}</b>`:'<span class="sp">Preço não informado</span>'}${f}</div></article>`;
 }
 function grade(list){
-  const bloco=l=>`<div class="gg">${l.map(ficha).join('')}</div>`;
-  if(F.sort!=='date')return bloco(list);
+  /* anúncios entram depois de 12 ou 24 eventos, para fechar a linha com 1, 2, 3 ou 4 colunas. r: retângulos; m: posição da meia página */
+  const pos=(i,n,r,m)=>(r&&n>15&&i===11?caixa(adUm('ret1')+adUm('ret2',' so-lg'),'adret'):'')+(r&&n>27&&i===23?caixa(adUm('ret2'),'adret so-sm'):'')+(m&&n>m+3&&i===m-1?caixa(adUm('meia'),'admeia'):'');
+  const bloco=(l,r,m)=>`<div class="gg">${l.map((e,i)=>ficha(e)+pos(i,l.length,r,m)).join('')}</div>`;
+  if(F.sort!=='date')return bloco(list,true,36);
   const t=todayStr(),cur=list.filter(e=>!isPast(e)),past=list.filter(isPast),ex=cur.filter(e=>!dated(e)),M=new Map();
   for(const e of cur.filter(dated)){const k=(e.start>t?e.start:t).slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
   const S=[...M].map(([k,l])=>[cap(MESL[+k.slice(5)-1])+(k.slice(0,4)===curYear()?'':' de '+k.slice(0,4)),l]);
   /* em cartaz entra depois do mês atual, como na agenda */
   if(ex.length)S.splice(M.has(t.slice(0,7))?1:0,0,['Em cartaz',[...ex].sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999')||a.name.localeCompare(b.name,'pt'))]);
   if(past.length)S.push(['Já passaram',past]);
-  return S.map(([h,l],i)=>`<section class="gs" aria-labelledby="gs${i}"><div class="sh"><h2 id="gs${i}">${h}</h2><span>${l.length} ${l.length===1?'evento':'eventos'}</span></div>${bloco(l)}</section>`).join('');
+  const mx=S.findIndex(([h,l])=>h==='Em cartaz'&&l.length>15),mi=mx<0?S.findIndex(([,l])=>l.length>39):mx,ri=S.findIndex(([,l],i)=>i!==mx&&l.length>15);
+  return S.map(([h,l],i)=>`<section class="gs" aria-labelledby="gs${i}"><div class="sh"><h2 id="gs${i}">${h}</h2><span>${l.length} ${l.length===1?'evento':'eventos'}</span></div>${bloco(l,i===ri,i===mi?(mx<0?36:12):0)}</section>${S.length>2&&i===1?caixa(adUm('faixa1'),'adgs'):S.length>3&&i===2?caixa(adUm('faixa2'),'adgs'):''}`).join('');
 }
 function linha(e){return `<article class="ln k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}</div><div class="bd">${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span><b>${until(e)}</b>${flags(e)}</p></div>${bmk(e,'bk')}</article>`}
 function agenda(list){
@@ -1220,11 +1336,11 @@ function agenda(list){
   const title=w.startsWith('d:')?'Dia '+dayLong(w.slice(2)):split?(fim.slice(5)==='12-31'?'Até o Réveillon':'Até '+dayLong(fim)):DATE_NAME[w]||'Agenda';
   const G=new Map();for(const e of near){const k=dayKey(e);G.has(k)?G.get(k).push(e):G.set(k,[e])}
   let html='';
-  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l])=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>`).join('')}</section>`;
+  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${adDias(i,G.size)}`).join('')}</section>`;
   if(ex.length){
     /* cartazes suficientes para as duas colunas terminarem juntas */
-    const n=html?Math.min(ex.length,Math.max(4,Math.round((near.length*67+G.size*61)/385)*2)):ex.length;
-    html+=`<section class="sc${html?'':' full'}" aria-labelledby="ecT"><div class="sh"><h2 id="ecT">Em cartaz</h2><span>Terminam primeiro</span></div><div class="cg">${ex.slice(0,n).map(cartaz).join('')}</div></section>`;
+    const n=html?Math.min(ex.length,Math.max(4,Math.round((near.length*67+G.size*61-(adUm('meia')?400:0))/385)*2)):ex.length;
+    html+=`<section class="sc${html?'':' full'}" aria-labelledby="ecT"><div class="sh"><h2 id="ecT">Em cartaz</h2><span>Terminam primeiro</span></div><div class="cg">${ex.slice(0,n).map((e,i)=>cartaz(e)+(i===3&&n>5?caixa(adUm('meia'),'admeia'):'')).join('')}</div></section>`;
     if(ex.length>n)html+=`<section class="sm" aria-labelledby="mcT"><h2 id="mcT">Também em cartaz, com mais tempo</h2><div class="lg">${ex.slice(n).map(linha).join('')}</div></section>`;
   }
   if(past.length)html+=`<section class="sm" aria-labelledby="jpT"><h2 id="jpT">Já passaram</h2><div class="lg">${past.map(linha).join('')}</div></section>`;
@@ -1234,7 +1350,7 @@ function agenda(list){
     for(const e of later){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
     const item=e=>{const hr=hourOf(e),p=priceTxt(e),f=flags(e);
       return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span></p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
-    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l])=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${l.length} ${l.length===1?'evento':'eventos'}</span></div><div class="hl">${l.map(item).join('')}</div></section>`).join('')}</div>`;
+    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${l.length} ${l.length===1?'evento':'eventos'}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}</div>`;
   }
   return [html,dep];
 }
@@ -1287,13 +1403,14 @@ function detail(e){
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div>
   ${note}
   ${editing?'':`<button class="btn" type="button" data-a="note">${ic('note')}${it.note?'Editar nota':'Adicionar nota'}</button>`}</div>
+  ${caixa(adUm('evento'),'adev')}
   <p class="credit">${esc(ph.credit)}</p></div>`;
 }
 let curId=null;
 function renderDlg(){
   const d=$('evDlg');if(!curId||!d.open)return;
   const e=EV.find(x=>x.id===curId);if(!e)return;
-  $('evBody').innerHTML=detail(e);
+  $('evBody').innerHTML=detail(e);adMedidas();
 }
 function render(){
   verNovidades();
@@ -1313,7 +1430,7 @@ function render(){
   out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
-  renderFacets();renderApplied();renderQuick();renderDias();renderSub();renderDlg();renderFoot();
+  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderDias();renderSub();renderDlg();renderFoot();
 }
 /* data e hora em que a agenda foi atualizada (status.json); vale para todos, não depende de quem visita */
 let atual='';
@@ -1500,7 +1617,8 @@ function saveMeta(){
   if(mode==='db')return queued('meta',()=>db.doc(`data/users/${uid}/meta`).set(meta));
   lsSet();
 }
-function patchItem(id,p){items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
+/* REGRA (Heber, 24/12/2026): ninguém salva nada sem perfil. Sem perfil, só dá para tirar uma marcação antiga */
+function patchItem(id,p){if(semPerfil()&&(p.follow||p.decision||p.note))return pedePerfil(p.follow?'follow':p.decision?'dec':'note',p.decision||'',id);items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
 
 /* ---------- sincronização entre aparelhos ---------- */
 const API='https://radar-cultural-api.heber-alvares.workers.dev';
@@ -1528,7 +1646,7 @@ async function api(rota,k,corpo){
 function syUI(){
   $('rvBar').hidden=mode!=='sync'||!perfil||perfil.reserva!==false||le('radar-sem-reserva')===perfil.id;
   const nm=perfil?perfil.nome:'Meu perfil';
-  $('pf').innerHTML=!API?'':mode==='local'?'<button type="button" class="pfb entra" id="pfEntrar">Entrar</button>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar meu código</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
+  $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
 }
 function setPerfil(p){if(!p)return;if(perfil&&perfil.id===p.id)p={...perfil,...p};const t=JSON.stringify(p),mudou=t!==JSON.stringify(perfil);perfil=p;guarda('radar-perfil',t);if(mudou)syUI()}
 function syncJa(ms=500){clearTimeout(syT);syT=setTimeout(sincronizar,ms)}
@@ -1553,7 +1671,7 @@ async function sincronizar(){
     if(mudou)render();
   }catch(err){
     if(chave!==k)return;
-    if(err.cod==='codigo'){desconectar();toast('O código deste aparelho não vale mais. Conecte de novo.')}
+    if(err.cod==='codigo'){desconectar();toast('A senha mudou em outro aparelho. Entre de novo.')}
     else{console.error(err);setSync('sem conexão, suas marcações serão enviadas depois');syncJa(30000)}
   }finally{syOn=false;if(syDe){syDe=false;syncJa()}}
 }
@@ -1604,19 +1722,19 @@ async function botProva(){
 const MODOS={
   entrar:{t:'Entrar no meu perfil',ok:'Entrar',vai:'Entrando...'},
   criar:{t:'Crie seu perfil',ok:'Criar perfil',vai:'Criando...'},
-  trocar:{t:'Trocar meu código',ok:'Salvar código novo',vai:'Salvando...'},
+  trocar:{t:'Trocar minha senha',ok:'Salvar senha nova',vai:'Salvando...'},
   reserva:{t:'Usar chave reserva',ok:'Salvar e entrar',vai:'Salvando...'}
 };
 let syM='entrar';
 function syModo(m){
-  syM=m;const novo=m!=='entrar',semNome=m==='trocar';
-  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=!novo||m==='criar';$('syDica').hidden=!novo;$('syAbas').hidden=m!=='criar'&&m!=='entrar';$('syBen').hidden=m!=='criar';$('syAbaC').setAttribute('aria-pressed',m==='criar');$('syAbaE').setAttribute('aria-pressed',m==='entrar');$('syNota').hidden=m!=='criar';$('syErr').textContent='';
+  syM=m;$('syDlg').dataset.m=m;const novo=m!=='entrar',semNome=m==='trocar';
+  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=!novo||m==='criar';$('syDica').hidden=!novo;$('syOuB').hidden=m!=='criar'&&m!=='entrar';$('syOuB').textContent=m==='criar'?'Já tenho perfil':'Criar perfil';$('syBen').hidden=m!=='criar';$('syNota').hidden=m!=='criar'&&m!=='entrar';$('syErr').textContent='';
   $('syTitle').textContent=MODOS[m].t;$('syOk').textContent=MODOS[m].ok;
-  $('syCodL').textContent=semNome||m==='reserva'?'Código novo':'Código';
-  $('syTxt').textContent=m==='criar'?'É grátis e fica pronto na hora. Não pedimos e-mail nem telefone.':
-    m==='reserva'?'Digite seu nome, a chave que você guardou e um código novo. Suas marcações continuam salvas.':
-    m==='trocar'?'Seus outros aparelhos vão pedir o código novo. Suas marcações continuam salvas.':
-    'Use o nome e o código que você criou.';
+  $('syCodL').textContent=semNome||m==='reserva'?'Senha nova':'Senha';
+  $('syTxt').textContent=m==='criar'?querTxt()?`Falta só o perfil para ${querTxt()}. É grátis.`:'É grátis e não pedimos e-mail nem telefone.':
+    m==='reserva'?'Digite seu nome, a chave que você guardou e uma senha nova. Suas marcações continuam salvas.':
+    m==='trocar'?'Seus outros aparelhos vão pedir a senha nova. Suas marcações continuam salvas.':
+    querTxt()?`Entre para ${querTxt()}. Use o nome e a senha que você criou.`:'Use o nome e a senha que você criou.';
   $('syCod').autocomplete=novo?'new-password':'current-password';
   $('syEsq').hidden=novo;$('syEsq').setAttribute('aria-expanded','false');$('syAjuda').hidden=true;
   m==='criar'?botLiga():botDesliga();
@@ -1624,37 +1742,53 @@ function syModo(m){
 }
 const syFoco=()=>$($('syNomeBox').hidden?'syCod':'syNome').focus();
 function syAbrir(m){
-  $('syForm').reset();$('syCod').type=$('syCod2').type='password';syModo(m);
+  $('syForm').reset();syOlho(false);syModo(m);
   if(m==='trocar')$('syNome').value=perfil?.nome||'';
   if(!$('syDlg').open)$('syDlg').showModal();
-  /* no celular, o teclado cobriria a explicação de quem vai criar */
-  if(m==='criar'&&mqCoarse.matches){$('syTitle').tabIndex=-1;$('syTitle').focus()}else syFoco();
+  syFoca(m);
 }
+/* no celular, o teclado cobriria a explicação de quem vai criar */
+function syFoca(m){if(m==='criar'&&mqCoarse.matches){$('syTitle').tabIndex=-1;$('syTitle').focus()}else syFoco()}
 $('syTroca').addEventListener('click',()=>{syModo('entrar');syFoco()});
-$('syAbaC').addEventListener('click',()=>{if(syM!=='criar')syModo('criar')});$('syAbaE').addEventListener('click',()=>{if(syM!=='entrar')syModo('entrar')});
+$('syOuB').addEventListener('click',()=>{syModo(syM==='criar'?'entrar':'criar');syFoca(syM)});
 $('syUsa').addEventListener('click',()=>{syModo('reserva');$($('syNome').value.trim()?'syRes':'syNome').focus()});
 $('syEsq').addEventListener('click',()=>{const a=$('syAjuda').hidden;$('syAjuda').hidden=!a;$('syEsq').setAttribute('aria-expanded',a);if(a)$('syAjuda').scrollIntoView({block:'nearest'})});
 $('syClose').addEventListener('click',()=>$('syDlg').close());
-$('syDlg').addEventListener('close',botDesliga);
+$('syDlg').addEventListener('close',()=>{botDesliga();quer=null});
+/* marcar exige perfil. Sem perfil, a janela de criar abre e a marcação pedida fica guardada em "quer", para ser feita logo depois.
+   Tirar uma marcação antiga, de antes dessa regra, continua possível */
+let quer=null;
+const semPerfil=()=>!!API&&mode==='local'&&!le('radar-chave');
+function pedePerfil(a,v,id){quer={a,v,id};syAbrir('criar')}
+function fazQuer(q){
+  if(!q)return '';
+  if(q.a==='follow')patchItem(q.id,{follow:true});
+  else if(q.a==='dec')patchItem(q.id,{decision:q.v,wentAt:q.v==='fui'?todayStr():''});
+  else{act('more',null,q.id);act('note',null,q.id);return ''}
+  return 'Evento salvo. ';
+}
+/* o motivo de pedir o perfil, na janela aberta por uma marcação */
+const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'acompanhar':quer.a==='dec'?'marcar':'anotar algo em'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
 function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre}
 $('pf').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.id==='pfEntrar')syAbrir('criar');
+  if(b.id==='pfEntrar')syAbrir('entrar');else if(b.id==='pfCriar')syAbrir('criar');
   else if(b.id==='pfBtn')pfMenu($('pfMenu').hidden);
   else{pfMenu(false);$('pfBtn').focus();if(b.id==='sySair')sair();else if(b.id==='syCodT')syAbrir('trocar');else if(b.id==='syRsv')rvAbrir();else if(b.id==='syExc')exAbrir();else cvAbrir()}
 });
 $('pf').addEventListener('keydown',e=>{if(e.key==='Escape'&&$('pfMenu')&&!$('pfMenu').hidden){pfMenu(false);$('pfBtn').focus()}});
 $('pf').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('pf').contains(e.relatedTarget))pfMenu(false)});
 document.addEventListener('pointerdown',e=>{if(!$('pf').contains(e.target))pfMenu(false)});
-$('syVer').addEventListener('change',e=>{$('syCod').type=$('syCod2').type=e.target.checked?'text':'password'});
+function syOlho(v){$('syCod').type=$('syCod2').type=v?'text':'password';$('syVer').textContent=v?'Esconder':'Mostrar';$('syVer').setAttribute('aria-pressed',v);$('syVer').setAttribute('aria-label',v?'Esconder a senha':'Mostrar a senha')}
+$('syVer').addEventListener('click',()=>syOlho($('syCod').type==='password'));
 $('syForm').addEventListener('input',()=>{$('syErr').textContent=''});
 $('syForm').addEventListener('submit',async e=>{
   e.preventDefault();
   const nome=$('syNome').value.trim(),c=$('syCod').value.trim(),m=syM,novo=m!=='entrar',ok=$('syOk'),er=(t,id)=>{$('syErr').textContent=t;$(id)?.focus()};
   if(!/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nomeId(nome)))return er('Digite um nome de 2 a 30 letras ou números.','syNome');
   if(m==='reserva'&&$('syRes').value.replace(/[^a-z0-9]/gi,'').length!==20)return er('A chave reserva tem 20 letras e números. Confira se está completa.','syRes');
-  if(c.length<10)return er('O código precisa ter pelo menos 10 caracteres.','syCod');
-  if(novo&&m!=='criar'&&$('syCod2').value.trim()!==c)return er('Os dois códigos não são iguais.','syCod2');
+  if(c.length<10)return er('Use pelo menos 10 caracteres na senha.','syCod');
+  if(novo&&m!=='criar'&&$('syCod2').value.trim()!==c)return er('As duas senhas não são iguais.','syCod2');
   if(ok.getAttribute('aria-busy')==='true')return;
   ok.setAttribute('aria-busy','true');ok.textContent=MODOS[m].vai;$('syErr').textContent='';
   try{
@@ -1663,18 +1797,18 @@ $('syForm').addEventListener('submit',async e=>{
       while(syOn)await new Promise(r=>setTimeout(r,100));
       const d=await api('/trocar',chave,{nova:k});
       chave=k;guarda('radar-chave',k);setPerfil(d.perfil);$('syDlg').close();syncJa(0);
-      toast('Código trocado. Nos outros aparelhos, entre com o código novo.');return;
+      toast('Senha trocada. Nos outros aparelhos, entre com a senha nova.');return;
     }
     const d=m==='criar'?await api('/criar',k,{nome,prova:await botProva()}):m==='reserva'?await api('/redefinir',k,{nome,reserva:$('syRes').value}):await api('/sync',k,{});
     /* aparelho que era de outro perfil: não mistura as marcações */
     let antes=null;try{antes=JSON.parse(le('radar-perfil')||'null')}catch{}
     if(antes&&antes.id!==d.perfil.id)limparLocal();
     guarda('radar-chave',k);guarda('radar-convite',null);
-    $('syDlg').close();setPerfil(d.perfil);await ligar(k,true);render();
-    if(novo){rvAbrir(m==='criar'?`Perfil criado, ${d.perfil.nome}! `:`Código novo salvo, ${d.perfil.nome}! `);return}
-    toast(`Você entrou como ${d.perfil.nome}.`);
+    const q=quer;$('syDlg').close();setPerfil(d.perfil);await ligar(k,true);render();const feito=fazQuer(q);
+    if(novo&&!d.ja){rvAbrir(m==='criar'?`Perfil criado, ${d.perfil.nome}! ${feito}`:`Senha nova salva, ${d.perfil.nome}! `);return}
+    toast(d.ja?`Você já tinha esse perfil. Entrou como ${d.perfil.nome}. ${feito}`:`Você entrou como ${d.perfil.nome}. ${feito}`);
   }catch(err){
-    er({codigo:m==='trocar'?'Este aparelho não está mais conectado. Entre de novo.':'Nome ou código incorreto.',reserva:'Nome ou chave reserva incorretos.',robo:'Não consegui confirmar que você é uma pessoa. Tente de novo.',verificacao:'A verificação contra robôs não respondeu. Se você usa bloqueador de anúncios, pause para este site e tente de novo.',limite:'Muitos perfis foram criados hoje. Tente de novo amanhã. Enquanto isso, suas marcações ficam salvas neste navegador.',nome:'Esse nome já está em uso. Escolha outro.',nome_invalido:'Esse nome não pode ser usado. Escolha outro.',espera:'Muitas tentativas. Espere 15 minutos.'}[err.cod]||'Não consegui conectar. Confira a internet e tente de novo.',err.cod==='nome'?'syNome':'');
+    er({codigo:m==='trocar'?'Este aparelho não está mais conectado. Entre de novo.':'Nome ou senha incorretos.',reserva:'Nome ou chave reserva incorretos.',robo:'Não consegui confirmar que você é uma pessoa. Tente de novo.',verificacao:'A verificação contra robôs não respondeu. Se você usa bloqueador de anúncios, pause para este site e tente de novo.',limite:'Muitos perfis foram criados hoje. Tente de novo amanhã.',nome:'Esse nome já está em uso. Se o perfil é seu, toque em Entrar. Se não, escolha outro nome.',nome_invalido:'Esse nome não pode ser usado. Escolha outro.',espera:'Muitas tentativas. Espere 15 minutos.'}[err.cod]||'Não consegui conectar. Confira a internet e tente de novo.',err.cod==='nome'?'syNome':'');
   }finally{ok.removeAttribute('aria-busy');ok.textContent=MODOS[syM].ok;if(syM==='criar'&&botTok)botNova()}
 });
 /* chave reserva: aparece só uma vez; vem = frase de quem acabou de criar o perfil ou o código */
@@ -1682,7 +1816,7 @@ let rvVez=0;
 function rvAbrir(vem){
   rvVez++;$('rvTxt2').hidden=$('rvFim').hidden=true;$('rvTxt2').textContent=$('rvErr').textContent='';
   $('rvOk').removeAttribute('aria-busy');$('rvOk').textContent='Criar chave reserva';
-  $('rvTxt').textContent=(vem||'')+'Se você esquecer o código, a chave reserva permite criar outro e entrar de novo, sem depender de ninguém.'+(perfil?.reserva?' Criar uma nova cancela a anterior.':'');
+  $('rvTxt').textContent=(vem||'')+'Se você esquecer a senha, a chave reserva permite criar outra e entrar de novo, sem depender de ninguém.'+(perfil?.reserva?' Criar uma nova cancela a anterior.':'');
   if(!$('rvDlg').open)$('rvDlg').showModal();$('rvOk').focus();
 }
 $('rvOk').addEventListener('click',async()=>{
@@ -1803,7 +1937,7 @@ function useLocal(msg){
   if(s){items=s.items||{};meta={...DEFAULT_META,...(s.meta||{})}}
   /* traz marcações por um link "#marcas=..."; nunca substitui o que já está neste navegador */
   const mk=/^#marcas=([\w-]+)$/.exec(location.hash);
-  if(mk){
+  if(mk&&!semPerfil()){
     try{
       const inn=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(mk[1].replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));
       for(const e of EV){const x=inn[e.id];if(!x||items[e.id])continue;
@@ -1813,8 +1947,8 @@ function useLocal(msg){
         items[e.id]=o}
       lsSet();
     }catch(err){console.error(err)}
-    history.replaceState(null,'',location.pathname);
   }
+  if(mk)history.replaceState(null,'',location.pathname);
   syncMsg=msg;
   const k=le('radar-chave');
   if(k)try{perfil=JSON.parse(le('radar-perfil')||'null')}catch{}
@@ -1825,10 +1959,10 @@ function useLocal(msg){
 /* ---------- eventos da interface ---------- */
 function act(a,b,id){
   const it=items[id]||{};
-  if(a==='follow')patchItem(id,{follow:!it.follow});
-  else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.')}
+  if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
+  else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.');}
   else if(a==='more'){curId=id;const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg()}
-  else if(a==='note'){openNotes.add(id);renderDlg();document.getElementById('n-'+id)?.focus()}
+  else if(a==='note'){if(semPerfil())return pedePerfil(a,'',id);openNotes.add(id);renderDlg();document.getElementById('n-'+id)?.focus()}
   else if(a==='cancel'){openNotes.delete(id);delete drafts[id];renderDlg()}
   else if(a==='save'){const v=(drafts[id]??it.note??'').trim();openNotes.delete(id);delete drafts[id];patchItem(id,{note:v,noteAt:new Date().toISOString()})}
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
@@ -1922,7 +2056,10 @@ async function start(hot){
   restore(hot);
   const casca=document.documentElement.classList;casca.add('carr');
   $('count').innerHTML='<b>0</b> eventos';renderQuick();renderDias();cascaSub();
+  const pAd=COM_AD?fetch('anuncios.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null):null;
+  if(COM_AD)$('pvAd').textContent='O Ilha em Cartaz é gratuito e não vende seus dados. A agenda pode ter anúncios, sempre com a etiqueta Publicidade, Apoio ou Promovido. Eles não usam cookies e não acompanham você.';
   try{const r=await (window.pedeEV||fetch('events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){casca.remove('carr');$('out').innerHTML='<div class="empty">Não consegui carregar a lista de eventos. Recarregue a página.</div>';return}
+  const dAd=await Promise.race([pAd,new Promise(r=>setTimeout(r,1500))]);if(dAd)AD={anuncios:dAd.anuncios||[],promovidos:dAd.promovidos||[]};
   fetch('status.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
     const m=/^(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)$/.exec(d.atualizado);if(!m)return;
     atual=d.atualizado;renderSub();
