@@ -904,7 +904,9 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </form></dialog>
 <dialog id="pvDlg" aria-labelledby="pvTitle"><div class="evd syf pv">
  <div class="top"><h2 id="pvTitle" tabindex="-1">Privacidade</h2><button type="button" class="xbtn" id="pvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p>O Ilha em Cartaz é gratuito, não tem anúncios, não mede sua visita e não vende dados.</p>
+ <p>O Ilha em Cartaz é gratuito, não tem anúncios e não vende dados.</p>
+ <h3>Contagem de visitas</h3>
+ <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações, notas e buscas não entram nessa contagem.</p>
  <h3>Sem perfil</h3>
  <p>Suas marcações e notas ficam só no seu navegador. Para apagar, limpe os dados do site nele.</p>
  <h3>Com perfil</h3>
@@ -1942,6 +1944,12 @@ async function start(hot){
 })();
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
 }
+/* contagem de visitas (Cloudflare Web Analytics): sem cookies, só no endereço oficial, depois que a página carregou.
+   O código abaixo é público. spa:false = uma visualização por abertura, sem contar cliques em filtros. */
+if(location.hostname==='ilhaemcartaz.com.br')addEventListener('load',()=>{
+  const s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';
+  s.dataset.cfBeacon='{"token":"8acfd049566a41899cfa3e519b79c457","spa":false}';document.body.append(s);
+});
 </script>
 <div id="pronto" hidden></div>
 </body>
