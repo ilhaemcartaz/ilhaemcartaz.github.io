@@ -17,3 +17,10 @@ Cada pessoa pode excluir o próprio perfil no menu do nome (o dono vê a opção
 `servico/migracao-perfis.sql` leva o perfil único antigo para o novo formato, sem apagar nada.
 
 As marcações e notas não ficam neste repositório.
+
+## Medições e buscadores
+
+- Visitas: Cloudflare Web Analytics, sem cookies.
+- Cliques e rolagem: Microsoft Clarity (projeto zxuigkvd67), com cookies desligados e máscara estrita no painel. Se isso mudar, atualize antes o aviso de privacidade.
+- Google Search Console: confirmado pelo arquivo `google0671390c16cceff9.html`. Não apague.
+- Ahrefs: confirmado pela etiqueta `ahrefs-site-verification` no `index.html`. Não apague.

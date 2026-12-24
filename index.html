@@ -17,6 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ilustração da Ponte Hercílio Luz com o título Agenda cultural de Florianópolis">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="ahrefs-site-verification" content="4a74fded6dbffcd37350b6f3cc1ce5ab0461f1e9a2b8af857cff4adf8f0d2b33">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ilha em Cartaz","url":"https://ilhaemcartaz.com.br/","inLanguage":"pt-BR","sameAs":["https://www.instagram.com/ilhaemcartaz/"],"description":"Shows, teatro e exposições em Florianópolis, com data, horário, local e preço. Agenda gratuita, atualizada todos os dias."}</script>
 <meta name="theme-color" content="#fffaf7">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -910,6 +911,8 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <p>O Ilha em Cartaz é gratuito, não tem anúncios e não vende dados.</p>
  <h3>Contagem de visitas</h3>
  <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações, notas e buscas não entram nessa contagem.</p>
+ <h3>Como o site é usado</h3>
+ <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome, código e notas. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
  <h3>Sem perfil</h3>
  <p>Suas marcações e notas ficam só no seu navegador. Para apagar, limpe os dados do site nele.</p>
  <h3>Com perfil</h3>
@@ -918,7 +921,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <p>Quando alguém cria um perfil, guardamos o mesmo tipo de registro por cerca de um dia, para limitar cadastros em massa. Nessa hora, a Cloudflare também confere se é uma pessoa, com uma ferramenta chamada Turnstile, que analisa dados do navegador e do aparelho. Quem não cria perfil não passa por essa verificação.</p>
  <h3>Quem tem acesso</h3>
  <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados, então não escreva nada íntimo nas notas.</p>
- <p>Os dados dos perfis ficam na Cloudflare, e a página, no GitHub. As letras vêm do Google. Essas empresas recebem seu endereço de internet quando você abre o site e podem guardar dados fora do Brasil. O Claude, da Anthropic, ajuda a cuidar da agenda e lê o nome e o horário dos cadastros novos.</p>
+ <p>Os dados dos perfis ficam na Cloudflare, e a página, no GitHub. As letras vêm do Google, e os registros de uso ficam na Microsoft. Essas empresas recebem seu endereço de internet quando você abre o site e podem guardar dados fora do Brasil. O Claude, da Anthropic, ajuda a cuidar da agenda e lê o nome e o horário dos cadastros novos.</p>
  <h3>Como excluir</h3>
  <p>Clique no seu nome, no topo, e em “Excluir meu perfil”. O perfil some na hora. Cópias de segurança automáticas podem durar até 30 dias. Em outros aparelhos seus, limpe também os dados do site. Só o perfil que administra o site não pode ser excluído por ali.</p>
  <h3>Responsável e contato</h3>
@@ -1950,6 +1953,9 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 if(location.hostname==='ilhaemcartaz.com.br')addEventListener('load',()=>{
   const s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';
   s.dataset.cfBeacon='{"token":"8acfd049566a41899cfa3e519b79c457","spa":false}';document.body.append(s);
+  /* cliques e rolagem (Microsoft Clarity): no painel de lá, cookies desligados e textos escondidos (modo estrito). Não mudar sem rever a privacidade */
+  window.clarity??=function(){(clarity.q??=[]).push(arguments)};
+  setTimeout(()=>{const c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/zxuigkvd67';document.body.append(c)},1500);
 });
 </script>
 <div id="pronto" hidden></div>
