@@ -54,7 +54,7 @@ async function criar(env, h, c, { ip, ipTxt, origem }) {
   if (nome.length > 30 || !/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nid)) return json({ erro: 'nome_invalido' }, 400);
   /* repetir o mesmo pedido (internet caiu na volta) não dá erro */
   const ja = await env.DB.prepare('SELECT id, nome, dono FROM perfis WHERE acesso = ?1 AND nome_id = ?2').bind(h, nid).first();
-  if (ja) return json({ perfil: publico(ja) });
+  if (ja) return json({ perfil: publico(ja), ja: true });
   const agora = Date.now(), desde = agora - DIA;
   const n = await env.DB.prepare('SELECT COUNT(*) AS todos, COALESCE(SUM(ip = ?1), 0) AS daqui FROM cadastros WHERE em > ?2').bind(ip, desde).first();
   if (n.daqui >= MAX_CADASTROS_IP || n.todos >= MAX_CADASTROS) return json({ erro: 'limite' }, 429);
