@@ -113,7 +113,7 @@
     "area": "Lagoa da Conceição",
     "why": "Show de Natal do Dazaranha no John Bull, na Lagoa da Conceição. Classificação 16 anos.",
     "url": "https://meaple.com.br/johnbullfloripa/nataldodazaranha",
-    "src": "Meaple (venda oficial do John Bull; sem preços na página) e De Olho na Ilha (preços)",
+    "src": "Meaple (venda oficial do John Bull)",
     "ver": "oficial",
     "base": 3,
     "tags": [
@@ -122,10 +122,10 @@
     ],
     "added": "2026-12-21",
     "free": false,
-    "inteira": "R$ 80,00",
-    "pnote": "Valores do De Olho na Ilha, conferidos em 10/12/2026: inteira do lote 1 R$ 80,00; meia R$ 50,00 e solidário R$ 55,00 (1 kg de alimento), lote 2. A página da Meaple não exibe preços.",
-    "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "inteira": "R$ 100,00",
+    "pnote": "Inteira do lote 2. Meia R$ 70,00 e solidário R$ 75,00 com 1 kg de alimento (lote 4). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "updated": "2026-12-24T07:02",
+    "checado": "2026-12-24"
   },
   {
     "id": "arvo-2027",
@@ -635,7 +635,7 @@
     "free": true,
     "pnote": null,
     "inteira": null,
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "muitas-maos-bpsc",
@@ -772,10 +772,10 @@
     "free": false,
     "inteira": "R$ 10,00",
     "pnote": "Valor exibido na Shotgun; a página não separa inteira e meia.",
-    "why": "Noite de grunge no Frostbier Pub (Rua Nunes Machado, 104, Centro), com a banda Grit Revenge tocando repertório do Nirvana (Bleach, Incesticide, Nevermind e In Utero). Fonte é a Shotgun, sem página própria da casa.",
+    "why": "A Shotgun recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Noite de grunge no Frostbier Pub (Rua Nunes Machado, 104, Centro), com a banda Grit Revenge tocando repertório do Nirvana (Bleach, Incesticide, Nevermind e In Utero). Fonte é a Shotgun, sem página própria da casa.",
     "url": "https://shotgun.live/pt-br/events/natal-grunge-no-frostbier-pub-com-a-grit-revenge",
     "src": "Shotgun (plataforma de venda)",
-    "ver": "imprensa",
+    "ver": "confirmar",
     "base": 3,
     "tags": [
       "rock",
@@ -783,8 +783,8 @@
       "bar"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-21T12:00",
-    "checado": "2026-12-21"
+    "updated": "2026-12-24T07:02",
+    "checado": "2026-12-24"
   },
   {
     "id": "mad-professor-regiane-cordeiro-derraiz",
@@ -850,10 +850,10 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 80,00",
-    "pnote": "Valores do De Olho na Ilha, consultados em 15/12/2026 às 9h58. Inteira do lote 1. Taxa de serviço da Meaple à parte. Os lotes mudam. Meia R$ 40,00 e solidário R$ 40,00 (lote 1).",
+    "pnote": "Inteira do lote 1. Meia ou solidário R$ 40,00, com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "why": "Noite de forró no John Bull, com a banda Erva Rasteira, a DJ Iana e o Trio Cascaes.",
-    "url": "https://www.deolhonailha.com.br/florianopolis/noticias/john-bull-floripa-agenda-fim-de-ano-2026/",
-    "src": "De Olho na Ilha",
+    "url": "https://meaple.com.br/johnbullfloripa/noite-brasileira-tudoviraforro",
+    "src": "Meaple (venda de ingressos do John Bull)",
     "ver": "imprensa",
     "base": 3,
     "tags": [
@@ -863,7 +863,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "john-bull-rappa-natiruts-29-12",
@@ -876,7 +876,7 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 23/12/2026.",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "why": "Tributo a O Rappa e Natiruts pela Banda Lado A Lado B, com convidados, no John Bull.",
     "url": "https://meaple.com.br/johnbullfloripa/especial-o-rappa-x-natiruts-com-a-banda-lado-a-lado-b",
     "src": "Meaple (venda de ingressos do John Bull)",
@@ -890,7 +890,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T00:06",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "john-bull-pre-reveillon-ed1000sons-30-12",
@@ -898,15 +898,15 @@
     "cat": "Show",
     "start": "2026-12-30",
     "end": "2026-12-30",
-    "time": "Portões 20h, show 22h30. 18+",
+    "time": "Portões 20h, show 22h30, até 2h. 16+ na Meaple, 18+ no Pensa no Evento",
     "venue": "John Bull Pub Floripa",
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do 1º lote. Meia ou solidário R$ 40,00, com 1 kg de alimento (2º lote). Taxa de 12% à parte. Os lotes mudam. Visto em 23/12/2026.",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "why": "Pré-réveillon no John Bull com Ed1000sons e banda, no projeto Eu Só Quero Amar.",
-    "url": "https://www.pensanoevento.com.br/eventos/114625/pre-reveillon-c-ed1000sons-eu-so-quero-amar",
-    "src": "Pensanoevento (venda de ingressos); o horário do show está no De Olho na Ilha",
+    "url": "https://meaple.com.br/johnbullfloripa/pre-reveillon-com-ed1000sons-eu-so-quero-amar",
+    "src": "Meaple (venda de ingressos do John Bull)",
     "ver": "imprensa",
     "base": 2,
     "tags": [
@@ -916,7 +916,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T00:06",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "john-bull-rock-90-2000-02-01",
@@ -929,10 +929,10 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Valores do De Olho na Ilha, consultados em 15/12/2026 às 9h58. Inteira do lote 1. Taxa de serviço da Meaple à parte. Os lotes mudam. Meia R$ 30,00 e solidário R$ 35,00 (lote 1).",
+    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "why": "Noite de rock dos anos 90 e 2000 no John Bull, com as bandas Jah Eh e O Fluxo.",
-    "url": "https://www.deolhonailha.com.br/florianopolis/noticias/john-bull-floripa-agenda-fim-de-ano-2026/",
-    "src": "De Olho na Ilha",
+    "url": "https://meaple.com.br/johnbullfloripa/rock-anos-90-e-2000-banda-jah-eh",
+    "src": "Meaple (venda de ingressos do John Bull)",
     "ver": "imprensa",
     "base": 3,
     "tags": [
@@ -942,7 +942,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "hirax-ratos-de-porao-rattus-john-bull",
@@ -1047,8 +1047,8 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "pnote": "Pista, 1º lote. Mezanino R$ 50,00, mesa para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Pista, 1º lote. Mezanino R$ 50,00, mesa para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "franz-dudu-fileti-28-12",
@@ -1201,7 +1201,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "delfino-146-arele-comadres-12-01",
@@ -1264,10 +1264,10 @@
     "area": "Florianópolis",
     "free": false,
     "inteira": null,
-    "why": "Show de reggae roots da banda Wadada no Ovelha Negra Collective, na Praia do Santinho.",
+    "why": "A TocaOnde recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Show de reggae roots da banda Wadada no Ovelha Negra Collective, na Praia do Santinho.",
     "url": "https://tocaonde.com.br/events/394616-wadada-ovelha-negra-collective-florianopolis",
     "src": "TocaOnde (agregador), que reproduz o post da casa",
-    "ver": "imprensa",
+    "ver": "confirmar",
     "base": 3,
     "tags": [
       "bar",
@@ -1275,8 +1275,8 @@
       "banda local"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T17:34",
-    "checado": "2026-12-23"
+    "updated": "2026-12-24T07:02",
+    "checado": "2026-12-24"
   },
   {
     "id": "galeria-lama-dandara-negra-si-23-12",
@@ -1315,10 +1315,10 @@
     "area": "Florianópolis",
     "free": false,
     "inteira": null,
-    "why": "Samba de Natal com Preta Vivi, Thiago Guieiro e Diogo do Cavaco na Casa Odara.",
+    "why": "A TocaOnde recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Samba de Natal com Preta Vivi, Thiago Guieiro e Diogo do Cavaco na Casa Odara.",
     "url": "https://tocaonde.com.br/events/422429-preta-vivi-casa-odara-florianopolis",
     "src": "TocaOnde (agregador), que reproduz o post da casa",
-    "ver": "imprensa",
+    "ver": "confirmar",
     "base": 3,
     "tags": [
       "bar",
@@ -1326,8 +1326,8 @@
       "Natal"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T17:34",
-    "checado": "2026-12-23"
+    "updated": "2026-12-24T07:02",
+    "checado": "2026-12-24"
   },
   {
     "id": "nidus-naquela-mesa-27-12",
@@ -1390,7 +1390,7 @@
     "venue": "Garden Family & Friends",
     "area": "Campeche",
     "free": false,
-    "inteira": "R$ 60,00",
+    "inteira": "R$ 80,00",
     "why": "Roda de samba e pagode com o SoulSamba no Garden Family & Friends (Av. Campeche, 3050), em clima de pré-réveillon. A página não informa a hora do show.",
     "url": "https://www.pensanoevento.com.br/eventos/113642/sextinha-no-garden",
     "src": "Pensa no Evento (plataforma de venda)",
@@ -1402,9 +1402,9 @@
       "pagode"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T08:13",
-    "pnote": "Ingresso do 1º lote. O lote promocional esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "updated": "2026-12-24T07:02",
+    "pnote": "Ingresso do 2º lote. O lote promocional e o 1º esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "zemane-roda-ginga-mulher-23-12",
@@ -1454,9 +1454,9 @@
       "jam"
     ],
     "added": "2026-12-21T12:00",
-    "pnote": "Ingresso único, 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
+    "pnote": "Ingresso único, 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "lamacau-tributo-chico-science-bugio-25-12",
@@ -1480,9 +1480,9 @@
       "Nação Zumbi"
     ],
     "added": "2026-12-21T12:00",
-    "pnote": "Ingresso do 2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
+    "pnote": "Ingresso do 2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "garden-kamisa-10-29-12",
@@ -1707,8 +1707,8 @@
     "updated": "2026-12-23T00:06",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Pista individual, 2º lote. Só a manhã R$ 80,00, manhã e noite R$ 120,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Pista individual, 2º lote. Só a manhã R$ 80,00, manhã e noite R$ 120,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "reveillon-bosque-2027",
@@ -1809,8 +1809,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Valor do cartaz do evento. A página não abriu a lista de assentos. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Lugar no bar ou em mesa alta, 1º lote. Mesa para dois R$ 120,00, para quatro R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "jazzinn-joao-bosco-djavan-haash-30-12",
@@ -2512,8 +2512,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Ingresso individual do 4º lote. Os lotes 2 e 3 esgotaram. Dupla R$ 130,00. Taxa de 12% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Ingresso individual do 4º lote. Os lotes 2 e 3 esgotaram. Dupla R$ 130,00. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "felp22-deraiz-08-01",
@@ -2562,8 +2562,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "Ingresso do 1º lote, com taxa de R$ 2,50 à parte. Bangalôs e lounges à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Ingresso do 1º lote, com taxa de R$ 2,50 à parte. Bangalôs e lounges à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "yunk-vino-classico-da-mole-09-01",
@@ -2613,8 +2613,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Ingresso do 2º lote. Grupo de quatro pessoas R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Ingresso do 2º lote. Grupo de quatro pessoas R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "forrozin-sunset-casa-dipraia-27-12",
@@ -2727,7 +2727,7 @@
     "time": "Portas 20h, show 22h, até 1h. Livre",
     "venue": "Secreto Listening Bar",
     "area": "Centro",
-    "why": "Clássicos de hard rock e heavy metal: Black Sabbath, Deep Purple, Ozzy Osbourne, Rainbow, Dio e Whitesnake.",
+    "why": "Ingressos esgotados na página de venda. Clássicos de hard rock e heavy metal: Black Sabbath, Deep Purple, Ozzy Osbourne, Rainbow, Dio e Whitesnake.",
     "url": "https://www.pensanoevento.com.br/eventos/114809",
     "src": "Pensa no Evento (plataforma de venda)",
     "ver": "imprensa",
@@ -2738,11 +2738,11 @@
       "tributo"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Ingresso individual, banquetas e mesas para dois apareciam esgotados; confira na página se restam mesas maiores. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Em 24/12/2026 a página de venda mostrava esgotados o ingresso individual, as banquetas e as mesas. O valor era o do 1º lote.",
+    "checado": "2026-12-24"
   },
   {
     "id": "janela-sonora-secreto-07-01",
@@ -2895,8 +2895,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "system-of-a-down-on-the-system-balburdia-26-12",
@@ -2921,8 +2921,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 30,00",
-    "pnote": "2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "foo-fighters-easy-target-balburdia-27-12",
@@ -3307,8 +3307,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 50,00",
-    "pnote": "Bar ou mesa no salão. Os lugares com vista parcial esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Bar ou mesa no salão. Os lugares com vista parcial esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "negamanda-delfino-146-09-01",
@@ -4047,7 +4047,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "green-tea-secreto-21-01",
@@ -4463,8 +4463,8 @@
     "updated": "2026-12-23T13:15",
     "free": true,
     "inteira": null,
-    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "dandara-manoela-djavan-o-araca-26-12",
@@ -4491,7 +4491,7 @@
     "free": false,
     "inteira": "R$ 40,00",
     "pnote": "Pista, 1º lote. Taxa de R$ 4,00 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "checado": "2026-12-24"
   },
   {
     "id": "samba-danilo-de-olinda-o-araca-27-12",
@@ -4515,8 +4515,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "matheus-souto-o-araca-29-12",
@@ -4540,8 +4540,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis com nome na lista. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis com nome na lista. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
   },
   {
     "id": "forro-bembao-o-araca-30-12",
@@ -4618,5 +4618,891 @@
     "inteira": "R$ 25,00",
     "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 23/12/2026.",
     "checado": "2026-12-23"
+  },
+  {
+    "id": "cem-palavras-para-a-neve-cic-23-01",
+    "name": "Cem Palavras para a Neve",
+    "cat": "Teatro",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "time": "20h, até 21h. 12+",
+    "venue": "CIC (Centro Integrado de Cultura)",
+    "area": "Agronômica",
+    "why": "Monólogo da dramaturga Tatty Hennessy, dirigido e interpretado por Sophia Greggio: uma adolescente de 15 anos parte para o Polo Norte depois de perder o pai. A página cita a Sala Gilberto Gerlach e também a sala Multimídia do CIC: confira a sala no dia.",
+    "url": "https://www.pensanoevento.com.br/eventos/115454",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "teatro",
+      "monólogo",
+      "artistas mulheres"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 72,00",
+    "pnote": "Ingresso único, 1º lote. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-dazaranha-entre-cantos-08-01",
+    "name": "Dazaranha, Entre Cantos",
+    "cat": "Show",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "A banda catarinense toca o álbum Entre Cantos e os sucessos de mais de 30 anos de carreira.",
+    "url": "https://meaple.com.br/johnbullfloripa/dazaranha-entre-cantos",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "bar",
+      "banda local",
+      "rock brasileiro"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 60,00",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-banda-tnt-40-anos-09-01",
+    "name": "Banda TNT, Tour 40 Anos (data extra)",
+    "cat": "Show",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Data extra da turnê de 40 anos da banda de rock gaúcha, aberta depois que a primeira apresentação na casa esgotou.",
+    "url": "https://meaple.com.br/johnbullfloripa/banda-tnt-tour-40-anos-extra",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "bar",
+      "rock brasileiro"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 160,00",
+    "pnote": "Inteira do lote 1. Meia ou solidário R$ 120,00, com 1 kg de alimento (lote 3). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-sintonize-tati-portella-15-01",
+    "name": "Sintonize e Tati Portella",
+    "cat": "Show",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Noite de reggae nacional: Tati Portella canta \"Iemanjá\" e \"Versos Simples\", e a Sintonize mostra versões de MPB em reggae.",
+    "url": "https://meaple.com.br/johnbullfloripa/sintonize-e-tati-portella",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "reggae"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 60,00",
+    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-legiao-andre-frateschi-16-01",
+    "name": "Especial Legião Urbana, com André Frateschi",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "Portões 20h, show 23h, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "O ator e cantor André Frateschi interpreta o repertório da Legião Urbana.",
+    "url": "https://meaple.com.br/johnbullfloripa/legiaourbanaandrefrateschi",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "bar",
+      "tributo",
+      "rock brasileiro"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 100,00",
+    "pnote": "Inteira promocional. Meia R$ 60,00 (lote 2) e solidário R$ 85,00 com 1 kg de alimento (lote 3). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-back-doors-band-23-01",
+    "name": "Back Doors Band, tributo ao The Doors",
+    "cat": "Show",
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Banda formada em 1995 que recria os shows do The Doors, com \"Roadhouse Blues\" e \"Peace Frog\" no repertório.",
+    "url": "https://meaple.com.br/johnbullfloripa/back-doors-band-maior-tributo-ao-the-doors-do-brasil",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "tributo",
+      "rock"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 60,00",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-cerati-day-30-01",
+    "name": "4º Cerati Day Brasil, tributo a Soda Stereo e Gustavo Cerati",
+    "cat": "Show",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Primeira edição fora do Rio Grande do Sul. Na banda estão Veco Marques, do Nenhum de Nós, e o argentino Andy Pugliese.",
+    "url": "https://meaple.com.br/johnbullfloripa/4o-cerati-day-brasil-tributo-a-soda-stereo-e-gustavo-cerati-edicao-floripa",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "bar",
+      "tributo",
+      "rock"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 80,00",
+    "pnote": "Inteira do lote 1. Meia ou solidário R$ 40,00, com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-dmitry-spirin-tarakany-05-02",
+    "name": "Dmitry Spirin, Tarakany! 35 anos",
+    "cat": "Show",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "time": "Portões 18h, show 20h, até meia-noite. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "O vocalista da banda russa de punk rock Tarakany!, formada em 1991, faz em Florianópolis um dos dois últimos shows da turnê de 35 anos.",
+    "url": "https://meaple.com.br/johnbullfloripa/dmitry-spirin-ex-tarakany-turne-tarakany-35-anos",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "punk",
+      "internacional"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 180,00",
+    "pnote": "Pista, lote 1. VIP lateral R$ 400,00, VIP em frente ao palco R$ 800,00. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-heitor-gomes-e-amigos-02-2027",
+    "name": "Heitor Gomes e Amigos",
+    "cat": "Show",
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "time": "Portões 20h, show 22h30, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "A página se contradiz sobre a data: o cadastro e a agenda da casa dizem 13/02, e o texto diz sexta, 19/02. O baixista toca clássicos do Charlie Brown Jr. e do CPM 22, com a I.M.D.S. e abertura da Paralelo Rock.",
+    "url": "https://meaple.com.br/johnbullfloripa/heitorgomeseamigos",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "confirmar",
+    "base": 3,
+    "tags": [
+      "bar",
+      "rock brasileiro"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 60,00",
+    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "john-bull-jelusick-14-03",
+    "name": "Jelusick, South America Tour 2027",
+    "cat": "Show",
+    "start": "2027-03-14",
+    "end": "2027-03-14",
+    "time": "Portões 19h, show 21h, até 1h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Banda do vocalista croata Dino Jelusick, que passou pelo Whitesnake e pela Trans-Siberian Orchestra. Abertura da Clash Bulldogs.",
+    "url": "https://meaple.com.br/johnbullfloripa/jelusick-south-america-tour-2027",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "bar",
+      "rock",
+      "internacional"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 149,00",
+    "pnote": "Pista inteira, 1º lote. Meia R$ 74,50. Pacote para duas pessoas R$ 223,50. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "dazaranha-arena-verao-fort-campeche-28-12",
+    "name": "Dazaranha na Arena Verão Fort",
+    "cat": "Show",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "19h às 23h. Livre",
+    "venue": "Estacionamento do Fort Atacadista Campeche",
+    "area": "Campeche",
+    "why": "Ingressos solidários esgotados. Show ao ar livre da banda catarinense, na Rodovia Francisco Magno Vieira, 405. As doações vão para a SEOVE, que acolhe idosas no Campeche.",
+    "url": "https://www.deolhonailha.com.br/florianopolis/noticias/arena-verao-fort-dazaranha-campeche-show-28-dezembro/",
+    "src": "De Olho na Ilha, 23/12/2026",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "banda local",
+      "rock brasileiro"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": null,
+    "pnote": "Ingressos solidários do Sympla esgotados, segundo o De Olho na Ilha. O valor não foi informado.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "bk-vereda-tropical-09-01",
+    "name": "BK",
+    "cat": "Show",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "22h",
+    "venue": "Vereda Tropical",
+    "area": "Barra da Lagoa",
+    "why": "Show do rapper BK na Barra da Lagoa. A página de venda não informa a classificação.",
+    "url": "https://www.ticketbolt.com/event/bk-em-florianopolis",
+    "src": "Ticketbolt (venda de ingressos); data e local também na agenda do Rifferama",
+    "ver": "imprensa",
+    "base": 4,
+    "tags": [
+      "rap"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 220,00",
+    "pnote": "Pista inteira, 3º lote. Meia ou solidário R$ 110,00, com 1 kg de alimento. Frente do palco R$ 220,00. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "floripa-camping-rock-2027",
+    "name": "Festival Floripa Camping Rock",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-17",
+    "time": "De sáb 8h a dom 23h59",
+    "venue": "Rancho Campestre",
+    "area": "Florianópolis",
+    "why": "Festival de rock de dois dias, com opção de acampar, na Rua Expedicionário Braz Laurindo de Souza, 110. A página de venda não traz as bandas.",
+    "url": "https://uticket.com.br/evento/festival-floripa-camping-rock/01MMVSQEK6PW9G",
+    "src": "Uticket (venda de ingressos); data e local também na agenda do Rifferama",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "rock",
+      "festival"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "a partir de R$ 100,00",
+    "pnote": "Inteira para um dia. Dois dias R$ 150,00, dois dias com camping R$ 180,00. Meia pela metade. Taxa à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "2zdinizz-ocean-panorama-29-12",
+    "name": "2ZDinizz, na Ocean",
+    "cat": "Show",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "21h às 6h. 18+",
+    "venue": "Panorama Conceição",
+    "area": "Lagoa da Conceição",
+    "why": "Show nacional de rap e trap de 2ZDinizz, com DJs, em noite da Nossa Virada. A página não informa a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/104140",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "rap",
+      "trap"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "a partir de R$ 100,00",
+    "pnote": "Ingresso feminino, 6º lote. Masculino R$ 150,00, 5º lote. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "nidus-tri-quilha-26-12",
+    "name": "Banda Tri Quilha, Nidus Sessions",
+    "cat": "Show",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "19h às 3h. 18+",
+    "venue": "Nidus",
+    "area": "Rio Tavares",
+    "why": "Música ao vivo com a banda Tri Quilha e o DJ Makal, em noite de som de praia. A página não informa a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/115688",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "banda local"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 30,00",
+    "pnote": "Ingresso individual, 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "jeito-inocente-feeling-lounge-02-01",
+    "name": "Rolezinho do Jeito Inocente",
+    "cat": "Show",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "15h às 22h. 18+",
+    "venue": "Feeling Lounge",
+    "area": "Santo Antônio de Lisboa",
+    "why": "Tarde de pagode com o Jeito Inocente, com Renan Bergmann no sertanejo e o DJ Jean Carlo.",
+    "url": "https://www.pensanoevento.com.br/eventos/115807",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "pagode"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "a partir de R$ 30,00",
+    "pnote": "Ingresso feminino, 1º lote. Masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "samba-madalena-garden-02-01",
+    "name": "Samba Madalena",
+    "cat": "Show",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "16h às 22h. 18+",
+    "venue": "Garden Family & Friends",
+    "area": "Campeche",
+    "why": "Primeira edição do ano da roda Samba Madalena, com cantores convidados.",
+    "url": "https://www.pensanoevento.com.br/eventos/115825",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "samba",
+      "pagode"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 60,00",
+    "pnote": "Ingresso do 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "quarteto-pe-de-cabra-tree-house-02-01",
+    "name": "Quarteto Pé de Cabra, Forró do Tree House",
+    "cat": "Show",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "Casa abre às 18h, show 20h, até 1h. 18+",
+    "venue": "Tree House Bar",
+    "area": "Lagoa da Conceição",
+    "why": "Clássicos do forró e da música brasileira, com repertório de Dominguinhos, Falamansa e João Gomes.",
+    "url": "https://www.pensanoevento.com.br/eventos/115793",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "forró"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "a partir de R$ 20,00",
+    "pnote": "1º lote. 2º lote R$ 35,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "nissin-oriente-deekapz-search-house-03-01",
+    "name": "Nissin (Oriente) e Deekapz, The Search Sessions",
+    "cat": "Show",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "21h às 4h. 18+",
+    "venue": "The Search House",
+    "area": "Barra da Lagoa",
+    "why": "O rapper Nissin, do grupo Oriente, canta na mini ramp da casa, e a dupla Deekapz fecha a noite. A página não informa a hora de cada show.",
+    "url": "https://www.pensanoevento.com.br/eventos/107458",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rap",
+      "dj"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 90,00",
+    "pnote": "Feminino no 3º lote e masculino no 2º, mesmo valor. Taxa de 11% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "entre-elas-bar-do-boni-06-01",
+    "name": "Entre Elas, roda de samba",
+    "cat": "Show",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "time": "Casa abre às 17h, samba 20h, até 2h. Livre",
+    "venue": "Bar do Boni",
+    "area": "Lagoa da Conceição",
+    "why": "Quarta de Verão do Bar do Boni, com o grupo Entre Elas em roda de samba.",
+    "url": "https://www.pensanoevento.com.br/eventos/115707",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "samba",
+      "artistas mulheres"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 20,00",
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "the-grogs-balburdia-07-01",
+    "name": "The Grogs",
+    "cat": "Show",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "time": "Casa abre às 17h, show 20h, até meia-noite. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Rock com uma banda formada há mais de dez anos por médicos.",
+    "url": "https://www.pensanoevento.com.br/eventos/115849",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 10,00",
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "banda-samo-canto-nidus-09-01",
+    "name": "Banda Samo, Canto by Yo Floripa",
+    "cat": "Show",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "17h às 3h. 18+",
+    "venue": "Nidus",
+    "area": "Rio Tavares",
+    "why": "A Banda Samo toca clássicos do rap, de Snoop Dogg a Kendrick Lamar, e os DJs Donnie Jay Donuts, Med e Juanita completam a noite. A página não informa a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/115112",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "hip-hop",
+      "tributo"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 37,00",
+    "pnote": "Lote promocional. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "sextinha-bosque-55-garden-09-01",
+    "name": "Sextinha + Bosque 55: SoulSamba e Bemba Sounds",
+    "cat": "Show",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "Abre às 16h. 18+",
+    "venue": "Garden Family & Friends",
+    "area": "Campeche",
+    "why": "Dois shows: samba e pagode com o SoulSamba, e João Gomes e brasilidades com a Bemba Sounds. A página não informa a hora dos shows.",
+    "url": "https://www.pensanoevento.com.br/eventos/115138",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "samba",
+      "brasilidades"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 50,00",
+    "pnote": "1º lote. O promocional esgotou. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "quintal-do-fe-carnaval-campeche-park-16-01",
+    "name": "Quintal do Fê, Carnaval no Quintal",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "16h à 1h. 18+",
+    "venue": "Campeche Park",
+    "area": "Campeche",
+    "why": "Rodas de samba e baterias de escolas de samba na primeira edição do ano. Os nomes das atrações ainda não foram divulgados.",
+    "url": "https://www.pensanoevento.com.br/eventos/113111",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "samba",
+      "festival"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 70,00",
+    "pnote": "2º lote. O promocional e o 1º esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "forrozin-sunset-graffi-17-01",
+    "name": "Forrózin Sunset, com Quarteto Pé de Cabra",
+    "cat": "Show",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "time": "Abre às 15h, show 19h, até 22h. 18+",
+    "venue": "Graffi Beach House",
+    "area": "Campeche",
+    "why": "Baile de forró à beira-mar, com o Quarteto Pé de Cabra e a DJ Iana.",
+    "url": "https://www.pensanoevento.com.br/eventos/115847",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "forró"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 40,00",
+    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "forrozin-sunset-graffi-31-01",
+    "name": "Forrózin Sunset, com Forró no Pé",
+    "cat": "Show",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "time": "Abre às 15h, show 19h, até 22h. 18+",
+    "venue": "Graffi Beach House",
+    "area": "Campeche",
+    "why": "A página se contradiz sobre a data: o cadastro diz 31/01, e o texto diz 24/01. Baile de forró à beira-mar, com a banda Forró no Pé e o DJ Vick.",
+    "url": "https://www.pensanoevento.com.br/eventos/115848",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "confirmar",
+    "base": 2,
+    "tags": [
+      "forró"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 40,00",
+    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "elas-que-sambam-galeria-lama-21-01",
+    "name": "Elas que Sambam, com Ju Queiroz",
+    "cat": "Show",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "time": "Roda de conversa 18h30, samba 20h. 16+",
+    "venue": "Galeria Lama",
+    "area": "Centro",
+    "why": "Noite de samba feita por mulheres. Começa com roda de conversa, segue com Ju Queiroz e Elas que Sambam e termina com a DJ Núbia.",
+    "url": "https://www.pensanoevento.com.br/eventos/115601",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "samba",
+      "artistas mulheres"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "1º lote. Meia R$ 12,50. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "pagode-tbt-balburdia-30-01",
+    "name": "Churrasquinho na Laje, com Pagode TBT",
+    "cat": "Show",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "time": "Casa abre às 12h, show 13h, até 17h. Livre",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Quatro horas de pagode dos anos 90 e 2000, com entrada gratuita.",
+    "url": "https://www.pensanoevento.com.br/eventos/115796",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "pagode",
+      "gratuito"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": true,
+    "inteira": null,
+    "pnote": "Ingresso gratuito, com retirada pela página. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "brocasito-coffee-shop-30-01",
+    "name": "Brocasito",
+    "cat": "Show",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "time": "22h às 5h. 18+",
+    "venue": "Coffee Shop Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Primeiro show em Florianópolis do trapper de Juazeiro, na Bahia. A página não informa a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/114033",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "trap",
+      "rap"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "R$ 55,00",
+    "pnote": "Ingresso individual, 2º lote. Dupla R$ 95,00, trio R$ 125,00. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "samba-para-jorge-arena-consulado-25-04",
+    "name": "8ª Feijoada Samba para Jorge",
+    "cat": "Show",
+    "start": "2027-04-25",
+    "end": "2027-04-25",
+    "time": "A partir das 11h. Livre",
+    "venue": "Arena Consulado",
+    "area": "Saco dos Limões",
+    "why": "Festa de samba com Neném Maravilha, Sabarah, Patota de Cosme, Juliana D. Passos, Telinho, Ninho Velozo e a banda da casa.",
+    "url": "https://www.pensanoevento.com.br/eventos/113141",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "samba",
+      "festival"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": "a partir de R$ 15,00",
+    "pnote": "Sem feijoada, com 1 kg de alimento. Com feijoada R$ 50,00, valor promocional. Taxa a partir de R$ 2,50 à parte. Visto em 24/12/2026.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "exclusive-os-cabides-la-leuca-desgosto-16-01",
+    "name": "Exclusive os Cabides e La Leuca",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "A confirmar",
+    "venue": "Desgosto",
+    "area": "Centro",
+    "why": "O Rifferama lista a data e a casa. A página da 101 Tickets abriu sem conteúdo em 24/12/2026: falta o horário.",
+    "url": "https://101tickets.com.br/events/details/Exclusive-os-Cabides-e-La-Leuca-no-Desgosto",
+    "src": "Rifferama (agenda)",
+    "ver": "confirmar",
+    "base": 3,
+    "tags": [
+      "bar",
+      "indie"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": null,
+    "pnote": null,
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "lagum-vila-dos-aracas-16-01",
+    "name": "Lagum",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "A confirmar",
+    "venue": "Vila dos Araçás",
+    "area": "Lagoa da Conceição",
+    "why": "O Rifferama lista a data e a casa. A venda é na Ticketmaster, que recusa leitura automática: falta o horário.",
+    "url": "https://rifferama.com/agenda-de-shows-e-eventos-em-santa-catarina/",
+    "src": "Rifferama (agenda)",
+    "ver": "confirmar",
+    "base": 4,
+    "tags": [
+      "pop"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": null,
+    "pnote": null,
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "melhores-do-ano-rifferama-celula-16-01",
+    "name": "Melhores do Ano Rifferama, com Lupino e Cereja Bloom",
+    "cat": "Show",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "A confirmar",
+    "venue": "Célula Showcase",
+    "area": "João Paulo",
+    "why": "O Rifferama lista a data, a casa e as bandas. Falta o horário.",
+    "url": "https://rifferama.com/agenda-de-shows-e-eventos-em-santa-catarina/",
+    "src": "Rifferama (agenda)",
+    "ver": "confirmar",
+    "base": 3,
+    "tags": [
+      "banda local",
+      "música autoral"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": false,
+    "inteira": null,
+    "pnote": null,
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "reveillon-oficial-florianopolis-2027",
+    "name": "Réveillon oficial de Florianópolis, com Sorriso Maroto e Ana Castela",
+    "cat": "Show",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "A partir das 20h",
+    "venue": "Beira-Mar Norte, Beira-Mar Continental, Praia dos Ingleses e Lagoa da Conceição",
+    "area": "Vários bairros",
+    "why": "Shows gratuitos em quatro palcos da Prefeitura. Visto só na lista do Guia Floripa: falta conferir a grade de cada palco em fonte oficial.",
+    "url": "https://guiafloripa.com.br/agenda/eventos-em-florianopolis/reveillon-2027-em-florianopolis-sorriso-maroto-ana-castela-e-mais.php",
+    "src": "Guia Floripa (lista de shows)",
+    "ver": "confirmar",
+    "base": 5,
+    "tags": [
+      "réveillon",
+      "gratuito"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": true,
+    "inteira": null,
+    "pnote": "Entrada gratuita, segundo o Guia Floripa.",
+    "checado": "2026-12-24"
+  },
+  {
+    "id": "ernesto-neto-ananta-ananda-veras",
+    "name": "Ernesto Neto: Ananta Ananda",
+    "cat": "Exposição",
+    "start": "2026-10-17",
+    "end": "2027-04-10",
+    "time": "A confirmar",
+    "venue": "Centro Cultural Veras",
+    "area": "Córrego Grande",
+    "why": "Primeira individual do artista carioca na região, com três esculturas de tecido e especiarias que podem ser tocadas e percorridas. O Guia Floripa não informa os dias e horários de visitação.",
+    "url": "https://guiafloripa.com.br/agenda/eventos-em-florianopolis/ernesto-neto-ananta-ananda-centro-cultural-veras.php",
+    "src": "Guia Floripa",
+    "ver": "confirmar",
+    "base": 5,
+    "tags": [
+      "arte contemporânea",
+      "individual",
+      "gratuito"
+    ],
+    "added": "2026-12-24T07:02",
+    "updated": "2026-12-24T07:02",
+    "free": true,
+    "inteira": null,
+    "pnote": "Entrada gratuita.",
+    "checado": "2026-12-24"
   }
 ]

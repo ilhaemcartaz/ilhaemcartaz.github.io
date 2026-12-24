@@ -6,7 +6,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": null,
-    "nota": "Em 23/12/2026 a página de programação não foi liberada para leitura. Foram lidas a página inicial e a do Teatro Ademir Rosa (cultura.sc.gov.br/espacos/tar-teatro-ademir-rosa), que só mostrava dezembro."
+    "nota": "Em 23/12/2026 e em 24/12/2026 a página de programação não abriu (na segunda vez, por demora). Usar os calendários do CIC e do TAC."
   },
   {
     "nome": "Fundação Cultural Badesc",
@@ -14,8 +14,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Não respondeu a acesso direto em 22/12/2026; tentar pela leitura de páginas ou navegador. Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-24",
+    "nota": "Abre no navegador. É uma lista de notícias, sem ordem de data. Em 24/12/2026 só trazia o edital de 2027 e mostras já encerradas."
   },
   {
     "nome": "SeCArte / UFSC",
@@ -23,8 +23,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-24",
+    "nota": "Abre no navegador. Em 24/12/2026 foi lida só a página inicial, sem evento novo; falta ler a Agenda Cultural."
   },
   {
     "nome": "Sesc SC",
@@ -41,8 +41,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Evento anual."
+    "visita": "2026-12-24",
+    "nota": "Evento anual. Em 24/12/2026 a página inicial não citava datas de 2027; o Guia Floripa mantém 19 a 21/03/2027."
   },
   {
     "nome": "Guia Floripa, teatro e espetáculos",
@@ -50,8 +50,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo. A versão em inglês abriu, mas só trazia eventos de março de 2026."
+    "visita": "2026-12-24",
+    "nota": "Teatro. Abre no navegador. Traz data, local e link de venda. Mistura humor de clube, que fica de fora."
   },
   {
     "nome": "Guia Floripa, shows",
@@ -59,8 +59,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-24",
+    "nota": "Abre no navegador, em 5 páginas (?paged=2). Em 24/12/2026 foram lidas a 1 e a 2. Mistura festas e réveillons."
   },
   {
     "nome": "Guia Floripa, exposições",
@@ -68,8 +68,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-24",
+    "nota": "Abre no navegador. Em 24/12/2026 trouxe a mostra de Ernesto Neto no Centro Cultural Veras."
   },
   {
     "nome": "Pensa no Evento (Franz Cabaret e outros)",
@@ -86,8 +86,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Endereço deduzido do link de um evento; confirmar na primeira visita. Os preços só aparecem em navegador. Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-24",
+    "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
     "nome": "Sympla, Florianópolis",
@@ -105,7 +105,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-23",
-    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos."
+    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos. Em 24/12/2026 abriu sem conteúdo."
   },
   {
     "nome": "Articket",
@@ -123,7 +123,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": null,
-    "nota": "Limita acessos automáticos. Vende o ARVO. Bloqueou o navegador automático em 23/12/2026."
+    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026."
   },
   {
     "nome": "De Olho na Ilha",
@@ -131,7 +131,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Publica a agenda semanal da FCC e a do John Bull."
   },
   {
@@ -168,7 +168,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-23",
-    "nota": "Recusa leitura simples, mas abre no navegador. No fim da página reproduz o post da casa ou do artista."
+    "nota": "No fim da página reproduz o post da casa ou do artista. Em 24/12/2026 pediu verificação humana no navegador; não insistir."
   },
   {
     "nome": "Songkick",
@@ -221,7 +221,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Agenda completa da casa em São José, com link do vendedor de cada show. Só atração de destaque."
   },
   {
@@ -257,7 +257,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Agenda estadual de shows por data, com link de venda. Não traz horário nem preço. Ignorar festas do P12."
   },
   {
@@ -276,7 +276,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos."
+    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos. Em 24/12/2026 abriu sem conteúdo."
   },
   {
     "nome": "C5 Produções",
@@ -284,7 +284,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Teatro. Produtora de Florianópolis que traz peças e humor ao CIC e ao Pedro Ivo. A página de cada peça traz release, duração e classificação."
   },
   {
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. Acrescentar ?iccaldate=AAAA-M-1 para ver cada mês à frente. A página geral de programação ignora esse filtro."
+    "visita": "2026-12-24",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -302,8 +302,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Teatro. Acrescentar ?iccaldate=AAAA-M-1 para ver cada mês. Em 23/12/2026, janeiro a junho de 2027 estavam vazios."
+    "visita": "2026-12-24",
+    "nota": "Teatro. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026, janeiro a maio de 2027 estavam vazios."
   },
   {
     "nome": "DiskIngressos, busca por Florianópolis",
@@ -311,7 +311,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo."
   },
   {
@@ -320,7 +320,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora."
   },
   {
@@ -329,8 +329,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Teatro. Ler o trecho do Teatro Sesc Prainha, com entrada gratuita. Em 23/12/2026 ainda não havia peças de 2027."
+    "visita": "2026-12-24",
+    "nota": "Teatro. Em 24/12/2026 a página só mostrava botões por cidade e a programação de Florianópolis não foi aberta. Ler o trecho do Teatro Sesc Prainha, com entrada gratuita."
   },
   {
     "nome": "Floripa.com, eventos",
@@ -383,7 +383,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas."
   },
   {
@@ -392,7 +392,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Show quase todo dia. Entram bandas e tributos; duos de música de bar ficam de fora. Abrir em navegador."
   },
   {
@@ -401,7 +401,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Shows intimistas, bandas locais e tributos. Abrir em navegador."
   },
   {
@@ -491,7 +491,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-24",
     "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador."
   },
   {
@@ -510,6 +510,6 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos."
+    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. Em 24/12/2026 abriu sem conteúdo."
   }
 ]
