@@ -5,8 +5,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Em 23/12/2026 e em 24/12/2026 a página de programação não abriu (na segunda vez, por demora). Usar os calendários do CIC e do TAC."
+    "visita": "2026-12-25",
+    "nota": "Abriu no navegador em 25/12/2026, depois de falhar em 23 e 24/12. São 5 eventos por página, em ordem de data: foi lida só a primeira, com exposições já cadastradas. Para teatro, usar os calendários do CIC e do TAC."
   },
   {
     "nome": "Fundação Cultural Badesc",
@@ -50,7 +50,7 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "Teatro. Abre no navegador. Traz data, local e link de venda. Mistura humor de clube, que fica de fora."
   },
   {
@@ -59,8 +59,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
-    "nota": "Abre no navegador, em 5 páginas (?paged=2). Em 24/12/2026 foram lidas a 1 e a 2. Mistura festas e réveillons."
+    "visita": "2026-12-25",
+    "nota": "Abre no navegador, em 5 páginas (?paged=2). Em 25/12/2026 foi lida a página 1. Mistura festas e réveillons."
   },
   {
     "nome": "Guia Floripa, exposições",
@@ -68,8 +68,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
-    "nota": "Abre no navegador. Em 24/12/2026 trouxe a mostra de Ernesto Neto no Centro Cultural Veras."
+    "visita": "2026-12-25",
+    "nota": "Abre no navegador. Lista a data de fim de cada mostra. Mistura eventos de shopping e de outras cidades."
   },
   {
     "nome": "Pensa no Evento (Franz Cabaret e outros)",
@@ -86,7 +86,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
@@ -131,7 +131,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "Publica a agenda semanal da FCC e a do John Bull."
   },
   {
@@ -140,8 +140,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": ""
+    "visita": "2026-12-25",
+    "nota": "Abre no navegador. Em 25/12/2026 confirmou a programação do Réveillon oficial, palco por palco. Buscar por assunto: a página inicial não é agenda."
   },
   {
     "nome": "Acontecendo Aqui",
@@ -168,7 +168,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-23",
-    "nota": "No fim da página reproduz o post da casa ou do artista. Em 24/12/2026 pediu verificação humana no navegador; não insistir."
+    "nota": "No fim da página reproduz o post da casa ou do artista. Em 24/12 e em 25/12/2026 pediu verificação humana no navegador; não insistir."
   },
   {
     "nome": "Songkick",
@@ -257,7 +257,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "Agenda estadual de shows por data, com link de venda. Não traz horário nem preço. Ignorar festas do P12."
   },
   {
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro."
+    "visita": "2026-12-25",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro. Em 25/12/2026, janeiro e fevereiro de 2027 seguiam sem peça publicada."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -356,7 +356,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-25",
     "nota": "Pedida por quem cuida da agenda. Entram shows ao vivo (pagode, rap, bandas). Ficam de fora Green Go, Budah Tech, Organic Pieces, Sun Times e outras festas só com DJ. Abrir em navegador."
   },
   {
@@ -383,7 +383,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas."
   },
   {
@@ -491,7 +491,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-25",
     "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador."
   },
   {
@@ -510,6 +510,15 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. Em 24/12/2026 abriu sem conteúdo."
+    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. Em 24/12 e em 25/12/2026 abriu sem conteúdo."
+  },
+  {
+    "nome": "Centro Cultural Veras, programação atual",
+    "url": "https://centroculturalveras.org/programacoes-atuais/",
+    "tipo": "oficial",
+    "situacao": "ativa",
+    "desde": "2026-12-25",
+    "visita": "2026-12-25",
+    "nota": "Exposições, residências e instalações no Córrego Grande, com horário de visitação no rodapé. Há página de programações futuras. Falta abrir e avaliar as individuais de Wagner Kuroiwa (Tudo é sagrado) e de Efe Godoy (Polinizadores), as duas até 10/04/2027."
   }
 ]

@@ -123,9 +123,9 @@
     "added": "2026-12-21",
     "free": false,
     "inteira": "R$ 100,00",
-    "pnote": "Inteira do lote 2. Meia R$ 70,00 e solidário R$ 75,00 com 1 kg de alimento (lote 4). Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "pnote": "Inteira do lote 2. Meia R$ 70,00 (lote 4) e solidário R$ 85,00 com 1 kg de alimento (lote 5). Taxa de 12,5% à parte. Os lotes mudam. Visto em 25/12/2026.",
     "updated": "2026-12-24T07:02",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "arvo-2027",
@@ -200,7 +200,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-25"
   },
   {
     "id": "hassis-interativa-fundacao",
@@ -272,7 +272,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-25"
   },
   {
     "id": "fotografias-masc",
@@ -295,7 +295,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-25"
   },
   {
     "id": "raizes-natureza-masc",
@@ -390,7 +390,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-25"
   },
   {
     "id": "caboto-cic",
@@ -635,7 +635,7 @@
     "free": true,
     "pnote": null,
     "inteira": null,
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "muitas-maos-bpsc",
@@ -758,7 +758,7 @@
     "added": "2026-12-21T12:00",
     "free": true,
     "updated": "2026-12-23T18:22",
-    "checado": "2026-12-23"
+    "checado": "2026-12-25"
   },
   {
     "id": "natal-grunge-frostbier-grit-revenge",
@@ -772,7 +772,7 @@
     "free": false,
     "inteira": "R$ 10,00",
     "pnote": "Valor exibido na Shotgun; a página não separa inteira e meia.",
-    "why": "A Shotgun recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Noite de grunge no Frostbier Pub (Rua Nunes Machado, 104, Centro), com a banda Grit Revenge tocando repertório do Nirvana (Bleach, Incesticide, Nevermind e In Utero). Fonte é a Shotgun, sem página própria da casa.",
+    "why": "A Shotgun recusou a leitura em 24/12 e em 25/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Noite de grunge no Frostbier Pub (Rua Nunes Machado, 104, Centro), com a banda Grit Revenge tocando repertório do Nirvana (Bleach, Incesticide, Nevermind e In Utero). Fonte é a Shotgun, sem página própria da casa.",
     "url": "https://shotgun.live/pt-br/events/natal-grunge-no-frostbier-pub-com-a-grit-revenge",
     "src": "Shotgun (plataforma de venda)",
     "ver": "confirmar",
@@ -784,7 +784,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-24T07:02",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "mad-professor-regiane-cordeiro-derraiz",
@@ -850,7 +850,7 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 80,00",
-    "pnote": "Inteira do lote 1. Meia ou solidário R$ 40,00, com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "pnote": "Inteira do lote 1. Meia ou solidário R$ 40,00, com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 25/12/2026.",
     "why": "Noite de forró no John Bull, com a banda Erva Rasteira, a DJ Iana e o Trio Cascaes.",
     "url": "https://meaple.com.br/johnbullfloripa/noite-brasileira-tudoviraforro",
     "src": "Meaple (venda de ingressos do John Bull)",
@@ -863,7 +863,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "john-bull-rappa-natiruts-29-12",
@@ -1047,8 +1047,8 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "pnote": "Pista, 1º lote. Mezanino R$ 50,00, mesa para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Pista, 1º lote. Mezanino R$ 50,00, mesa para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "franz-dudu-fileti-28-12",
@@ -1201,7 +1201,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "delfino-146-arele-comadres-12-01",
@@ -1264,7 +1264,7 @@
     "area": "Florianópolis",
     "free": false,
     "inteira": null,
-    "why": "A TocaOnde recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Show de reggae roots da banda Wadada no Ovelha Negra Collective, na Praia do Santinho.",
+    "why": "A TocaOnde recusou a leitura em 24/12 e em 25/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Show de reggae roots da banda Wadada no Ovelha Negra Collective, na Praia do Santinho.",
     "url": "https://tocaonde.com.br/events/394616-wadada-ovelha-negra-collective-florianopolis",
     "src": "TocaOnde (agregador), que reproduz o post da casa",
     "ver": "confirmar",
@@ -1276,7 +1276,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-24T07:02",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "galeria-lama-dandara-negra-si-23-12",
@@ -1315,7 +1315,7 @@
     "area": "Florianópolis",
     "free": false,
     "inteira": null,
-    "why": "A TocaOnde recusou a leitura em 24/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Samba de Natal com Preta Vivi, Thiago Guieiro e Diogo do Cavaco na Casa Odara.",
+    "why": "A TocaOnde recusou a leitura em 24/12 e em 25/12/2026 e nenhuma outra fonte lida confirmou o evento. Confirme com a casa antes de ir. Samba de Natal com Preta Vivi, Thiago Guieiro e Diogo do Cavaco na Casa Odara.",
     "url": "https://tocaonde.com.br/events/422429-preta-vivi-casa-odara-florianopolis",
     "src": "TocaOnde (agregador), que reproduz o post da casa",
     "ver": "confirmar",
@@ -1327,7 +1327,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-24T07:02",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "nidus-naquela-mesa-27-12",
@@ -1339,7 +1339,7 @@
     "venue": "Nidus",
     "area": "Rio Tavares",
     "free": false,
-    "inteira": "R$ 37,00",
+    "inteira": "R$ 47,00",
     "why": "Noite CANTO no Nidus: o quarteto Naquela Mesa toca MPB, samba e soul, e depois entram os DJs Flávia Martini, Makal e Tru3 Beats.",
     "url": "https://www.pensanoevento.com.br/eventos/114678/canto",
     "src": "Pensanoevento (venda de ingressos do Nidus)",
@@ -1350,9 +1350,9 @@
       "samba"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T08:13",
-    "pnote": "Ingresso do 1º lote. O promocional esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "updated": "2026-12-25T07:00",
+    "pnote": "Ingresso do 2º lote. O promocional e o 1º esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "nidus-reis-do-nada-koke-30-12",
@@ -1403,8 +1403,8 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-24T07:02",
-    "pnote": "Ingresso do 2º lote. O lote promocional e o 1º esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso do 2º lote. O lote promocional e o 1º esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "zemane-roda-ginga-mulher-23-12",
@@ -1454,9 +1454,9 @@
       "jam"
     ],
     "added": "2026-12-21T12:00",
-    "pnote": "Ingresso único, 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "pnote": "Ingresso único, 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "lamacau-tributo-chico-science-bugio-25-12",
@@ -1480,9 +1480,9 @@
       "Nação Zumbi"
     ],
     "added": "2026-12-21T12:00",
-    "pnote": "Ingresso do 2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "pnote": "Ingresso do 2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "garden-kamisa-10-29-12",
@@ -1707,8 +1707,8 @@
     "updated": "2026-12-23T00:06",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Pista individual, 2º lote. Só a manhã R$ 80,00, manhã e noite R$ 120,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Pista individual, 2º lote, só para a noite. Dupla R$ 120,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "reveillon-bosque-2027",
@@ -1809,8 +1809,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Lugar no bar ou em mesa alta, 1º lote. Mesa para dois R$ 120,00, para quatro R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Lugar no bar ou em mesa alta, 1º lote. Mesa para dois R$ 120,00, para quatro R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "jazzinn-joao-bosco-djavan-haash-30-12",
@@ -2512,8 +2512,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Ingresso individual do 4º lote. Os lotes 2 e 3 esgotaram. Dupla R$ 130,00. Taxa de 12% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso individual do 4º lote. Os lotes 2 e 3 esgotaram. Dupla R$ 130,00. Taxa de 12% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "felp22-deraiz-08-01",
@@ -2549,21 +2549,21 @@
     "time": "21h às 5h. 18+",
     "venue": "Clássico da Mole",
     "area": "Praia Mole",
-    "why": "Noite de pagode no dia de Natal, na beira da Praia Mole. A página não informa a hora do show.",
+    "why": "Em 25/12/2026 a página de venda saiu do ar e a agenda da casa não mostrava mais o evento, sem aviso de cancelamento. O Guia Floripa ainda o lista às 21h. Confirme com o Clássico da Mole antes de ir. Noite de pagode no dia de Natal, na beira da Praia Mole.",
     "url": "https://www.pensanoevento.com.br/eventos/115737/pagode-do-monxtro-especial-de-natal",
     "src": "Pensa no Evento (plataforma de venda)",
-    "ver": "imprensa",
+    "ver": "confirmar",
     "base": 2,
     "tags": [
       "bar",
       "pagode"
     ],
     "added": "2026-12-23T12:29",
-    "updated": "2026-12-23T12:29",
+    "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "Ingresso do 1º lote, com taxa de R$ 2,50 à parte. Bangalôs e lounges à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "yunk-vino-classico-da-mole-09-01",
@@ -2613,8 +2613,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 70,00",
-    "pnote": "Ingresso do 2º lote. Grupo de quatro pessoas R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso do 2º lote. Grupo de quatro pessoas R$ 240,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "forrozin-sunset-casa-dipraia-27-12",
@@ -2638,8 +2638,8 @@
     "updated": "2026-12-23T12:29",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Baile, 1º lote. No 2º lote, R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Baile, 1º lote. No 2º lote, R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "reveillon-campeche-casa-dipraia-2027",
@@ -2715,8 +2715,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 30,00",
-    "pnote": "Banqueta individual, 1º lote. Mesa para dois R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Banqueta individual, 1º lote. Mesa para dois R$ 60,00. O ingresso individual sem lugar esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "mongrel-heavy-night-secreto-26-12",
@@ -2741,8 +2741,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Em 24/12/2026 a página de venda mostrava esgotados o ingresso individual, as banquetas e as mesas. O valor era o do 1º lote.",
-    "checado": "2026-12-24"
+    "pnote": "Em 25/12/2026 a página de venda mostrava esgotados o ingresso individual, as banquetas e as mesas. O valor era o do 1º lote.",
+    "checado": "2026-12-25"
   },
   {
     "id": "janela-sonora-secreto-07-01",
@@ -2895,8 +2895,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "system-of-a-down-on-the-system-balburdia-26-12",
@@ -2921,8 +2921,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 30,00",
-    "pnote": "2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "2º lote. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "foo-fighters-easy-target-balburdia-27-12",
@@ -2947,8 +2947,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "oasis-lemon-grass-balburdia-28-12",
@@ -3307,8 +3307,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 50,00",
-    "pnote": "Bar ou mesa no salão. Os lugares com vista parcial esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Bar ou mesa no salão. Os lugares com vista parcial esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "negamanda-delfino-146-09-01",
@@ -3662,8 +3662,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "a partir de R$ 19,90",
-    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "jeito-inocente-samba-091-seu-antonio-27-12",
@@ -3688,8 +3688,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "quintal-do-fe-campeche-park-29-12",
@@ -4047,7 +4047,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "green-tea-secreto-21-01",
@@ -4463,8 +4463,8 @@
     "updated": "2026-12-23T13:15",
     "free": true,
     "inteira": null,
-    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "dandara-manoela-djavan-o-araca-26-12",
@@ -4490,8 +4490,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Pista, 1º lote. Taxa de R$ 4,00 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Pista, 1º lote. Taxa de R$ 4,00 à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "samba-danilo-de-olinda-o-araca-27-12",
@@ -4515,8 +4515,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "matheus-souto-o-araca-29-12",
@@ -4848,7 +4848,7 @@
     "free": false,
     "inteira": "R$ 60,00",
     "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "john-bull-jelusick-14-03",
@@ -4997,8 +4997,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 30,00",
-    "pnote": "Ingresso individual, 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso individual, 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
   },
   {
     "id": "jeito-inocente-feeling-lounge-02-01",
@@ -5263,20 +5263,20 @@
     "time": "Abre às 15h, show 19h, até 22h. 18+",
     "venue": "Graffi Beach House",
     "area": "Campeche",
-    "why": "A página se contradiz sobre a data: o cadastro diz 31/01, e o texto diz 24/01. Baile de forró à beira-mar, com a banda Forró no Pé e o DJ Vick.",
+    "why": "Baile de forró à beira-mar, com a banda Forró no Pé e o DJ Vick.",
     "url": "https://www.pensanoevento.com.br/eventos/115848",
     "src": "Pensa no Evento (plataforma de venda)",
-    "ver": "confirmar",
+    "ver": "imprensa",
     "base": 2,
     "tags": [
       "forró"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": "R$ 40,00",
     "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "elas-que-sambam-galeria-lama-21-01",
@@ -5389,7 +5389,7 @@
     "time": "A confirmar",
     "venue": "Desgosto",
     "area": "Centro",
-    "why": "O Rifferama lista a data e a casa. A página da 101 Tickets abriu sem conteúdo em 24/12/2026: falta o horário.",
+    "why": "O Rifferama lista a data e a casa. A página da 101 Tickets abriu sem conteúdo em 24/12 e em 25/12/2026: falta o horário.",
     "url": "https://101tickets.com.br/events/details/Exclusive-os-Cabides-e-La-Leuca-no-Desgosto",
     "src": "Rifferama (agenda)",
     "ver": "confirmar",
@@ -5403,7 +5403,7 @@
     "free": false,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "lagum-vila-dos-aracas-16-01",
@@ -5427,7 +5427,7 @@
     "free": false,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "melhores-do-ano-rifferama-celula-16-01",
@@ -5452,7 +5452,7 @@
     "free": false,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
   },
   {
     "id": "reveillon-oficial-florianopolis-2027",
@@ -5463,21 +5463,21 @@
     "time": "A partir das 20h",
     "venue": "Beira-Mar Norte, Beira-Mar Continental, Praia dos Ingleses e Lagoa da Conceição",
     "area": "Vários bairros",
-    "why": "Shows gratuitos em quatro palcos da Prefeitura. Visto só na lista do Guia Floripa: falta conferir a grade de cada palco em fonte oficial.",
-    "url": "https://guiafloripa.com.br/agenda/eventos-em-florianopolis/reveillon-2027-em-florianopolis-sorriso-maroto-ana-castela-e-mais.php",
-    "src": "Guia Floripa (lista de shows)",
-    "ver": "confirmar",
+    "why": "Shows gratuitos em quatro palcos. Ana Castela canta na Beira-Mar Norte às 23h30 e às 0h15, Sorriso Maroto na Beira-Mar Continental às 0h15, Entre Elas nos Ingleses às 0h15 e Resenha do Peterson Pedrozo na Lagoa às 0h15.",
+    "url": "https://www.nsctotal.com.br/cotidiano/reveillon-2027-de-florianopolis-sera-o-maior-evento-de-santa-catarina-e-da-historia-da-cidade-confira-a-programacao-completa",
+    "src": "NSC Total, com a programação da Prefeitura, e Guia Floripa",
+    "ver": "imprensa",
     "base": 5,
     "tags": [
       "réveillon",
       "gratuito"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2026-12-25T07:00",
     "free": true,
     "inteira": null,
-    "pnote": "Entrada gratuita, segundo o Guia Floripa.",
-    "checado": "2026-12-24"
+    "pnote": "Entrada gratuita.",
+    "checado": "2026-12-25"
   },
   {
     "id": "ernesto-neto-ananta-ananda-veras",
@@ -5485,13 +5485,13 @@
     "cat": "Exposição",
     "start": "2026-10-17",
     "end": "2027-04-10",
-    "time": "A confirmar",
+    "time": "Ter a sex, 14h às 21h; sáb, 13h às 19h. O site não informa o funcionamento nos feriados",
     "venue": "Centro Cultural Veras",
     "area": "Córrego Grande",
-    "why": "Primeira individual do artista carioca na região, com três esculturas de tecido e especiarias que podem ser tocadas e percorridas. O Guia Floripa não informa os dias e horários de visitação.",
-    "url": "https://guiafloripa.com.br/agenda/eventos-em-florianopolis/ernesto-neto-ananta-ananda-centro-cultural-veras.php",
-    "src": "Guia Floripa",
-    "ver": "confirmar",
+    "why": "Primeira individual do artista carioca na região, com três esculturas dos últimos dez anos, feitas para serem percorridas, na Sala Bhakti & Vedanta.",
+    "url": "https://centroculturalveras.org/ernesto-neto-ananta-ananda/",
+    "src": "Centro Cultural Veras (site oficial)",
+    "ver": "oficial",
     "base": 5,
     "tags": [
       "arte contemporânea",
@@ -5499,10 +5499,136 @@
       "gratuito"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2026-12-25T07:00",
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-24"
+    "checado": "2026-12-25"
+  },
+  {
+    "id": "carlos-trilha-renato-russo-berlin-05-01",
+    "name": "Carlos Trilha, especial Renato Russo",
+    "cat": "Show",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "time": "Portas 19h, show 21h. 14+",
+    "venue": "Berlin Floripa",
+    "area": "Centro",
+    "why": "O produtor e músico dos discos solo de Renato Russo toca canções dessa fase e da Legião Urbana, com convidados da cena local.",
+    "url": "https://www.pensanoevento.com.br/eventos/115747",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "tributo",
+      "rock"
+    ],
+    "added": "2026-12-25T07:00",
+    "updated": "2026-12-25T07:00",
+    "free": false,
+    "inteira": "R$ 45,00",
+    "pnote": "Em pé, na área do bar. Mesa para dois R$ 90,00, para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
+  },
+  {
+    "id": "nidus-bemba-sounds-29-12",
+    "name": "Bemba Sounds, Nidus Sessions",
+    "cat": "Show",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "19h às 3h. 18+",
+    "venue": "Nidus",
+    "area": "Rio Tavares",
+    "why": "Noite de reggae e dub com o Bemba Sounds e o DJ Belton. A página não informa a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/115689",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "reggae"
+    ],
+    "added": "2026-12-25T07:00",
+    "updated": "2026-12-25T07:00",
+    "free": false,
+    "inteira": "R$ 20,00",
+    "pnote": "Ingresso individual, 1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
+  },
+  {
+    "id": "forrozin-sunset-graffi-24-01",
+    "name": "Forrózin Sunset, com Quarteto Pé de Cabra",
+    "cat": "Show",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "time": "Abre às 15h, show 19h, até 22h. 18+",
+    "venue": "Graffi Beach House",
+    "area": "Campeche",
+    "why": "Baile de forró pé de serra à beira-mar, com o Quarteto Pé de Cabra e o DJ Vick.",
+    "url": "https://www.pensanoevento.com.br/eventos/115874",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "forró"
+    ],
+    "added": "2026-12-25T07:00",
+    "updated": "2026-12-25T07:00",
+    "free": false,
+    "inteira": "R$ 40,00",
+    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
+  },
+  {
+    "id": "irie-john-bala-jones-balburdia-31-01",
+    "name": "Iriê e John Bala Jones, aniversário do Manezinho Básico",
+    "cat": "Show",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "time": "Casa abre às 17h, Iriê 19h30, John Bala Jones 21h, até meia-noite. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Duas bandas catarinenses na mesma noite: o reggae da Iriê e a mistura de rock, rap e samba da John Bala Jones.",
+    "url": "https://www.pensanoevento.com.br/eventos/115857",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "reggae",
+      "banda local"
+    ],
+    "added": "2026-12-25T07:00",
+    "updated": "2026-12-25T07:00",
+    "free": false,
+    "inteira": "R$ 20,00",
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 25/12/2026.",
+    "checado": "2026-12-25"
+  },
+  {
+    "id": "transmutar-transfigurar-veras",
+    "name": "Transmutar, Transfigurar, Transparecer, Transbordar",
+    "cat": "Exposição",
+    "start": "2026-10-17",
+    "end": "2027-04-10",
+    "time": "Ter a sex, 14h às 21h; sáb, 13h às 19h. O site não informa o funcionamento nos feriados",
+    "venue": "Centro Cultural Veras",
+    "area": "Córrego Grande",
+    "why": "Coletiva nascida de uma residência conduzida por Efe Godoy: bandeiras e estandartes impressos em tecido, na Sala Mira. A página não informa o valor da entrada.",
+    "url": "https://centroculturalveras.org/transmutar-transfigurar-transparecer-transbordar/",
+    "src": "Centro Cultural Veras (site oficial)",
+    "ver": "oficial",
+    "base": 3,
+    "tags": [
+      "arte contemporânea",
+      "coletiva"
+    ],
+    "added": "2026-12-25T07:00",
+    "updated": "2026-12-25T07:00",
+    "free": false,
+    "inteira": null,
+    "pnote": null,
+    "checado": "2026-12-25"
   }
 ]
