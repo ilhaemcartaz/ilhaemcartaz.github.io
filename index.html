@@ -332,11 +332,6 @@ dialog#evDlg::backdrop,dialog#listDlg::backdrop{background:rgba(28,57,70,.4);bac
 .dec button:hover{background:var(--seal)}
 .dec button[aria-pressed=true]{background:var(--act);color:var(--onact)}
 @media(pointer:coarse){.dec button{min-height:44px}}
-.snote{display:flex;gap:10px;align-items:flex-start;background:var(--fill);border-radius:18px;padding:11px 14px;font-size:14px;font-weight:500;white-space:pre-wrap;margin:0}
-.snote .ic{width:16px;height:16px;margin-top:3px}
-.ned textarea{width:100%;min-height:90px;border:1.5px solid var(--actline);border-radius:18px;padding:12px 14px;background:var(--sheet);color:var(--ink);font-size:15px;resize:vertical}
-.ned .nrow{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:8px;font-size:12.5px;color:var(--mute);flex-wrap:wrap}
-.ned .btn{min-height:40px;padding:0 16px;font-size:13.5px}
 .evd a.btn{text-decoration:none}
 .evd .foot{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .evd .credit{font-size:11.5px;color:var(--mute);margin:0}
@@ -589,15 +584,12 @@ dialog#evDlg{width:min(720px,calc(100% - 20px));border-radius:24px}
 .dinfo dd.s{margin-top:4px;font-size:14px;font-weight:500;letter-spacing:0;line-height:1.5}
 .dbd .btn{border-radius:12px;min-height:46px;font-weight:700}
 .vai{display:grid;gap:14px;justify-items:start;padding:18px 20px;border-radius:18px;background:light-dark(#c9e9e5,#1f5159)}
-.vai>*{max-width:100%}.vai .ned,.vai .snote{width:100%}.vai .snote{background:var(--sheet);border-radius:12px}
+.vai>*{max-width:100%}
 .vl2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;width:100%}
 .vl2 h3{font:800 17px/1.3 var(--head)}
 .vai .dec{flex-wrap:wrap;gap:6px;padding:0;background:none;box-shadow:none;border-radius:0;align-self:auto}
 .vai .dec button{min-height:44px;border-radius:12px;padding:0 16px;font-weight:700;font-size:14px;background:var(--sheet);color:var(--ink)}
 .vai .dec button[aria-pressed=true]{background:light-dark(#1c3946,#fffaf7);color:light-dark(#fffaf7,#1c3946)}
-.vai>.btn,.vai .ned .btn:not(.pri){background:var(--sheet)!important;box-shadow:none!important;color:var(--act)}
-.vai .ned textarea{border-radius:12px;border-color:transparent;font-size:16px}
-.vai .ned .nrow{color:var(--ink)}
 /* rodapé */
 footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 @media(max-width:1000px){#morePanel{grid-template-columns:1fr 1fr}.fgrid{max-width:none}}
@@ -620,7 +612,6 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 .nm,.cz h3{max-width:100%;overflow-wrap:break-word;hyphens:manual}
 .topo .tools{flex-wrap:wrap}.topo .btn.pri{white-space:nowrap;flex:none}
 }
-.ned .nrow>span:last-child{display:inline-flex;gap:8px}
 .fbar~*{scroll-margin-top:12px}
 @media(max-width:700px) and (min-width:641px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .fld:first-child{grid-column:1/-1}.fgrid .more{grid-column:1/-1}}
 @media(max-width:374px){.sortsel{flex:1 1 100%}.rside .vt{flex:1 1 100%}.rside .vt button{flex:1;justify-content:center}.topo .sub{flex-basis:100%}.depois h2{font-size:29px}.fgrid{gap:8px 6px}.fgrid .face{padding:0 24px 0 12px}.fgrid .face .fv{font-size:13px}.fgrid .trail{right:9px}}
@@ -635,7 +626,6 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 .fl-free,.tg.p-free{background:light-dark(#d9eeda,#1f4d3a);color:light-dark(#1d5a3c,#b9e8c9)}
 .fl-new,.tg.s-new{background:light-dark(#dcedf5,#1f4d61);color:light-dark(#1c566d,#b3e0f1)}
 .fl-dec,.tg.m-dec{background:light-dark(#c9ebe6,#1d5a5b);color:light-dark(#12494a,#b8efe8)}
-.fl-note{background:light-dark(#fdeccf,#4c3f20);color:light-dark(#6f4706,#f6d9a4)}.fl-note .ic{width:13px;height:13px}
 .fl-dec.nao,.tg.s-past{background:light-dark(#ece6df,#2c4a54);color:light-dark(#4b5a63,#c3d5db)}
 .tg.t-show{background:light-dark(#e2e8f7,#2b4167);color:light-dark(#2d4a86,#c5d5f7)}
 .tg.t-expo{background:light-dark(#fde6cf,#553a1f);color:light-dark(#7d4310,#fbd0a4)}
@@ -846,7 +836,6 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <symbol id="i-sort" viewBox="0 0 24 24"><path d="m3 16 4 4 4-4M7 20V4M11 4h10M11 8h7M11 12h4"/></symbol>
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
- <symbol id="i-note" viewBox="0 0 24 24"><path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v10"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10.4 12.6a2 2 0 1 1 3 3L8 21l-4 1 1-4Z"/></symbol>
  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r=".5"/></symbol>
  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></symbol>
@@ -936,7 +925,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="syph"><i aria-hidden="true"></i><img src="img/hero/ilha.svg" alt="" loading="lazy"><button type="button" class="xbtn" id="syClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
  <div class="sybd">
  <div><h2 id="syTitle">Entrar no meu perfil</h2><p id="syTxt"></p></div>
- <dl class="syben" id="syBen"><div><dt>Sua agenda</dt><dd>Guarde o que quer ver</dd></div><div><dt>Seu histórico</dt><dd>Lembre onde você já foi</dd></div><div><dt>Suas notas</dt><dd>Anote o que achou</dd></div><div><dt>Em todo lugar</dt><dd>Celular e computador</dd></div></dl>
+ <dl class="syben" id="syBen"><div><dt>Sua agenda</dt><dd>Guarde o que quer ver</dd></div><div><dt>Seu histórico</dt><dd>Lembre onde você já foi</dd></div><div><dt>Seus planos</dt><dd>Marque se você vai</dd></div><div><dt>Em todo lugar</dt><dd>Celular e computador</dd></div></dl>
  <div class="sycp">
  <div id="syNomeBox"><label for="syNome">Nome</label><input id="syNome" type="text" maxlength="30" autocomplete="username" autocapitalize="words" spellcheck="false" aria-describedby="syErr"></div>
  <div id="syResBox" hidden><label for="syRes">Chave reserva</label><input id="syRes" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="syErr"></div>
@@ -967,7 +956,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </div></dialog>
 <dialog id="exDlg" aria-labelledby="exTitle"><form class="evd syf" id="exForm" novalidate>
  <div class="top"><h2 id="exTitle">Excluir meu perfil</h2><button type="button" class="xbtn" id="exClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p id="exTxt">Isso apaga seu nome, sua senha, sua chave reserva, suas marcações e suas notas. Não dá para desfazer.</p>
+ <p id="exTxt">Isso apaga seu nome, sua senha, sua chave reserva e suas marcações. Não dá para desfazer.</p>
  <label for="exNome" id="exNomeL">Digite seu nome para confirmar</label><input id="exNome" type="text" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="exErr">
  <p class="sye" id="exErr" aria-live="polite"></p>
  <button type="submit" class="btn pri perigo" id="exOk">Excluir para sempre</button>
@@ -977,25 +966,25 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="top"><h2 id="pvTitle" tabindex="-1">Privacidade</h2><button type="button" class="xbtn" id="pvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
  <p id="pvAd">O Ilha em Cartaz é gratuito, não tem anúncios e não vende dados.</p>
  <h3>Contagem de visitas</h3>
- <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações, notas e buscas não entram nessa contagem.</p>
+ <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações e buscas não entram nessa contagem.</p>
  <h3>Como o site é usado</h3>
- <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome, senha e notas. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
+ <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
  <h3>Sem perfil</h3>
- <p>Você vê a agenda inteira, sem se identificar. Para acompanhar eventos, marcar se vai e escrever notas, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
+ <p>Você vê a agenda inteira, sem se identificar. Para acompanhar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
  <p>Também contamos quantas pessoas marcaram cada evento, sem mostrar nomes, para saber quais despertam mais interesse.</p>
- <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações, suas notas e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
+ <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
  <p>Se alguém erra a senha, guardamos por cerca de um dia um registro embaralhado do endereço de internet, para barrar tentativas repetidas.</p>
  <p>Quando alguém cria um perfil, guardamos o mesmo tipo de registro por cerca de um dia, para limitar cadastros em massa. Nessa hora, a Cloudflare também confere se é uma pessoa, com uma ferramenta chamada Turnstile, que analisa dados do navegador e do aparelho. Quem não cria perfil não passa por essa verificação.</p>
  <h3>Quem tem acesso</h3>
- <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados, então não escreva nada íntimo nas notas.</p>
+ <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados.</p>
  <p>Os dados dos perfis ficam na Cloudflare, e a página, no GitHub. As letras vêm do Google, e os registros de uso ficam na Microsoft. Essas empresas recebem seu endereço de internet quando você abre o site e podem guardar dados fora do Brasil. O Claude, da Anthropic, ajuda a cuidar da agenda e lê o nome e o horário dos cadastros novos.</p>
  <h3>Como excluir</h3>
  <p>Clique no seu nome, no topo, e em “Excluir meu perfil”. O perfil some na hora. Cópias de segurança automáticas podem durar até 30 dias. Em outros aparelhos seus, limpe também os dados do site. Só o perfil que administra o site não pode ser excluído por ali.</p>
  <h3>Responsável e contato</h3>
  <p>Responsável: Heber Alvares. Para ver, corrigir ou excluir seus dados, ou falar sobre alguma informação da agenda, escreva para <a href="mailto:heber.alvares@gmail.com">heber.alvares@gmail.com</a>.</p>
  <p>Se você escrever ou comentar no nosso Instagram, a mensagem fica no Instagram e segue as regras de privacidade de lá. Usamos só para responder e corrigir a agenda. Para assuntos sobre seus dados, prefira o e-mail.</p>
- <p class="syd">Atualizado em 24/12/2026.</p>
+ <p class="syd">Atualizado em 25/12/2026.</p>
 </div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1041,7 +1030,7 @@ let entered=false,EV=[],items={},meta=structuredClone(DEFAULT_META),mode='local'
 const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,showNo:false,dec:'',price:''};
 const cloneS=S=>({...S,cat:[...S.cat],tags:[...S.tags]});
 const F=cloneS(FDEF);
-const drafts={},openNotes=new Set(),openWhy=new Set();
+const openWhy=new Set();
 try{view=localStorage.getItem('radar-view')==='grid'?'grid':'agenda'}catch{}
 
 /* ---------- novidades ---------- */
@@ -1241,7 +1230,6 @@ function flags(e){
   if(isNew(e)&&EV.some(x=>!isNew(x)))o.push(`<span class="fl-new">${e.updated&&desde()&&e.added<=desde()?'Atualizado':'Novo'}</span>`);
   if(dated(e)&&!hourOf(e))o.push('<span class="fl-warn">Horário a confirmar</span>');
   const d={vou:'Vou',talvez:'Talvez',fui:'Fui',nao:'Não vou'}[it.decision];if(d)o.push(`<span class="fl-dec${it.decision==='nao'?' nao':''}">${d}</span>`);
-  if(it.note)o.push(`<span class="fl-note">${ic('note')}Nota</span>`);
   return o.length?`<span class="tl">${o.join('')}</span>`:'';
 }
 /* anúncios (anuncios.json): cada um tem lugar e período. Sem anúncio válido, o espaço some */
@@ -1386,9 +1374,6 @@ function detail(e){
   const ok=/^https:\/\//.test(e.url);
   const link=ok?`<a class="btn pri" href="${esc(e.url)}" target="_blank" rel="noopener">${e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
   const dec=decOpts(e).map(([k,l])=>`<button type="button" data-a="dec" data-v="${k}" aria-pressed="${it.decision===k}">${l}</button>`).join('');
-  const editing=openNotes.has(e.id),draft=drafts[e.id]??it.note??'';
-  const note=editing?`<div class="ned"><label class="sr" for="n-${esc(e.id)}">Nota</label><textarea id="n-${esc(e.id)}" data-a="draft" placeholder="Com quem ir, preço, o que conferir...">${esc(draft)}</textarea><div class="nrow"><span>${it.noteAt?'Última edição em '+br(it.noteAt.slice(0,10)):''}</span><span><button class="btn" type="button" data-a="cancel">Cancelar</button> <button class="btn pri" type="button" data-a="save">Salvar nota</button></span></div></div>`
-    :(it.note?`<div class="snote">${ic('note')}<span>${esc(it.note)}</span></div>`:'');
   const ph=photoFor(e);
   const one=single||(!started(e)&&e.start),ref=one?e.start:e.end;
   const big=ref?`<div class="bigd">${one?'':'<span>Até</span>'}<b>${ref.slice(8)}</b><span>${one?wdOf(ref)+', ':''}${MES[+ref.slice(5,7)-1]}${ref.slice(0,4)!==curYear()?' '+ref.slice(0,4):''}</span></div>`:'';
@@ -1400,9 +1385,7 @@ function detail(e){
   <div><dt>${e.free?'Entrada':'Ingresso'}</dt><dd>${e.free?'Gratuita':e.inteira?'Inteira '+nb(e.inteira):'Valor não encontrado'}</dd>${e.pnote?`<dd class="s">${nb(e.pnote)}</dd>`:''}</div>
   <div class="wide"><dt>Fonte</dt><dd class="s">${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou agregador',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.</dd></div></dl>
   <div class="foot">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Acompanhando':'Acompanhar'}</button></div>
-  <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div>
-  ${note}
-  ${editing?'':`<button class="btn" type="button" data-a="note">${ic('note')}${it.note?'Editar nota':'Adicionar nota'}</button>`}</div>
+  <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   ${caixa(adUm('evento'),'adev')}
   <p class="credit">${esc(ph.credit)}</p></div>`;
 }
@@ -1618,7 +1601,7 @@ function saveMeta(){
   lsSet();
 }
 /* REGRA (Heber, 24/12/2026): ninguém salva nada sem perfil. Sem perfil, só dá para tirar uma marcação antiga */
-function patchItem(id,p){if(semPerfil()&&(p.follow||p.decision||p.note))return pedePerfil(p.follow?'follow':p.decision?'dec':'note',p.decision||'',id);items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
+function patchItem(id,p){if(semPerfil()&&(p.follow||p.decision))return pedePerfil(p.follow?'follow':'dec',p.decision||'',id);items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
 
 /* ---------- sincronização entre aparelhos ---------- */
 const API='https://radar-cultural-api.heber-alvares.workers.dev';
@@ -1655,7 +1638,7 @@ async function sincronizar(){
   const k=chave;
   if(syOn){syDe=true;return}
   syOn=true;
-  const env={};for(const id of pend)if(items[id]?.updatedAt)env[id]=items[id];
+  const env={};for(const id of pend)if(items[id]?.updatedAt){const {note,noteAt,...x}=items[id];env[id]=x}
   try{
     const d=await api('/sync',k,{items:env,meta});
     if(mode!=='sync'||chave!==k)return;
@@ -1763,12 +1746,11 @@ function pedePerfil(a,v,id){quer={a,v,id};syAbrir('criar')}
 function fazQuer(q){
   if(!q)return '';
   if(q.a==='follow')patchItem(q.id,{follow:true});
-  else if(q.a==='dec')patchItem(q.id,{decision:q.v,wentAt:q.v==='fui'?todayStr():''});
-  else{act('more',null,q.id);act('note',null,q.id);return ''}
+  else patchItem(q.id,{decision:q.v,wentAt:q.v==='fui'?todayStr():''});
   return 'Evento salvo. ';
 }
 /* o motivo de pedir o perfil, na janela aberta por uma marcação */
-const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'acompanhar':quer.a==='dec'?'marcar':'anotar algo em'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
+const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'acompanhar':'marcar'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
 function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre}
 $('pf').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -1859,7 +1841,7 @@ $('exForm').addEventListener('submit',async e=>{
     while(syOn)await new Promise(r=>setTimeout(r,100));
     await api('/excluir',chave,{nome});
     desconectar();limparLocal();guarda('radar-sem-reserva',null);$('exDlg').close();render();$('pfEntrar')?.focus();
-    toast('Perfil excluído. Suas marcações e notas foram apagadas.');
+    toast('Perfil excluído. Suas marcações foram apagadas.');
   }catch(err){$('exErr').textContent=err.cod==='codigo'?'Este aparelho não está mais conectado. Entre de novo.':'Não consegui excluir. Confira a internet e tente de novo.'}
   finally{ok.removeAttribute('aria-busy');ok.textContent='Excluir para sempre'}
 });
@@ -1962,9 +1944,6 @@ function act(a,b,id){
   if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
   else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.');}
   else if(a==='more'){curId=id;const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg()}
-  else if(a==='note'){if(semPerfil())return pedePerfil(a,'',id);openNotes.add(id);renderDlg();document.getElementById('n-'+id)?.focus()}
-  else if(a==='cancel'){openNotes.delete(id);delete drafts[id];renderDlg()}
-  else if(a==='save'){const v=(drafts[id]??it.note??'').trim();openNotes.delete(id);delete drafts[id];patchItem(id,{note:v,noteAt:new Date().toISOString()})}
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
@@ -1976,11 +1955,10 @@ for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
 });
 $('evDlg').addEventListener('click',ev=>{
   if(ev.target===$('evDlg')){act('close');return}
-  const b=ev.target.closest('[data-a]');if(!b||b.dataset.a==='draft')return;
+  const b=ev.target.closest('[data-a]');if(!b)return;
   act(b.dataset.a,b,curId);
 });
 $('evDlg').addEventListener('close',()=>{const id=curId;curId=null;if(id)document.querySelector(`[data-id="${CSS.escape(id)}"] [data-a=more]`)?.focus({preventScroll:true})});
-$('evDlg').addEventListener('input',ev=>{if(ev.target.dataset.a==='draft'&&curId){drafts[curId]=ev.target.value;snap()}});
 $('out').addEventListener('error',ev=>{if(ev.target.tagName==='IMG')ev.target.remove()},true);
 for(const [id,k,fn] of [['q','q',v=>v],['when','when',v=>v],['sort','sort',v=>v],['from','from',v=>v],['to','to',v=>v],['venue','venue',v=>v],['area','area',v=>v],['ver','ver',v=>v],['price','price',v=>v]]){
   $(id).addEventListener('input',()=>{
@@ -2028,7 +2006,7 @@ $('vGrid').addEventListener('click',()=>setView('grid'));
 $('vList').addEventListener('click',()=>setView('agenda'));
 function wentList(){
   const L=EV.filter(e=>items[e.id]?.decision==='fui').map(e=>{const it=items[e.id];return{e,it,d:e.cat==='Exposição'?(it.wentAt||e.start||''):(e.start||it.wentAt||'')}}).sort((a,b)=>a.d.localeCompare(b.d));
-  const lines=L.map(({e,it,d})=>{const place=e.venue+(e.area&&e.area!=='A confirmar'?', '+e.area:'');return `${d?br(d):'sem data'} · ${e.name} · ${place} · ${e.cat}`+(it.note?`\n   Nota: ${it.note.replace(/\s+/g,' ')}`:'')});
+  const lines=L.map(({e,it,d})=>{const place=e.venue+(e.area&&e.area!=='A confirmar'?', '+e.area:'');return `${d?br(d):'sem data'} · ${e.name} · ${place} · ${e.cat}`});
   return `Eventos que fui (${L.length})\n\n`+lines.join('\n');
 }
 const lDlg=$('listDlg');
@@ -2041,14 +2019,13 @@ $('copyList').addEventListener('click',async()=>{
 });
 
 /* exportação e restauração após nova versão */
-addEventListener('claude:export',e=>e.detail.setRows('#out',sorted(visible()).map(x=>{const it=items[x.id]||{};return{'Evento':x.name,'Categoria':x.cat,'Início':br(x.start)||'em cartaz','Fim':br(x.end)||'não informado','Horário':x.time,'Local':x.venue,'Por que vale':x.why,'Link':x.url,'Verificação':({oficial:'Fonte oficial',imprensa:'Imprensa',confirmar:'A confirmar'})[x.ver],'Acompanhando':it.follow?'sim':'não','Decisão':it.decision||'','Nota':it.note||''}})));
-function snap(){window.claude?.hot?.snapshot?.(()=>({F:{...F},view,v:2,drafts,open:[...openNotes]}))}
+addEventListener('claude:export',e=>e.detail.setRows('#out',sorted(visible()).map(x=>{const it=items[x.id]||{};return{'Evento':x.name,'Categoria':x.cat,'Início':br(x.start)||'em cartaz','Fim':br(x.end)||'não informado','Horário':x.time,'Local':x.venue,'Por que vale':x.why,'Link':x.url,'Verificação':({oficial:'Fonte oficial',imprensa:'Imprensa',confirmar:'A confirmar'})[x.ver],'Acompanhando':it.follow?'sim':'não','Decisão':it.decision||''}})));
+function snap(){window.claude?.hot?.snapshot?.(()=>({F:{...F},view,v:2}))}
 function restore(d){
   if(!d)return;
   if(d.F){const {cats,...rest}=d.F;Object.assign(F,rest);delete F.perf;delete F.ending;F.cat=Array.isArray(rest.cat)?[...rest.cat]:rest.cat?[rest.cat]:(cats&&cats.length===1?[cats[0]]:[]);F.tags=Array.isArray(rest.tags)?[...rest.tags]:[];F.area=rest.area||''}
   if(!['date','end','pmin','pmax','name','venue','none'].includes(F.sort))F.sort='date';
   if(d.v===2&&d.view)view=d.view;
-  Object.assign(drafts,d.drafts||{});(d.open||[]).forEach(x=>openNotes.add(x));
 }
 
 /* início */

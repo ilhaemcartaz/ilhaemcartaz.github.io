@@ -17,7 +17,7 @@ Cada pessoa pode excluir o próprio perfil no menu do nome (o dono vê a opção
 **Regra:** ninguém favorita, marca ou anota sem perfil. A trava fica em `patchItem()`, além dos botões.
 `servico/migracao-perfis.sql` leva o perfil único antigo para o novo formato, sem apagar nada.
 
-As marcações e notas não ficam neste repositório.
+As marcações não ficam neste repositório.
 
 ## Medições e buscadores
 
