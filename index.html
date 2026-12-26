@@ -65,7 +65,7 @@ a{color:var(--act)}
 .f-ret,.f-meia{--w:300px;--h:250px}.f-fixo{--h:50px}
 @media(min-width:776px){.f-topo,.f-faixa,.f-fixo{--w:728px;--h:90px}}
 @media(min-width:1018px){.f-topo{--w:970px;--h:250px}.f-faixa,.f-fixo{--w:970px;--h:90px}.f-meia{--w:300px;--h:600px}}
-.adtopo{margin:0 0 44px}.adfim{padding-top:56px}.dg+.adret{margin:0 0 30px}.cg .admeia{grid-column:1/-1}.adhz{padding:8px 0 40px}.adhz .ad,.adhz small{color:#fffaf7}
+.adtopo{margin:0 0 44px}.adfim{padding-top:56px}.dg+.adret{margin:0 0 30px}.cg .admeia{grid-column:1/-1}.adhz{padding:48px 0}.adhz small{color:#fffaf7}
 .adret{display:flex;justify-content:center;gap:20px}.adret .ad{margin:0}.adret .so-lg{display:none}
 @media(min-width:1380px){.adret .so-lg{display:block}.adret.so-sm{display:none}}
 .gg .adret,.gg .admeia{grid-column:1/-1;margin:12px 0}.adgs{margin:64px 0}.adgs+.gs{margin-top:0}
@@ -497,7 +497,7 @@ nav.w{padding-top:20px;padding-bottom:20px}
 #morePanel{grid-template-columns:repeat(5,minmax(0,1fr));border-radius:18px}
 #morePanel .tog{grid-column:1/-1}
 #morePanel .fld input{background:transparent;border-color:var(--brd);color:var(--ink);font-weight:600}
-main.w{padding-top:0;padding-bottom:88px}main.w::before{content:"";display:block;height:1px;background:var(--hair)}
+main.w{padding-top:0;padding-bottom:64px}main.w::before{content:"";display:block;height:1px;background:var(--hair)}
 .applied{margin:20px 0 -4px}
 .bar2,.applied:not([hidden])+.bar2{margin:16px 0 40px;gap:12px 24px}
 .bar2 .quick{margin:0}
@@ -772,6 +772,10 @@ dialog#syDlg{margin:auto;width:min(720px,calc(100% - 20px));max-height:calc(100d
 footer{--ftl:light-dark(#79bdb5,#3c7a83);position:relative;isolation:isolate;padding:0 0 18px;background:var(--sea2);color:var(--ink)}
 .depois{padding-bottom:clamp(110px,12vw,170px)}
 .depois[hidden]~footer{margin-top:clamp(110px,12vw,170px)}
+/* a sobra acima é o lugar do desenho do mar; com a faixa de apoio no meio, quem guarda esse lugar é ela */
+.depois:has(~.apoio:not([hidden])){padding-bottom:0}
+.depois[hidden]~.apoio:not([hidden]){padding-top:0}
+.depois[hidden]~.apoio:not([hidden])~footer{margin-top:0}
 .fmar{position:absolute;z-index:-1;left:0;right:0;bottom:calc(100% - 1px);height:clamp(110px,13vw,180px);overflow:hidden;pointer-events:none}
 .fmar i{position:absolute;right:clamp(28px,12vw,190px);bottom:0;width:clamp(92px,11vw,150px);aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffd9a3,#f28b50);transform:translateY(22%);clip-path:inset(0 0 32% 0)}
 .fmar svg{position:absolute;left:0;bottom:0;width:100%;height:clamp(44px,6vw,84px);display:block}
@@ -859,7 +863,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="hero" id="hero" data-cena="1">
   <i class="sol" aria-hidden="true"></i><div class="cena c1"><svg class="hwave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="w1" d="M0 66C180 14 360 18 540 60S900 122 1100 68S1340 28 1440 56V120H0Z"/><path class="w2" d="M0 92C220 50 420 58 640 92S1020 128 1220 90S1380 70 1440 84V120H0Z"/></svg></div>
   <p class="eyebrow">Eventos na ilha</p>
-  <h1>Agenda cultural <br>de Florianópolis</h1>
+  <h1 id="h1">Agenda cultural <br>de Florianópolis</h1>
   <p class="sub" id="sub"></p>
   <button type="button" class="hpausa" id="hpausa" hidden aria-pressed="false" aria-label="Pausar a troca de paisagens" title="Pausar a troca de paisagens"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="parar" d="M4 2.500h2.600v11H4zM9.400 2.500H12v11H9.400z"/><path class="tocar" d="M4.500 2.200 13 8l-8.500 5.800z"/></svg></button>
  </div>
@@ -1030,6 +1034,18 @@ let entered=false,EV=[],items={},meta=structuredClone(DEFAULT_META),mode='local'
 const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,showNo:false,dec:'',price:''};
 const cloneS=S=>({...S,cat:[...S.cat],tags:[...S.tags]});
 const F=cloneS(FDEF);
+/* páginas por assunto (gratis/, hoje/, fim-de-semana/): ferramentas/paginas.py troca o null pelo título e pelo filtro de cada uma */
+const PG=null;
+const pgF=()=>PG?{...PG.f,...(PG.f.when==='hoje'?{when:'d:'+todayStr()}:{})}:{};
+/* se a pessoa tira o filtro da página, o título volta a ser o da agenda inteira */
+const pgT=document.title;
+/* o endereço acompanha: sem o filtro da página, volta a ser o da agenda inteira */
+function pgUrl(){
+  if(!PG)return;const on=pgOn(),u=on?PG.url:'/';
+  document.title=on?pgT:'Agenda cultural de Florianópolis | Ilha em Cartaz';
+  if(location.pathname!==u)history.replaceState(null,'',u+location.search+location.hash);
+}
+const pgOn=()=>!!PG&&Object.entries(pgF()).every(([k,v])=>F[k]===v);
 const openWhy=new Set();
 try{view=localStorage.getItem('radar-view')==='grid'?'grid':'agenda'}catch{}
 
@@ -1413,13 +1429,14 @@ function render(){
   out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
-  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderDias();renderSub();renderDlg();renderFoot();
+  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderDias();renderSub();renderDlg();renderFoot();pgUrl();
 }
 /* data e hora em que a agenda foi atualizada (status.json); vale para todos, não depende de quem visita */
 let atual='';
 function renderSub(){
   const aviso=/^sem conexão/.test(syncMsg)?syncMsg[0].toUpperCase()+syncMsg.slice(1)+'.':'';
-  $('sub').innerHTML='<b>Teatro, shows e exposições</b>'+'<div class="dt">'+(atual?`<span>Última atualização em ${br(atual.slice(0,10))}</span>`:'')+(aviso?`<span>${esc(aviso)}</span>`:'')+'</div>';
+  const h=pgOn()?PG.h1:'Agenda cultural <br>de Florianópolis';if($('h1').innerHTML!==h)$('h1').innerHTML=h;
+  $('sub').innerHTML=`<b>${pgOn()?PG.sub:'Teatro, shows e exposições'}</b>`+'<div class="dt">'+(atual?`<span>Última atualização em ${br(atual.slice(0,10))}</span>`:'')+(aviso?`<span>${esc(aviso)}</span>`:'')+'</div>';
 }
 /* reserva o espaço da frase do topo antes de a agenda chegar (fica invisível) */
 function cascaSub(){
@@ -1454,13 +1471,12 @@ function renderQuick(){
 let fAt=[];
 function renderFoot(){
   const base=()=>cloneS(FDEF),mk=p=>{const S=Object.assign(base(),p);return {S,n:visible(S).length}},ch=k=>{const S=base();toggleChip(k,S);return {S,n:visible(S).length}};
-  /* "Quando" conta como o calendário: só o que tem data marcada, sem as exposições em cartaz */
-  const qd=w=>{const x=mk({when:w});x.n=visible(x.S).filter(dated).length;return x};
-  const C=[['O que ver',[['Shows','music',mk({cat:['Show']})],['Exposições','frame',mk({cat:['Exposição']})],['Teatro','masks',mk({cat:['Teatro']})],['Gratuitos','tag',mk({price:'free'})]]],
-    ['Quando',[['Hoje','sun',qd('d:'+todayStr())],['Fim de semana','calw',qd('weekend')],['Próximos 7 dias','cal7',qd('7')],['Próximo mês','calm',qd('nextmonth')]]],
+  const qd=w=>mk({when:w});
+  const C=[['O que ver',[['Shows','music',mk({cat:['Show']})],['Exposições','frame',mk({cat:['Exposição']})],['Teatro','masks',mk({cat:['Teatro']})],['Gratuitos','tag',mk({price:'free'}),'gratis']]],
+    ['Quando',[['Hoje','sun',qd('d:'+todayStr()),'hoje'],['Fim de semana','calw',qd('weekend'),'fim-de-semana'],['Próximos 7 dias','cal7',qd('7')],['Próximo mês','calm',qd('nextmonth')]]],
     ['Minhas marcações',[['fol','bm'],['vou','ticket'],['went','check']].map(([k,i])=>[CHIP_LABEL[k],i,ch(k)])]];
   fAt=[];
-  $('fNav').innerHTML=C.filter(c=>c[1].length).map(([h,l])=>`<div><h2>${h}</h2><ul>${l.map(([t,i,x])=>`<li><button type="button" class="fk" data-fk="${fAt.push(x.S)-1}">${ic(i)}<span>${esc(t)}</span>${x.n?`<b>${x.n}</b>`:''}</button></li>`).join('')}</ul></div>`).join('');
+  $('fNav').innerHTML=C.filter(c=>c[1].length).map(([h,l])=>`<div><h2>${h}</h2><ul>${l.map(([t,i,x,u])=>`<li><${u?`a href="/${u}/"`:`button type="button" data-fk="${fAt.push(x.S)-1}"`} class="fk">${ic(i)}<span>${esc(t)}</span>${x.n?`<b>${x.n}</b>`:''}</${u?'a':'button'}></li>`).join('')}</ul></div>`).join('');
 }
 $('fNav').addEventListener('click',ev=>{
   const b=ev.target.closest('[data-fk]');if(!b)return;
@@ -1578,7 +1594,7 @@ function syncControls(){
   $('fVenue').classList.toggle('on',!!F.venue);$('fArea').classList.toggle('on',!!F.area);
   $('fWhen').classList.toggle('on',F.when!=='up');$('fFrom').classList.toggle('on',!!F.from);$('fTo').classList.toggle('on',!!F.to);$('fVer').classList.toggle('on',!!F.ver);$('fPrice').classList.toggle('on',!!F.price);
   {const ag=view==='agenda'&&F.sort==='date';$('vGrid').setAttribute('aria-pressed',String(!ag));$('vList').setAttribute('aria-pressed',String(ag))}
-  if(F.when==='custom'||F.venue||F.ver||F.price||F.showNo||F.from||F.to||F.tags.length)$('morePanel').hidden=false;
+  if(F.when==='custom'||F.venue||F.ver||(F.price&&!pgOn())||F.showNo||F.from||F.to||F.tags.length)$('morePanel').hidden=false;
   refreshAllSk();
 }
 
@@ -2030,7 +2046,7 @@ function restore(d){
 
 /* início */
 async function start(hot){
-  restore(hot);
+  Object.assign(F,pgF());restore(hot);
   const casca=document.documentElement.classList;casca.add('carr');
   $('count').innerHTML='<b>0</b> eventos';renderQuick();renderDias();cascaSub();
   const pAd=COM_AD?fetch('anuncios.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null):null;

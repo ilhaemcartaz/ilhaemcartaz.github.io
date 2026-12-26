@@ -3,6 +3,7 @@
 Agenda de teatro, shows e exposições em Florianópolis.
 
 - `index.html`: página
+- `gratis/`, `hoje/`, `fim-de-semana/`: páginas por assunto, para as buscas. São geradas do `index.html`: depois de mudar o `index.html`, rode `python3 ferramentas/paginas.py`. Não edite à mão.
 - `events.json`: lista de eventos
 - `status.json`: data da última conferência
 - `fontes.json`: cadastro de fontes consultadas
