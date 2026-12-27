@@ -41,7 +41,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve."
   },
   {
@@ -50,7 +50,7 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "Teatro. Abre no navegador. Traz data, local e link de venda. Mistura humor de clube, que fica de fora."
   },
   {
@@ -77,8 +77,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
-    "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret."
+    "visita": "2026-12-27",
+    "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret. Em 27/12/2026 a agenda do Franz ia até maio de 2027."
   },
   {
     "nome": "Meaple, John Bull Floripa",
@@ -86,7 +86,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-25",
+    "visita": "2026-12-27",
     "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
@@ -131,7 +131,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "Publica a agenda semanal da FCC e a do John Bull."
   },
   {
@@ -149,8 +149,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": ""
+    "visita": "2026-12-27",
+    "nota": "Abre no navegador. A coluna Agenda Cultural Comentada reúne shows, teatro e exposições da semana. Em 27/12/2026 a busca só levou à edição de 29/01/2026: falta achar o endereço das edições atuais."
   },
   {
     "nome": "Baladas Floripa",
@@ -257,7 +257,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "Agenda estadual de shows por data, com link de venda. Não traz horário nem preço. Ignorar festas do P12."
   },
   {
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-26",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro. Em 25 e 26/12/2026, janeiro de 2027 seguia sem peça publicada."
+    "visita": "2026-12-27",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro. Em 25 e 26/12/2026, janeiro de 2027 seguia sem peça publicada. Em 27/12/2026, sem mudança."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -302,8 +302,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-26",
-    "nota": "Teatro. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026, janeiro a maio de 2027 estavam vazios. Em 26/12/2026 janeiro seguia vazio."
+    "visita": "2026-12-27",
+    "nota": "Teatro. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026, janeiro a maio de 2027 estavam vazios. Em 26/12/2026 janeiro seguia vazio. Em 27/12/2026, sem mudança."
   },
   {
     "nome": "DiskIngressos, busca por Florianópolis",
@@ -311,7 +311,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo."
   },
   {
@@ -383,7 +383,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-26",
+    "visita": "2026-12-27",
     "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas."
   },
   {
@@ -491,8 +491,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-25",
-    "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir."
+    "visita": "2026-12-27",
+    "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir. Em 27/12/2026 a leitura simples mostrou o resumo da noite, com data e abertura, sem preço."
   },
   {
     "nome": "Minha Entrada",
@@ -510,7 +510,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. Em 24, 25 e 26/12/2026 abriu sem conteúdo."
+    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. De 24 a 27/12/2026 abriu sem conteúdo."
   },
   {
     "nome": "Centro Cultural Veras, programação atual",
@@ -529,5 +529,23 @@
     "desde": "2026-12-26",
     "visita": "2026-12-26",
     "nota": "Reúne eventos de bilheterias e produtoras por data, casa e bairro. A página do evento traz data, hora, endereço, preço e o texto da produção. Útil para eventos da Shotgun, que recusa o navegador. Mistura festas, trilhas e yoga: filtrar."
+  },
+  {
+    "nome": "Teatro Pedro Ivo, agenda",
+    "url": "https://www.cultura.sc.gov.br/espacos/tpi-teatro-pedro-ivo",
+    "tipo": "oficial",
+    "situacao": "ativa",
+    "desde": "2026-12-27",
+    "visita": "2026-12-27",
+    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda."
+  },
+  {
+    "nome": "Teatro Ademir Rosa (CIC), agenda",
+    "url": "https://www.cultura.sc.gov.br/espacos/tar-teatro-ademir-rosa",
+    "tipo": "oficial",
+    "situacao": "ativa",
+    "desde": "2026-12-27",
+    "visita": "2026-12-27",
+    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda."
   }
 ]
