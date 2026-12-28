@@ -973,6 +973,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações e buscas não entram nessa contagem.</p>
  <h3>Como o site é usado</h3>
  <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
+ <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Guardamos só o evento, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <h3>Sem perfil</h3>
  <p>Você vê a agenda inteira, sem se identificar. Para acompanhar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
@@ -988,7 +989,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <h3>Responsável e contato</h3>
  <p>Responsável: Heber Alvares. Para ver, corrigir ou excluir seus dados, ou falar sobre alguma informação da agenda, escreva para <a href="mailto:heber.alvares@gmail.com">heber.alvares@gmail.com</a>.</p>
  <p>Se você escrever ou comentar no nosso Instagram, a mensagem fica no Instagram e segue as regras de privacidade de lá. Usamos só para responder e corrigir a agenda. Para assuntos sobre seus dados, prefira o e-mail.</p>
- <p class="syd">Atualizado em 25/12/2026.</p>
+ <p class="syd">Atualizado em 28/12/2026.</p>
 </div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1388,7 +1389,7 @@ function detail(e){
   const price=priceHtml(e,true);
   const place=e.venue+(e.area&&e.area!=='A confirmar'?', '+e.area:'');
   const ok=/^https:\/\//.test(e.url);
-  const link=ok?`<a class="btn pri" href="${esc(e.url)}" target="_blank" rel="noopener">${e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
+  const link=ok?`<a class="btn pri" data-fonte href="${esc(e.url)}" target="_blank" rel="noopener">${e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
   const dec=decOpts(e).map(([k,l])=>`<button type="button" data-a="dec" data-v="${k}" aria-pressed="${it.decision===k}">${l}</button>`).join('');
   const ph=photoFor(e);
   const one=single||(!started(e)&&e.start),ref=one?e.start:e.end;
@@ -1636,6 +1637,11 @@ async function derivar(nome,cod){
   const b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:e.encode(tempero(nomeId(nome))),iterations:600000},k,256);
   return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 }
+/* contagem por evento: quantas vezes foi aberto e quantas levou à fonte. Uma vez por visita, só no endereço oficial.
+   Vai só o evento e a ação: nada de perfil, aparelho ou marcação. O perfil que administra o site não conta */
+const contados=new Set();
+function conta(acao,evento){const k=acao+' '+evento;if(!evento||perfil?.dono||contados.has(k))return;contados.add(k);contaEnvia(JSON.stringify({acao,evento}))}
+function contaEnvia(t){if(location.hostname==='ilhaemcartaz.com.br')try{navigator.sendBeacon(API+'/clique',t)}catch{}}
 async function api(rota,k,corpo){
   const r=await fetch(API+rota,{method:'POST',headers:{Authorization:'Bearer '+k,'Content-Type':'application/json'},body:JSON.stringify(corpo||{}),signal:AbortSignal.timeout(15000)});
   const d=await r.json().catch(()=>({}));
@@ -1959,7 +1965,7 @@ function act(a,b,id){
   const it=items[id]||{};
   if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
   else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.');}
-  else if(a==='more'){curId=id;const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg()}
+  else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg()}
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
@@ -1969,6 +1975,8 @@ for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
   const art=b.closest('[data-id]');if(!art)return;
   act(b.dataset.a,b,art.dataset.id);
 });
+/* clique normal ou com o botão do meio, que abre em outra aba */
+for(const t of ['click','auxclick'])$('evDlg').addEventListener(t,ev=>{if(ev.button<2&&ev.target.closest('[data-fonte]'))conta('fonte',curId)});
 $('evDlg').addEventListener('click',ev=>{
   if(ev.target===$('evDlg')){act('close');return}
   const b=ev.target.closest('[data-a]');if(!b)return;
