@@ -868,6 +868,17 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 @media(max-width:480px){.hero .sub b{font-size:16px}}
 /* atalhos do rodapé: todos iguais; o sublinhado aparece ao passar o mouse */
 footer .fcols a{text-decoration:none}footer .fcols a:hover{text-decoration:underline;text-underline-offset:4px}
+/* para quem volta: o próximo evento, "como foi?" e o que entrou desde a última visita */
+.volta{display:grid;gap:8px;margin:0 0 32px}.volta[hidden]{display:none}
+.vli{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 16px;border:0;border-radius:12px;background:light-dark(#e3f2f7,#1d434e);color:var(--ink);font:500 14px/1.4 var(--sans);text-align:left}
+button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562)}
+.vli>.ic{flex:none;width:20px;height:20px;color:var(--act)}.vli>.ic.trail{width:16px;height:16px;position:static;transform:rotate(-90deg)}
+.vli>span{flex:1;min-width:0}.vli b{font-weight:700}
+.vli .vbt{flex:none;display:flex;gap:6px}.vli .vbt button{min-height:44px;padding:0 14px;border:0;border-radius:12px;background:var(--sheet);color:var(--act);font:700 14px/1 var(--sans);cursor:pointer}
+@media(max-width:480px){.volta{margin-bottom:24px}.vli.per{flex-wrap:wrap}.vli.per .vbt{flex:1 1 100%;padding-left:32px}}
+.dmais{display:flex;flex-wrap:wrap;gap:0 24px;margin:-8px 0}
+.dmais button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:var(--act);font:700 14px/1.2 var(--sans);cursor:pointer}.dmais button:hover{text-decoration:underline;text-underline-offset:4px}.dmais .ic{width:18px;height:18px}
+@media(max-width:359px){.dfixo .btn{flex:1 1 auto;padding:0 12px;gap:6px}}
 /* esgotado no escuro: legível sem virar o ponto mais claro da tela */
 .fl-esg,.tg.fl-esg{background:light-dark(#1c3946,#4a6570);color:#fffaf7}
 @media(max-width:600px){.comfixo footer{padding-bottom:64px}}/* o botão que fecha o anúncio não cobre o rodapé */
@@ -903,6 +914,7 @@ footer .fcols a{text-decoration:none}footer .fcols a:hover{text-decoration:under
  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-5M12 20V8M19 20v-9"/></symbol>
  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+ <symbol id="i-envia" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
  <symbol id="i-calok" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8.500 16l2.300 2.300 4.700-4.700"/></symbol>
  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
@@ -966,6 +978,7 @@ footer .fcols a{text-decoration:none}footer .fcols a:hover{text-decoration:under
  </div>
  <h2 class="sr">Eventos</h2>
  <div class="sybar" id="rvBar" hidden><span>Se esquecer a senha, só a chave reserva abre seu perfil de novo. Crie a sua.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
+ <div id="volta" class="volta" role="region" aria-label="Para você" hidden></div>
  <div id="adTopo" class="adtopo" hidden></div>
  <div id="out" class="grid" tabindex="-1"></div>
  <div id="adFim" class="adfim" hidden></div>
@@ -1031,7 +1044,7 @@ footer .fcols a{text-decoration:none}footer .fcols a:hover{text-decoration:under
  <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
  <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Guardamos só o evento, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <h3>Sem perfil</h3>
- <p>Você vê a agenda inteira, sem se identificar. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
+ <p>Você vê a agenda inteira, sem se identificar. Seu navegador guarda só o dia e a hora das suas últimas visitas, para mostrar os eventos novos. Essa informação não sai do seu aparelho. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
  <p>Também contamos quantas pessoas marcaram cada evento, sem mostrar nomes, para saber quais despertam mais interesse.</p>
  <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
@@ -1477,6 +1490,7 @@ function detail(e){
   <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
+  <div class="dmais"><button type="button" data-a="envia">${ic('envia')}<span>${cvEnvia()?'Enviar para alguém':'Copiar link do evento'}</span></button>${podeCal(e,it)?`<button type="button" data-a="cal">${ic('cal')}<span>Pôr no calendário</span></button>`:''}</div>
   ${caixa(adUm('evento'),'adev')}
   <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou venda de ingressos',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
   <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Salvo':'Salvar'}</button></div>`;
@@ -1512,7 +1526,83 @@ function render(){
   out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
-  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();pgUrl();
+  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();renderVolta();pgUrl();
+}
+/* ---------- motivos para voltar ---------- */
+/* a data da última visita fica só neste aparelho; "antes" é a última visita antes de hoje */
+let antes=null;
+function marcaVisita(){
+  const T=todayStr(),n=new Date(),ja=`${T}T${pad(n.getHours())}:${pad(n.getMinutes())}`,ok=x=>/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(x||'')&&x<T;
+  let v=null;try{v=JSON.parse(le('ilha-visita')||'null')}catch{}
+  antes=ok(v?.ult)?v.ult:ok(v?.antes)?v.antes:null;
+  guarda('ilha-visita',JSON.stringify({ult:ja,antes}));
+}
+const chegaram=()=>antes?visible(FDEF).filter(e=>e.added>antes):[];
+function haDias(d){d=d.slice(0,10);const n=daysBetween(d,todayStr());return n===1?'ontem':n<7?DIAS[dowOf(d)]:sd(d)}
+const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const quandoEv=e=>{const T=todayStr(),n=daysBetween(T,e.start),h=hourOf(e);return (n===0?'Hoje':n===1?'Amanhã':cap(DIAS[dowOf(e.start)]))+(h?`, ${h.door?'portões ':''}${h.h}`:'')};
+/* uma linha sobre a agenda da pessoa (a mais urgente) e uma sobre o que chegou */
+function daAgenda(){
+  const T=todayStr(),d=id=>items[id]?.decision,meu=e=>d(e.id)!=='nao'&&d(e.id)!=='fui'&&(d(e.id)==='vou'||items[e.id]?.follow);
+  const prox=EV.filter(e=>meu(e)&&dated(e)&&e.start>=T&&daysBetween(T,e.start)<=7).sort((a,b)=>a.start.localeCompare(b.start)||hourKey(a)-hourKey(b));
+  if(prox[0]&&daysBetween(T,prox[0].start)<=1)return {t:'prox',e:prox[0]};
+  const foi=EV.filter(e=>d(e.id)==='vou'&&e.end&&e.end<T&&daysBetween(e.end,T)<=14).sort((a,b)=>b.end.localeCompare(a.end))[0];
+  if(foi)return {t:'foi',e:foi};
+  const fim=EV.filter(e=>meu(e)&&!dated(e)&&started(e)&&e.end&&e.end>=T&&daysBetween(T,e.end)<=7).sort((a,b)=>a.end.localeCompare(b.end))[0];
+  if(fim&&(!prox[0]||fim.end<=prox[0].start))return {t:'fim',e:fim};
+  return prox[0]?{t:'prox',e:prox[0]}:null;
+}
+function renderVolta(){
+  const box=$('volta'),L=[];
+  if(EV.length&&!dirty()){
+    /* quem tem perfil já vê o número no botão Novidades */
+    const a=daAgenda(),n=$('radar').hidden?chegaram().length:0;
+    if(a){const id=esc(a.e.id),nm=esc(a.e.name);
+      if(a.t==='foi')L.push(`<div class="vli per">${ic('calok')}<span>Você foi a <b>${nm}</b>?</span><span class="vbt" data-id="${id}"><button type="button" data-v="fui">Fui</button><button type="button" data-v="">Não fui</button></span></div>`);
+      else{const q=a.t==='fim'?(a.e.end===todayStr()?'Último dia':'Até '+dmy(a.e.end)):quandoEv(a.e);
+        L.push(`<button type="button" class="vli" data-ev="${id}">${ic(a.t==='fim'?'clock':'cal')}<span><b>${esc(q)}</b> · ${nm}, ${esc(a.e.venue)}</span>${ic('chev','trail')}</button>`)}}
+    if(n)L.push(`<button type="button" class="vli" data-novos>${ic('sun')}<span><b>${n} ${n===1?'evento novo':'eventos novos'}</b> desde ${haDias(antes)}</span>${ic('chev','trail')}</button>`);
+  }
+  box.innerHTML=L.join('');box.hidden=!L.length;
+}
+$('volta').addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.ev)act('more',b,b.dataset.ev);
+  else if('novos' in b.dataset){lote={ids:new Set(chegaram().map(e=>e.id)),desde:antes};Object.assign(F,cloneS(FDEF),{sort:F.sort,onlyNew:true});syncControls();render();snap();$('out').focus({preventScroll:true})}
+  else if('v' in b.dataset){const fui=b.dataset.v==='fui';patchItem(b.parentNode.dataset.id,{decision:b.dataset.v,wentAt:fui?todayStr():''});if(fui)toast('Guardado em “Fui”.');$('out').focus({preventScroll:true})}
+});
+/* link direto: abre a agenda já com a janela do evento */
+function lerEvento(){
+  const m=/^#evento=([\w-]+)$/.exec(location.hash);if(!m)return;
+  history.replaceState(null,'',location.pathname+location.search);
+  if(EV.some(e=>e.id===m[1]))act('more',null,m[1]);else toast('Este evento não está mais na agenda.');
+}
+addEventListener('hashchange',lerEvento);
+async function enviaEv(b,id){
+  const e=EV.find(x=>x.id===id);if(!e)return;const url=location.origin+'/#evento='+id;
+  if(cvEnvia()){try{await navigator.share({title:e.name,text:`${e.name}, ${dateLabel(e)}, ${e.venue}`,url})}catch{}return}
+  let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{}
+  const s=b.querySelector('span');s.textContent=ok?'Link copiado':'Não foi possível copiar';setTimeout(()=>{s.textContent='Copiar link do evento'},2500);
+}
+/* calendário: para quem salvou ou marcou "Vou". O navegador de dentro do Instagram não abre esse tipo de arquivo */
+const podeCal=(e,it)=>!isPast(e)&&!!e.end&&(it.follow||it.decision==='vou')&&!/Instagram|FBAN|FBAV/.test(navigator.userAgent);
+function icsDe(e){
+  const x=s=>String(s).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n'),d8=s=>s.replace(/-/g,''),h=e.start===e.end?hourOf(e):null,z=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,'');
+  let q,nome=e.name,av='-PT3H';
+  /* horário de Florianópolis; antes das 6h já é a madrugada do dia seguinte */
+  if(h){const [H,M]=h.h.split('h'),D=+H<6?addDays(e.start,1):e.start;q=['DTSTART:'+z(new Date(`${D}T${pad(+H)}:${M||'00'}:00-03:00`))];if(h.door)nome+=' (portões)'}
+  else if(dated(e)){q=['DTSTART;VALUE=DATE:'+d8(e.start),'DTEND;VALUE=DATE:'+d8(addDays(e.end,1))];av='-PT12H'}
+  else{q=['DTSTART;VALUE=DATE:'+d8(e.end),'DTEND;VALUE=DATE:'+d8(addDays(e.end,1))];nome='Último dia: '+nome;av='-P2D'}
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Ilha em Cartaz//PT-BR','BEGIN:VEVENT','UID:'+e.id+'@ilhaemcartaz.com.br','DTSTAMP:'+z(new Date()),...q,'SUMMARY:'+x(nome),'LOCATION:'+x(placeOf(e)),'DESCRIPTION:'+x((e.time||'')+'\nConfira antes de ir: https://ilhaemcartaz.com.br/#evento='+e.id),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+x(nome),'TRIGGER:'+av,'END:VALARM','END:VEVENT','END:VCALENDAR'];
+  /* a norma pede linhas de até 75 bytes */
+  const te=new TextEncoder();
+  return L.map(l=>{let o='',n=0;for(const c of l){const k=te.encode(c).length;if(n+k>73){o+='\r\n ';n=1}o+=c;n+=k}return o}).join('\r\n')+'\r\n';
+}
+function poeCal(id){
+  const e=EV.find(x=>x.id===id);if(!e)return;
+  const u=URL.createObjectURL(new Blob([icsDe(e)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');
+  a.href=u;a.download=id+'.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+  toast('Abra o arquivo para guardar o evento no seu calendário.');
 }
 /* data e hora em que a agenda foi atualizada (status.json); vale para todos, não depende de quem visita */
 let atual='';
@@ -2056,6 +2146,8 @@ function act(a,b,id){
   if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
   else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Tiramos da sua lista. Para ver de novo, use o filtro “Não vou”.');}
   else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg();d.scrollTop=0}
+  else if(a==='envia')enviaEv(b,id);
+  else if(a==='cal')poeCal(id);
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
@@ -2167,7 +2259,7 @@ async function start(hot){
     atual=d.atualizado;renderSub();
     $('confTxt').textContent=daysBetween(m[1],todayStr())>2?`Atenção: a agenda não é atualizada desde ${br(m[1])}.`:`Última atualização: ${br(m[1])}, às ${+m[2]}h${m[3]==='00'?'':m[3]}`;
   }).catch(()=>{});
-  buildCV();renderVenues();initSk();syncControls();render();casca.remove('carr');connect();
+  marcaVisita();buildCV();renderVenues();initSk();syncControls();render();casca.remove('carr');connect();lerEvento();
 }
 /* paisagens do topo: só carregam depois da agenda; param fora da tela, com a aba escondida ou se a pessoa pausar */
 (function(){
