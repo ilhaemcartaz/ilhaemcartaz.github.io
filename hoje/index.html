@@ -568,20 +568,15 @@ dialog#evDlg{width:min(720px,calc(100% - 20px));border-radius:24px}
 .dph{position:relative;height:210px;overflow:hidden;isolation:isolate}
 .dph>img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
 .dph .falta{left:auto;right:20px;bottom:16px}
+.dph .tv{display:none}
 .dph .xbtn{position:absolute;z-index:4;right:16px;top:16px;width:44px;height:44px;background:var(--sheet)!important;color:var(--ink);box-shadow:none!important}
 .dbd{padding:30px 40px 32px;display:grid;gap:24px}
-.dtop{display:flex;gap:28px;align-items:flex-start}
-.bigd{flex:none;min-width:86px}
-.bigd b{display:block;font-size:64px;font-weight:800;line-height:.95;letter-spacing:-.05em}
-.bigd span{display:block;padding-top:6px;font-weight:700;color:var(--soft)}
-.bigd span:first-child{padding:0 0 2px}
 .dbd h2{margin-top:6px;font:800 clamp(25px,4.4vw,36px)/1.1 var(--head);letter-spacing:-.04em;text-wrap:balance}
-.dloc{margin:8px 0 0;font-size:16px}
 .dbd .why{padding:0;border:0;font-size:15px}
-.dinfo{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;padding-top:18px;border-top:1px solid var(--ink)}
-.dinfo .wide{grid-column:1/-1}
-.dinfo dt{font-size:14px;color:var(--soft)}.dinfo dd{margin:0;font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
-.dinfo dd.s{margin-top:4px;font-size:14px;font-weight:500;letter-spacing:0;line-height:1.5}
+.dinfo{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 28px}.dinfo .wide{grid-column:1/-1}
+.dinfo>div{display:flex;gap:12px;align-items:flex-start}.dinfo dt{flex:none;color:var(--act)}.dinfo dt .ic{display:block;width:22px;height:22px;margin-top:1px}
+.dinfo dd{margin:0;min-width:0}.dinfo dd b{display:block;font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3}.dinfo dd span{display:block;margin-top:3px;font-size:15px;line-height:1.45;color:var(--soft)}
+.dbd .why{padding-top:20px;border-top:1px solid var(--hair)}
 .dbd .btn{border-radius:12px;min-height:46px;font-weight:700}
 .vai{display:grid;gap:14px;justify-items:start;padding:18px 20px;border-radius:18px;background:light-dark(#c9e9e5,#1f5159)}
 .vai>*{max-width:100%}
@@ -603,8 +598,8 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 .dg{flex-direction:column;gap:4px}.dh2{flex:none;display:flex;align-items:baseline;gap:10px;padding:0}
 .rw{padding-left:0;padding-right:0}.hr{flex-basis:56px}
 .cg{grid-template-columns:1fr 1fr;gap:26px 14px}.cz h3{font-size:15.5px}.cz .tv{font-size:14px}
-.dph{height:160px}.dbd{padding:22px 20px 24px}.dtop{flex-direction:column;gap:14px}.bigd{display:flex;align-items:baseline;gap:10px}.bigd b{font-size:52px}
-.dinfo{grid-template-columns:1fr}
+.dph{height:132px}.dbd{padding:20px 20px 24px;gap:20px}
+.dinfo{grid-template-columns:1fr;gap:16px}
 }
 @media(max-width:640px){
 #morePanel .mf:nth-child(n+3){grid-column:auto}#morePanel .mf:nth-child(2){grid-column:1/-1}#morePanel{padding:16px;gap:14px 10px}
@@ -623,6 +618,7 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 .tg::before,.tg.s-warn::before{display:none}
 .tags,.evd .tags{gap:5px}
 .fl-warn,.tg.s-warn{background:light-dark(#fde0da,#5a2f2a);color:light-dark(#8c2a1a,#fbcabf)}
+.fl-esg,.tg.fl-esg{background:light-dark(#1c3946,#fffaf7);color:light-dark(#fffaf7,#1c3946)}
 .fl-free,.tg.p-free{background:light-dark(#d9eeda,#1f4d3a);color:light-dark(#1d5a3c,#b9e8c9)}
 .fl-new,.tg.s-new{background:light-dark(#dcedf5,#1f4d61);color:light-dark(#1c566d,#b3e0f1)}
 .fl-dec,.tg.m-dec{background:light-dark(#c9ebe6,#1d5a5b);color:light-dark(#12494a,#b8efe8)}
@@ -1230,11 +1226,6 @@ function dateLabel(e){
   if(s){const a=dm(s);return `Em cartaz desde ${a.d} ${a.m} ${a.y}`}
   return 'Em cartaz';
 }
-function priceHtml(e,full){
-  if(e.free)return `<p class="m">${ic('tag')}<span>Entrada gratuita${full&&e.pnote?'. '+esc(e.pnote):''}</span></p>`;
-  if(e.inteira)return `<p class="m">${ic('tag')}<span>Inteira <b class="pval">${esc(e.inteira)}</b>${full&&e.pnote?'. '+esc(e.pnote):''}</span></p>`;
-  return `<p class="m">${ic('tag')}<span class="pnone">Inteira: valor não encontrado</span></p>`;
-}
 const WD=['dom','seg','ter','qua','qui','sex','sáb'];
 const wdOf=s=>WD[new Date(s+'T12:00:00').getDay()];
 const curYear=()=>String(new Date().getFullYear());
@@ -1246,7 +1237,8 @@ function tagsHtml(e,it){
   out.push(`<span class="tg t-${SLUG[e.cat]}"><i class="d"></i>${esc(e.cat)}</span>`);
   if(isNew(e)&&EV.some(x=>!isNew(x)))out.push(`<span class="tg s-new">${e.updated&&desde()&&e.added<=desde()?'Atualizado':'Novo'}</span>`);
   if(isPast(e))out.push('<span class="tg s-past">Já passou</span>');
-  else if(!single&&left!==null&&left>=0&&left<=14)out.push(`<span class="tg s-warn">Termina ${left===0?'hoje':'em '+left+(left===1?' dia':' dias')}</span>`);
+  else if(!single&&started(e)&&left!==null&&left>=0&&left<=14)out.push(`<span class="tg s-warn">Termina ${left===0?'hoje':'em '+left+(left===1?' dia':' dias')}</span>`);
+  if(e.esgotado&&!isPast(e))out.push('<span class="tg fl-esg">Esgotado</span>');
   if(prom(e))out.push('<span class="tg fl-ad">Promovido</span>');
   if(e.free)out.push('<span class="tg p-free">Gratuito</span>');
   const d=it&&it.decision;
@@ -1279,6 +1271,7 @@ const bmk=(e,c)=>{const on=!!items[e.id]?.follow;return `<button type="button" c
 function flags(e){
   const it=items[e.id]||{},o=[];
   if(prom(e))o.push('<span class="fl-ad">Promovido</span>');
+  if(e.esgotado&&!isPast(e))o.push('<span class="fl-esg">Esgotado</span>');
   if(e.free)o.push('<span class="fl-free">Gratuito</span>');
   if(isNew(e)&&EV.some(x=>!isNew(x)))o.push(`<span class="fl-new">${e.updated&&desde()&&e.added<=desde()?'Atualizado':'Novo'}</span>`);
   if(dated(e)&&!hourOf(e))o.push('<span class="fl-warn">Horário a confirmar</span>');
@@ -1443,27 +1436,23 @@ function photoFor(e){
 }
 function detail(e){
   const it=items[e.id]||{};
-  const single=!!e.start&&e.start===e.end;
-  let when=dateLabel(e);if(single&&e.time)when+=e.time==='A confirmar'?' · horário a confirmar':' · '+e.time;
-  const clock=!single&&e.time?`<p class="m">${ic('clock')}<span>${esc(e.time)}</span></p>`:'';
-  const price=priceHtml(e,true);
-  const place=e.venue+(e.area&&e.area!=='A confirmar'?', '+e.area:'');
   const ok=/^https:\/\//.test(e.url);
   const link=ok?`<a class="btn pri" data-fonte href="${esc(e.url)}" target="_blank" rel="noopener">${e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
   const dec=decOpts(e).map(([k,l])=>`<button type="button" data-a="dec" data-v="${k}" aria-pressed="${it.decision===k}">${l}</button>`).join('');
   const ph=photoFor(e);
-  const one=single||(!started(e)&&e.start),ref=one?e.start:e.end;
-  const big=ref?`<div class="bigd">${one?'':'<span>Até</span>'}<b>${ref.slice(8)}</b><span>${one?wdOf(ref)+', ':''}${MES[+ref.slice(5,7)-1]}${ref.slice(0,4)!==curYear()?' '+ref.slice(0,4):''}</span></div>`:'';
+  /* quando, onde e quanto ficam juntos, logo depois do nome */
+  const T=todayStr(),so=!!e.start&&e.start===e.end,WDL=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],ano=e.start?.slice(0,4)!==curYear()?' de '+e.start?.slice(0,4):'';
+  const dia=so?`${e.start===T?'Hoje':e.start===addDays(T,1)?'Amanhã':cap(WDL[new Date(e.start+'T12:00:00').getDay()])}, ${dayLong(e.start)}${ano}`:dateLabel(e);
+  const hora=e.time&&!/^a confirmar$/i.test(e.time)?e.time:'Horário a confirmar',bairro=e.area&&e.area!=='A confirmar'?e.area:'';
+  const fato=(i,r,b,s,c='')=>`<div${c}><dt>${ic(i)}<span class="sr">${r}</span></dt><dd><b>${b}</b>${s?`<span>${s}</span>`:''}</dd></div>`;
   return `<div class="dph k-${SLUG[e.cat]}">${typeCover(e)}${ph.src?`<img src="${esc(ph.src)}" alt=""${ph.pos?` style="object-position:${esc(ph.pos)}"`:''}>`:''}${ph.ill?`<span class="falta">${esc(ph.ill)}</span>`:''}<button type="button" class="xbtn" data-a="close" aria-label="Fechar">${ic('x')}</button></div>
   <div class="dbd">
-  <div class="dtop">${big}<div><p class="tags">${tagsHtml(e,it)}</p><h2>${esc(e.name)}</h2><p class="dloc">${esc(place)}</p></div></div>
+  <div class="dtop"><p class="tags">${tagsHtml(e,it)}</p><h2>${esc(e.name)}</h2></div>
+  <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Valor não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
-  <dl class="dinfo"><div><dt>Quando</dt><dd>${esc(dateLabel(e))}</dd><dd class="s">${esc(e.time&&!/^a confirmar$/i.test(e.time)?e.time:'Horário a confirmar')}</dd></div>
-  <div><dt>${e.free?'Entrada':'Ingresso'}</dt><dd>${e.free?'Gratuita':e.inteira?'Inteira '+nb(e.inteira):'Valor não encontrado'}</dd>${e.pnote?`<dd class="s">${nb(e.pnote)}</dd>`:''}</div>
-  <div class="wide"><dt>Fonte</dt><dd class="s">${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou agregador',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.</dd></div></dl>
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   ${caixa(adUm('evento'),'adev')}
-  <p class="credit">${esc(ph.credit)}</p></div>
+  <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou agregador',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
   <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Acompanhando':'Acompanhar'}</button></div>`;
 }
 let curId=null;
