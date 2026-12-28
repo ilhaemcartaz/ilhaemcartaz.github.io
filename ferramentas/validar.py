@@ -12,7 +12,7 @@ def data(v):
     try: return isinstance(v, str) and len(v) == 10 and bool(D.date.fromisoformat(v))
     except ValueError: return False
 OB = 'id name cat start end time venue area why url src ver base tags added updated free inteira pnote'.split()
-OP = 'photo imgSrc imgUrl photoKind photoPos checado esgotado'.split()
+OP = 'photo imgSrc imgUrl photoKind photoPos checado esgotado compra'.split()
 ids, chave = set(), {}
 for e in ev:
     i = e.get('id', '?'); novo = i not in old
@@ -77,6 +77,11 @@ if data(st.get('conferido')):
         if conf and c < c0: err.append(f"{e.get('id')}: está a confirmar e não foi conferido nesta rodada")
         elif c0 <= (e.get('start') or '') <= mais(2) and c < c0: err.append(f"{e.get('id')}: acontece até {mais(2)} e não foi conferido nesta rodada")
         elif c < mais(-7): err.append(f"{e.get('id')}: última conferência em {c}, há mais de 7 dias")
+        # regra: ninguém fica sem valor antes de a página de compra ser aberta
+        if not e.get('free') and not (e.get('inteira') or '').strip() and e.get('ver') != 'confirmar':
+            b = e.get('compra')
+            if not data(b) or b > hoje[:10] or b < mais(-7): err.append(f"{e.get('id')}: sem valor; siga o botão de compra até a página dos ingressos e grave a data em compra")
+            if not (e.get('pnote') or '').strip(): err.append(f"{e.get('id')}: sem valor; diga em pnote o que a página de compra mostrou")
 if not isinstance(st.get('curadoria'), str) or not 20 < len(st['curadoria']) < 400 or '\u2014' in st['curadoria']: err.append('status.json: curadoria inválida')
 mud = [l[3:] for l in git('status', '--porcelain', '-uall').splitlines()] + git('diff', '--name-only', 'origin/main', 'HEAD').split()
 fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json') and not m.startswith('img/')})
