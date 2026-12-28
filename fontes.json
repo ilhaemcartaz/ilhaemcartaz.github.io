@@ -41,8 +41,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-27",
-    "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve."
+    "visita": "2026-12-28",
+    "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve. Em 28/12/2026 a capa destacava Djavan em 21 de março."
   },
   {
     "nome": "Guia Floripa, teatro e espetáculos",
@@ -284,7 +284,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-28",
     "nota": "Teatro. Produtora de Florianópolis que traz peças e humor ao CIC e ao Pedro Ivo. A página de cada peça traz release, duração e classificação."
   },
   {
@@ -311,7 +311,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
+    "visita": "2026-12-28",
     "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo."
   },
   {
@@ -320,7 +320,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-28",
     "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora."
   },
   {
@@ -383,8 +383,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
-    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas."
+    "visita": "2026-12-28",
+    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir."
   },
   {
     "nome": "Balbúrdia Cervejeira (Pensa no Evento)",
@@ -491,7 +491,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
+    "visita": "2026-12-28",
     "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir. Em 27/12/2026 a leitura simples mostrou o resumo da noite, com data e abertura, sem preço."
   },
   {
@@ -547,5 +547,14 @@
     "desde": "2026-12-27",
     "visita": "2026-12-27",
     "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda."
+  },
+  {
+    "nome": "Under Floripa, agenda de shows de Florianópolis e São José",
+    "url": "https://underfloripa.com.br/agenda/?cidade=florianopolis-sc",
+    "tipo": "imprensa",
+    "situacao": "ativa",
+    "desde": "2026-12-28",
+    "visita": "2026-12-28",
+    "nota": "Rock, punk, metal e indie. A página de cada show traz abertura das portas, endereço, classificação e link de venda. Só abre no navegador. Cobre Desgosto, John Bull, Célula, O Baixo Centro, Stage, Arena Opus e Life Club. Bom para horários que a 101 Tickets não mostra. Em 28/12/2026 a agenda trocava o local da Bruna Foss: a página de venda diz Célula."
   }
 ]
