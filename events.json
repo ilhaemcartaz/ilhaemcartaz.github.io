@@ -4887,21 +4887,22 @@
     "time": "19h às 23h. Livre",
     "venue": "Estacionamento do Fort Atacadista Campeche",
     "area": "Campeche",
-    "why": "Ingressos solidários esgotados. Show ao ar livre da banda catarinense, na Rodovia Francisco Magno Vieira, 405. As doações vão para a SEOVE, que acolhe idosas no Campeche.",
-    "url": "https://www.deolhonailha.com.br/florianopolis/noticias/arena-verao-fort-dazaranha-campeche-show-28-dezembro/",
-    "src": "De Olho na Ilha, 23/12/2026",
-    "ver": "imprensa",
+    "why": "Show ao ar livre da banda catarinense, no estacionamento do mercado, na Rodovia Francisco Magno Vieira, 405. O alimento arrecadado é doado para a SEOVE, que acolhe idosas no Campeche.",
+    "url": "https://www.sympla.com.br/evento/show-do-dazaranha-abertura-do-verao-na-arena-verao-fort/3678712",
+    "src": "Sympla, página do Fort Atacadista",
+    "ver": "oficial",
     "base": 4,
     "tags": [
       "banda local",
       "rock brasileiro"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
-    "free": false,
+    "updated": "2026-12-28T11:09",
+    "free": true,
     "inteira": null,
-    "pnote": "Ingressos solidários do Sympla esgotados, segundo o De Olho na Ilha. O valor não foi informado.",
-    "checado": "2026-12-28"
+    "pnote": "Ingresso retirado no Sympla, com 1 kg de alimento entregue na entrada. Todos os lotes esgotaram. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "esgotado": true
   },
   {
     "id": "bk-vereda-tropical-09-01",

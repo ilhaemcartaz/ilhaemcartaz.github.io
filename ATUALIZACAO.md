@@ -67,6 +67,8 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 - `id`: minúsculas, números e hífens, com a data no fim quando for show (`franz-dudu-fileti-15-01`).
 - Sessões em dias diferentes: `time` começa com cada dia e hora, como `"Sáb 20h, dom 19h. 60 min. 14+"`. A página mostra os dois horários no resumo.
 - Preço que varia por setor: `inteira` recebe a menor inteira, como `"a partir de R$ 150,00"`, e `pnote` lista os outros setores.
+- `esgotado`: ponha `true` só quando a página de venda mostra **todos** os ingressos esgotados. Um lote ou setor esgotado não conta (vai em `pnote`). A lista mostra a etiqueta "Esgotado". Se voltar a ter ingresso, tire o campo. Confira de novo em toda rodada.
+- Entrada solidária sem preço (só 1 kg de alimento): `free: true`, `inteira: null`, e o alimento em `pnote`.
 - `cat`: `Teatro`, `Show` ou `Exposição`. Exposição sem fim informado: `end: null`. Show de um dia: `end` igual a `start`.
 - Campos: `id, name, cat, start, end, time, venue, area, why, url, src, ver, base, tags, added, updated, free, inteira, pnote`. `base` é a relevância de 1 a 5. `checado` é a data da última conferência dupla. `area` é o bairro, ou `Florianópolis` se não informado.
 - Reaproveite nomes de local, bairros e tags que já existem.
