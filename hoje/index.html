@@ -155,6 +155,7 @@ a{color:var(--act)}
 @media(max-width:600px){.quick{gap:10px 0;flex-direction:column;flex-wrap:nowrap;align-items:stretch}.qg{min-width:0}.ql{flex:none;margin:0 2px 0 0}.q{flex:none;padding:0 13px;gap:6px;}.qg{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0 -18px;padding:2px 18px;scrollbar-width:none}.qg::-webkit-scrollbar{display:none}}
 @media(max-width:360px){.q{padding:0 11px}}
 .empty p{margin:0}
+.empty .btn{margin-top:18px}
 .empty .hint2{margin-top:6px;font-size:14px;font-weight:500}
 .empty .sug{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
 #morePanel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px 12px;align-items:end;margin-top:14px;padding:20px 22px;border-radius:26px;background:var(--fill)}
@@ -906,7 +907,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="fbar">
  <div class="quick" id="quick"></div>
  <div class="fgrid">
-  <div class="fld"><svg class="ic lead"><use href="#i-search"/></svg><label class="sr" for="q">Buscar</label><input type="search" id="q" placeholder="Buscar eventos, locais..." autocomplete="off"></div>
+  <div class="fld"><svg class="ic lead"><use href="#i-search"/></svg><label class="sr" for="q">Buscar</label><input type="search" id="q" placeholder="Artista, evento ou local" autocomplete="off"></div>
   <div class="fld" id="fWhen"><label class="sr" for="when">Data</label>
    <select id="when"><option value="up">A partir de hoje</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
   <div class="fld" id="fArea"><label class="sr" for="area">Região</label>
@@ -920,9 +921,9 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
    <select id="venue"><option value="">Todos</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div></div>
   <div class="mf"><label for="from">De</label><div class="fld" id="fFrom"><input type="date" id="from"></div></div>
   <div class="mf"><label for="to">Até</label><div class="fld" id="fTo"><input type="date" id="to"></div></div>
-  <div class="mf"><label for="ver">Verificação</label><div class="fld" id="fVer"><select id="ver"><option value="">Qualquer</option><option value="oficial">Fonte oficial</option><option value="imprensa">Imprensa ou agregador</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div></div>
-  <div class="mf"><label for="price">Preço</label><div class="fld" id="fPrice"><select id="price"><option value="">Qualquer</option><option value="free">Só gratuitos</option><option value="paid">Só pagos</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div></div>
-  <label class="tog" for="showNo"><input type="checkbox" id="showNo"><span class="sw" aria-hidden="true"></span>Mostrar os que descartei</label>
+  <div class="mf"><label for="ver">De onde vem a informação</label><div class="fld" id="fVer"><select id="ver"><option value="">Todas as fontes</option><option value="oficial">Fonte oficial</option><option value="imprensa">Imprensa e venda de ingressos</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div></div>
+  <div class="mf"><label for="price">Preço</label><div class="fld" id="fPrice"><select id="price"><option value="">Todos</option><option value="free">Só gratuitos</option><option value="paid">Só pagos</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div></div>
+  <label class="tog" for="showNo"><input type="checkbox" id="showNo"><span class="sw" aria-hidden="true"></span>Mostrar os que marquei “Não vou”</label>
  </div>
 </nav>
 
@@ -931,9 +932,9 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="bar2">
   <div class="quick" id="radar"></div>
   <div class="rside">
-   <div class="count"><span id="count" aria-live="polite" aria-atomic="true"></span><button type="button" class="clear" id="clear" hidden>Limpar filtros</button><button type="button" class="btn" id="listBtn" hidden>Gerar lista dos que fui</button></div>
+   <div class="count"><span id="count" aria-live="polite" aria-atomic="true"></span><button type="button" class="clear" id="clear" hidden>Limpar filtros</button><button type="button" class="btn" id="listBtn" hidden>Ver onde já fui</button></div>
    <div class="fld sortsel" id="fSort"><label class="sr" for="sort">Ordenar por</label>
-    <select id="sort"><option value="date">Por data</option><option value="end">Terminam primeiro</option><option value="pmin">Menor preço</option><option value="pmax">Maior preço</option><option value="name">Nome (A a Z)</option><option value="venue">Local (A a Z)</option><option value="none">Sem ordenação</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
+    <select id="sort"><option value="date">Por data</option><option value="end">Terminam primeiro</option><option value="pmin">Menor preço</option><option value="pmax">Maior preço</option><option value="name">Nome (A a Z)</option><option value="venue">Local (A a Z)</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
    <div class="vt" role="group" aria-label="Visualização">
     <button type="button" id="vList" aria-pressed="true" aria-label="Ver em agenda" title="Ver em agenda"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg></button>
     <button type="button" id="vGrid" aria-pressed="false" aria-label="Ver em grade" title="Ver em grade"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg></button>
@@ -941,7 +942,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
   </div>
  </div>
  <h2 class="sr">Eventos</h2>
- <div class="sybar" id="rvBar" hidden><span>Crie uma chave reserva para não perder o acesso se esquecer a senha.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
+ <div class="sybar" id="rvBar" hidden><span>Se esquecer a senha, só a chave reserva abre seu perfil de novo. Crie a sua.</span><span class="rvb"><button type="button" class="btn" id="rvCria">Criar chave</button><button type="button" class="sytroca" id="rvNao">Agora não</button></span></div>
  <div id="adTopo" class="adtopo" hidden></div>
  <div id="out" class="grid" tabindex="-1"></div>
  <div id="adFim" class="adfim" hidden></div>
@@ -952,8 +953,8 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 <button type="button" id="topBtn" class="topbtn" aria-label="Voltar ao topo" hidden><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <dialog id="evDlg" aria-label="Detalhes do evento"><div class="evd" id="evBody"></div></dialog>
 <dialog id="listDlg" aria-labelledby="listTitle"><div class="evd">
- <div class="top"><h2 id="listTitle">Eventos que fui</h2><button type="button" class="xbtn" id="closeList" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></div>
- <p class="hint" id="listHint">Nas exposições, a data é o dia em que você marcou "Fui". Nos demais eventos, é a data do evento.</p>
+ <div class="top"><h2 id="listTitle">Onde já fui</h2><button type="button" class="xbtn" id="closeList" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></div>
+ <p class="hint" id="listHint">Nas exposições, aparece o dia em que você marcou “Fui”. Nos outros eventos, o dia em que aconteceram.</p>
  <label class="sr" for="listTxt">Lista</label><textarea id="listTxt" readonly></textarea>
  <div class="foot"><button type="button" class="btn pri" id="copyList">Copiar lista</button></div>
 </div></dialog>
@@ -963,7 +964,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div><h2 id="syTitle">Entrar no meu perfil</h2><p id="syTxt"></p></div>
  <dl class="syben" id="syBen"><div><dt>Sua agenda</dt><dd>Guarde o que quer ver</dd></div><div><dt>Seu histórico</dt><dd>Lembre onde você já foi</dd></div><div><dt>Seus planos</dt><dd>Marque se você vai</dd></div><div><dt>Em todo lugar</dt><dd>Celular e computador</dd></div></dl>
  <div class="sycp">
- <div id="syNomeBox"><label for="syNome">Nome</label><input id="syNome" type="text" maxlength="30" autocomplete="username" autocapitalize="words" spellcheck="false" aria-describedby="syErr"></div>
+ <div id="syNomeBox"><label for="syNome">Nome <span class="syd" id="syNDica" hidden>pode ser apelido</span></label><input id="syNome" type="text" maxlength="30" autocomplete="username" autocapitalize="words" spellcheck="false" aria-describedby="syErr"></div>
  <div id="syResBox" hidden><label for="syRes">Chave reserva</label><input id="syRes" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="syErr"></div>
  <div><label for="syCod"><span id="syCodL">Senha</span> <span class="syd" id="syDica" hidden>mínimo de 10 caracteres</span></label><div class="sycx"><input id="syCod" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"><button type="button" class="syolho" id="syVer" aria-pressed="false" aria-label="Mostrar a senha">Mostrar</button></div></div>
  <div id="syRep" hidden><label for="syCod2">Repita a senha</label><input id="syCod2" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" aria-describedby="syErr"></div>
@@ -973,7 +974,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <div class="syac"><button type="submit" class="btn pri" id="syOk">Entrar</button><button type="button" class="btn" id="syOuB"></button></div>
  <p class="syn" id="syNota" hidden><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Outras pessoas não veem o que você salva, e nem nós conseguimos ler sua senha. <button type="button" class="rvu" id="syPriv">Ver privacidade</button></span></p>
  <button type="button" class="sytroca" id="syEsq" aria-expanded="false" aria-controls="syAjuda">Esqueci minha senha</button>
- <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Ainda está conectado em outro aparelho?</b> Abra o site nele, clique no seu nome, no topo, e escolha “Trocar minha senha”.</p><p><b>Nenhum dos dois?</b> Não dá para recuperar o acesso. Você pode criar outro perfil, com outro nome, no botão “Criar perfil”, no topo.</p></div>
+ <div class="syaj" id="syAjuda" hidden><p><b>Tem a chave reserva?</b> <button type="button" class="rvu" id="syUsa">Usar chave reserva</button></p><p><b>Seu perfil está aberto em outro aparelho?</b> Nele, toque no seu nome, no topo, e em “Trocar minha senha”.</p><p><b>Nenhum dos dois?</b> Não conseguimos recuperar o acesso, porque não pedimos seu e-mail nem seu telefone. Você pode criar outro perfil, com outro nome.</p></div>
  <button type="button" class="sytroca" id="syTroca">Voltar</button>
 </div></form></dialog>
 <dialog id="rvDlg" aria-labelledby="rvTitle"><div class="evd syf">
@@ -986,13 +987,13 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 </div></dialog>
 <dialog id="cvDlg" aria-labelledby="cvTitle"><div class="evd syf">
  <div class="top"><h2 id="cvTitle">Convidar amigos</h2><button type="button" class="xbtn" id="cvClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p>Quem abrir o link vê a agenda na hora. Para acompanhar eventos, é só criar um perfil. As outras pessoas não veem suas marcações.</p>
+ <p>Quem abrir o link vê a agenda na hora. Para salvar eventos, é só criar um perfil, também gratuito. As outras pessoas não veem o que você salva ou marca.</p>
  <label for="cvLink">Link da agenda</label><input id="cvLink" type="text" readonly>
  <button type="button" class="btn pri" id="cvOk">Copiar link</button>
 </div></dialog>
 <dialog id="exDlg" aria-labelledby="exTitle"><form class="evd syf" id="exForm" novalidate>
  <div class="top"><h2 id="exTitle">Excluir meu perfil</h2><button type="button" class="xbtn" id="exClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
- <p id="exTxt">Isso apaga seu nome, sua senha, sua chave reserva e suas marcações. Não dá para desfazer.</p>
+ <p id="exTxt">Isso apaga seu nome, sua senha, sua chave reserva e todos os eventos que você salvou ou marcou. Não dá para desfazer.</p>
  <label for="exNome" id="exNomeL">Digite seu nome para confirmar</label><input id="exNome" type="text" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="exErr">
  <p class="sye" id="exErr" aria-live="polite"></p>
  <button type="submit" class="btn pri perigo" id="exOk">Excluir para sempre</button>
@@ -1007,7 +1008,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
  <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
  <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Guardamos só o evento, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <h3>Sem perfil</h3>
- <p>Você vê a agenda inteira, sem se identificar. Para acompanhar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
+ <p>Você vê a agenda inteira, sem se identificar. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
  <p>Também contamos quantas pessoas marcaram cada evento, sem mostrar nomes, para saber quais despertam mais interesse.</p>
  <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
@@ -1157,8 +1158,10 @@ function toggleChip(k,S){
   else if(k==='nao'){const on=S.dec!=='nao';S.dec=on?'nao':'';if(on){S.when='all';S.sort='date'}else if(S.when==='all')S.when='up'}
 }
 const chipOn=(k,S)=>({new:S.onlyNew,fol:S.onlyFollow,vou:S.dec==='vou',went:S.dec==='fui',nao:S.dec==='nao'})[k];
-const CHIP_LABEL={new:'Novidades',fol:'Acompanhando',vou:'Vou',went:'Fui',nao:'Não vou'};
-const VER_LABEL={oficial:'fonte oficial',imprensa:'imprensa ou agregador',confirmar:'a confirmar'};
+/* sites que vendem ou distribuem ingressos: o botão do evento diz "Ver ingressos" */
+const BILH=/^https?:\/\/([\w-]+\.)*(pensanoevento|meaple|blueticket|101tickets|diskingressos|sympla|ingresse|articket|shotgun|minhaentrada|uhuu|uticket|ticketbolt|feverup)\.(com\.br|com|live)\//;
+const CHIP_LABEL={new:'Novidades',fol:'Salvos',vou:'Vou',went:'Fui',nao:'Não vou'};
+const VER_LABEL={oficial:'fonte oficial',imprensa:'imprensa e venda de ingressos',confirmar:'a confirmar'};
 const areaName=a=>a==='Florianópolis'?'Florianópolis, sem bairro':a;
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
 const sd=s=>s.slice(8,10)+'/'+s.slice(5,7);
@@ -1267,7 +1270,7 @@ const hourKey=e=>{const x=hourOf(e);if(!x)return 9999;const [h,m]=x.h.split('h')
 const placeOf=e=>e.venue+(e.area&&e.area!=='A confirmar'&&e.area!=='Florianópolis'?', '+e.area:'');
 const nb=t=>esc(t).replace(/R\$ /g,'R$\u00a0');
 const priceTxt=e=>e.free?'':e.inteira?cap(e.inteira):'';
-const bmk=(e,c)=>{const on=!!items[e.id]?.follow;return `<button type="button" class="${c}" data-a="follow" aria-pressed="${on}" aria-label="${on?'Deixar de acompanhar':'Acompanhar'}: ${esc(e.name)}" title="${on?'Acompanhando':'Acompanhar'}">${ic('bm')}</button>`};
+const bmk=(e,c)=>{const on=!!items[e.id]?.follow;return `<button type="button" class="${c}" data-a="follow" aria-pressed="${on}" aria-label="${on?'Tirar dos salvos':'Salvar'}: ${esc(e.name)}" title="${on?'Salvo':'Salvar'}">${ic('bm')}</button>`};
 function flags(e){
   const it=items[e.id]||{},o=[];
   if(prom(e))o.push('<span class="fl-ad">Promovido</span>');
@@ -1437,7 +1440,7 @@ function photoFor(e){
 function detail(e){
   const it=items[e.id]||{};
   const ok=/^https:\/\//.test(e.url);
-  const link=ok?`<a class="btn pri" data-fonte href="${esc(e.url)}" target="_blank" rel="noopener">${e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
+  const link=ok?`<a class="btn pri" data-fonte href="${esc(e.url)}" target="_blank" rel="noopener">${BILH.test(e.url)?e.esgotado||isPast(e)?'Ver página':'Ver ingressos':e.ver==='oficial'?'Site oficial':'Ver fonte'}${ic('ext')}</a>`:'';
   const dec=decOpts(e).map(([k,l])=>`<button type="button" data-a="dec" data-v="${k}" aria-pressed="${it.decision===k}">${l}</button>`).join('');
   const ph=photoFor(e);
   /* quando, onde e quanto ficam juntos, logo depois do nome */
@@ -1448,12 +1451,12 @@ function detail(e){
   return `<div class="dph k-${SLUG[e.cat]}">${typeCover(e)}${ph.src?`<img src="${esc(ph.src)}" alt=""${ph.pos?` style="object-position:${esc(ph.pos)}"`:''}>`:''}${ph.ill?`<span class="falta">${esc(ph.ill)}</span>`:''}<button type="button" class="xbtn" data-a="close" aria-label="Fechar">${ic('x')}</button></div>
   <div class="dbd">
   <div class="dtop"><p class="tags">${tagsHtml(e,it)}</p><h2>${esc(e.name)}</h2></div>
-  <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Valor não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
+  <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   ${caixa(adUm('evento'),'adev')}
-  <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou agregador',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
-  <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Acompanhando':'Acompanhar'}</button></div>`;
+  <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou venda de ingressos',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
+  <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Salvo':'Salvar'}</button></div>`;
 }
 let curId=null;
 function renderDlg(){
@@ -1471,8 +1474,15 @@ function render(){
   const foc=document.activeElement,fk=foc?.closest?.('#out [data-id],#depois [data-id]'),fa=fk&&foc.dataset.a;
   out.className=ag?'ag':list.length?'gr':'grid';let html='',later='';
   if(!list.length){
+    /* o que dizer quando não há nada: o que aconteceu e o que fazer */
+    const so=activeFilters().length===1,vz=F.q.trim()?[`Não encontramos “${esc(F.q.trim())}”.`,'Confira a escrita ou busque pelo artista, pelo local ou pelo bairro.']:
+      F.onlyNew&&!lote?['Você já viu todas as novidades.','A agenda é atualizada todo dia.']:
+      so&&F.onlyFollow?['Você ainda não salvou nenhum evento.','Toque em “Salvar” em um evento para guardar aqui.']:
+      so&&F.dec==='vou'?['Você ainda não marcou nenhum “Vou”.','Abra um evento e responda “Você vai?”.']:
+      so&&F.dec==='fui'?['Você ainda não marcou nenhum “Fui”.','Depois de ir, abra o evento e marque “Fui”. Aqui fica a sua história.']:
+      so&&F.dec==='nao'?['Você não tirou nenhum evento da lista.','']:['Nenhum evento combina com esses filtros.',''];
     const sug=activeFilters().map(f=>{const T=cloneS(F);f.rm(T);return {f,n:visible(T).length}}).filter(x=>x.n>0).sort((x,y)=>y.n-x.n).slice(0,3);
-    html=`<div class="empty"><p>${F.onlyNew&&!lote?'Nenhuma novidade desde a última vez que você olhou.':'Nenhum evento com esses filtros.'}</p>${F.cat.length===1&&F.cat[0]==='Teatro'&&!EV.some(e=>e.cat==='Teatro')?'<p class="hint2">A programação dos teatros públicos (CIC, TAC, Pedro Ivo) para 2027 ainda não foi divulgada.</p>':''}`+(sug.length?`<p class="hint2">Tire um filtro para ver mais:</p><div class="sug">`+sug.map(({f,n})=>`<button type="button" class="q" data-rm="${esc(f.id)}">Tirar ${esc(f.label)}<b>+${n}</b></button>`).join('')+`</div>`:'')+`</div>`;
+    html=`<div class="empty"><p>${vz[0]}</p>${vz[1]?`<p class="hint2">${vz[1]}</p>`:''}${F.cat.length===1&&F.cat[0]==='Teatro'&&!EV.some(e=>e.cat==='Teatro')?'<p class="hint2">A programação dos teatros públicos (CIC, TAC, Pedro Ivo) para 2027 ainda não foi divulgada.</p>':''}`+(sug.length?`${so?'':'<p class="hint2">Tire um filtro para ver mais:</p>'}<div class="sug">`+sug.map(({f,n})=>`<button type="button" class="q" data-rm="${esc(f.id)}">${so?'Ver toda a agenda':`Tirar ${esc(f.label)}<b>+${n}</b>`}</button>`).join('')+`</div>`:'')+`</div>`;
   }
   else if(ag)[html,later]=agenda(list);
   else html=grade(list);
@@ -1516,7 +1526,7 @@ function renderQuick(){
   });
   keep($('radar'),()=>{
     const x=$('radar').firstElementChild?.scrollLeft||0;
-    $('radar').innerHTML=`<div class="qg" role="group" aria-label="Minhas marcações">${chip('new',true)}${chip('fol')}${chip('vou')}${chip('went')}${chip('nao')}</div>`;
+    $('radar').innerHTML=`<div class="qg" role="group" aria-label="Meus eventos">${chip('new',true)}${chip('fol')}${chip('vou')}${chip('went')}${chip('nao')}</div>`;
     if(x)$('radar').firstElementChild.scrollLeft=x;
   });
 }
@@ -1527,7 +1537,7 @@ function renderFoot(){
   const qd=w=>mk({when:w});
   const C=[['O que ver',[['Shows','music',mk({cat:['Show']})],['Exposições','frame',mk({cat:['Exposição']})],['Teatro','masks',mk({cat:['Teatro']})],['Gratuitos','tag',mk({price:'free'}),'gratis']]],
     ['Quando',[['Hoje','sun',qd('d:'+todayStr()),'hoje'],['Fim de semana','calw',qd('weekend'),'fim-de-semana'],['Próximos 7 dias','cal7',qd('7')],['Próximo mês','calm',qd('nextmonth')]]],
-    ['Minhas marcações',[['fol','bm'],['vou','ticket'],['went','calok']].map(([k,i])=>[CHIP_LABEL[k],i,ch(k)])]];
+    ['Meus eventos',[['fol','bm'],['vou','ticket'],['went','calok']].map(([k,i])=>[CHIP_LABEL[k],i,ch(k)])]];
   fAt=[];
   $('fNav').innerHTML=C.filter(c=>c[1].length).map(([h,l])=>`<div><h2>${h}</h2><ul>${l.map(([t,i,x,u])=>`<li><${u?`a href="/${u}/"`:`button type="button" data-fk="${fAt.push(x.S)-1}"`} class="fk">${ic(i)}<span>${esc(t)}</span>${x.n?`<b>${x.n}</b>`:''}</${u?'a':'button'}></li>`).join('')}</ul></div>`).join('');
 }
@@ -1639,6 +1649,8 @@ function skMode(){for(const o of SK){const c=mqCoarse.matches;
   o.face.setAttribute('aria-hidden',String(c));o.face.tabIndex=c?-1:0;
   o.sel.tabIndex=c?0:-1;if(c)o.sel.removeAttribute('aria-hidden');else o.sel.setAttribute('aria-hidden','true')}}
 mqCoarse.addEventListener('change',skMode);
+/* no celular bem estreito, a frase da busca não cabe */
+const mqMini=matchMedia('(max-width:359px)'),qFrase=()=>{$('q').placeholder=mqMini.matches?'Buscar':'Artista, evento ou local'};mqMini.addEventListener('change',qFrase);qFrase();
 function initSk(){for(const [id,inl] of [['when',1],['area',1],['venue',0],['sort',1],['ver',0],['price',0]])skin($(id),inl);skMode()}
 function syncControls(){
   {const w=$('when');w.querySelector('[data-dia]')?.remove();if(F.when.startsWith('d:')){const o=new Option(cap(wdOf(F.when.slice(2)))+', '+dmy(F.when.slice(2)),F.when);o.dataset.dia='1';w.add(o)}}
@@ -1653,7 +1665,7 @@ function syncControls(){
 
 /* ---------- persistência ---------- */
 const queues={};
-function queued(path,fn){queues[path]=(queues[path]||Promise.resolve()).then(fn).catch(err=>{console.error(err);toast('Não consegui salvar a última alteração. Tente de novo.')});return queues[path]}
+function queued(path,fn){queues[path]=(queues[path]||Promise.resolve()).then(fn).catch(err=>{console.error(err);toast('Não conseguimos salvar sua última mudança. Tente de novo.')});return queues[path]}
 function setSync(t){syncMsg=t;renderSub()}
 let tt;function toast(m){const el=$('toast');el.textContent=m;el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),7000)}
 function lsGet(){try{return JSON.parse(localStorage.getItem('agenda-floripa')||'null')}catch{return null}}
@@ -1704,7 +1716,7 @@ function syUI(){
   radarVe();
   $('rvBar').hidden=mode!=='sync'||!perfil||perfil.reserva!==false||le('radar-sem-reserva')===perfil.id;
   const nm=perfil?perfil.nome:'Meu perfil';
-  $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
+  $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Sair deste aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
 }
 function setPerfil(p){if(!p)return;if(perfil&&perfil.id===p.id)p={...perfil,...p};const t=JSON.stringify(p),mudou=t!==JSON.stringify(perfil);perfil=p;guarda('radar-perfil',t);if(mudou)syUI()}
 function syncJa(ms=500){clearTimeout(syT);syT=setTimeout(sincronizar,ms)}
@@ -1729,8 +1741,8 @@ async function sincronizar(){
     if(mudou)render();
   }catch(err){
     if(chave!==k)return;
-    if(err.cod==='codigo'){desconectar();toast('A senha mudou em outro aparelho. Entre de novo.')}
-    else{console.error(err);setSync('sem conexão, suas marcações serão enviadas depois');syncJa(30000)}
+    if(err.cod==='codigo'){desconectar();toast('Sua senha foi trocada em outro aparelho. Entre com a senha nova.')}
+    else{console.error(err);setSync('sem conexão. Suas mudanças serão salvas quando a internet voltar');syncJa(30000)}
   }finally{syOn=false;if(syDe){syDe=false;syncJa()}}
 }
 function ligar(k,tudo){
@@ -1748,9 +1760,9 @@ function desconectar(){
 async function sair(){
   while(syOn)await new Promise(r=>setTimeout(r,100));
   if(pend.size)await sincronizar();
-  if(pend.size){toast('Há marcações que ainda não foram enviadas. Confira a internet e tente de novo.');return}
+  if(pend.size){toast('Falta salvar suas últimas mudanças. Confira a internet e tente sair de novo.');return}
   desconectar();limparLocal();render();$('pfEntrar')?.focus();
-  toast('Aparelho desconectado. Suas marcações continuam salvas no seu perfil.');
+  toast('Você saiu deste aparelho. Seus eventos continuam no seu perfil.');
 }
 function limparLocal(){items={};meta=structuredClone(DEFAULT_META);lote=null;lsSet();guarda('radar-perfil',null)}
 /* verificação contra robôs (Cloudflare Turnstile): só carrega para quem vai criar um perfil, e só aparece se precisar de um clique */
@@ -1777,6 +1789,8 @@ async function botProva(){
   return t;
 }
 /* usos da mesma janela: entrar, criar, trocar (já conectado), e reserva (pela chave) */
+/* se o servidor respondeu, a internet da pessoa está boa: não mandar conferir */
+const FALHA=(err,oque)=>err.cod?`Não conseguimos ${oque} agora. O problema é do nosso lado. Tente de novo em alguns minutos.`:`Não conseguimos ${oque}. Confira a internet e tente de novo.`;
 const MODOS={
   entrar:{t:'Entrar no meu perfil',ok:'Entrar',vai:'Entrando...'},
   criar:{t:'Crie seu perfil',ok:'Criar perfil',vai:'Criando...'},
@@ -1786,12 +1800,12 @@ const MODOS={
 let syM='entrar';
 function syModo(m){
   syM=m;$('syDlg').dataset.m=m;const novo=m!=='entrar',semNome=m==='trocar';
-  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=!novo||m==='criar';$('syDica').hidden=!novo;$('syOuB').hidden=m!=='criar'&&m!=='entrar';$('syOuB').textContent=m==='criar'?'Já tenho perfil':'Criar perfil';$('syBen').hidden=m!=='criar';$('syNota').hidden=m!=='criar'&&m!=='entrar';$('syErr').textContent='';
+  $('syNomeBox').hidden=semNome;$('syResBox').hidden=m!=='reserva';$('syRep').hidden=!novo||m==='criar';$('syDica').hidden=!novo;$('syNDica').hidden=m!=='criar';$('syOuB').hidden=m!=='criar'&&m!=='entrar';$('syOuB').textContent=m==='criar'?'Já tenho perfil':'Criar perfil';$('syBen').hidden=m!=='criar';$('syNota').hidden=m!=='criar'&&m!=='entrar';$('syErr').textContent='';
   $('syTitle').textContent=MODOS[m].t;$('syOk').textContent=MODOS[m].ok;
   $('syCodL').textContent=semNome||m==='reserva'?'Senha nova':'Senha';
   $('syTxt').textContent=m==='criar'?querTxt()?`Falta só o perfil para ${querTxt()}. É grátis.`:'É grátis e não pedimos e-mail nem telefone.':
-    m==='reserva'?'Digite seu nome, a chave que você guardou e uma senha nova. Suas marcações continuam salvas.':
-    m==='trocar'?'Seus outros aparelhos vão pedir a senha nova. Suas marcações continuam salvas.':
+    m==='reserva'?'Digite seu nome, a chave que você guardou e uma senha nova. Seus eventos continuam salvos.':
+    m==='trocar'?'Seus outros aparelhos vão pedir a senha nova. Seus eventos continuam salvos.':
     querTxt()?`Entre para ${querTxt()}. Use o nome e a senha que você criou.`:'Use o nome e a senha que você criou.';
   $('syCod').autocomplete=novo?'new-password':'current-password';
   $('syEsq').hidden=novo;$('syEsq').setAttribute('aria-expanded','false');$('syAjuda').hidden=true;
@@ -1822,10 +1836,10 @@ function fazQuer(q){
   if(!q)return '';
   if(q.a==='follow')patchItem(q.id,{follow:true});
   else patchItem(q.id,{decision:q.v,wentAt:q.v==='fui'?todayStr():''});
-  return 'Evento salvo. ';
+  return q.a==='follow'?'O evento já está nos seus salvos. ':q.v?`Você marcou “${{vou:'Vou',talvez:'Talvez',nao:'Não vou',fui:'Fui'}[q.v]}”. `:'';
 }
 /* o motivo de pedir o perfil, na janela aberta por uma marcação */
-const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'acompanhar':'marcar'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
+const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'salvar':'marcar'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
 function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre}
 $('pf').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -1842,10 +1856,10 @@ $('syForm').addEventListener('input',()=>{$('syErr').textContent=''});
 $('syForm').addEventListener('submit',async e=>{
   e.preventDefault();
   const nome=$('syNome').value.trim(),c=$('syCod').value.trim(),m=syM,novo=m!=='entrar',ok=$('syOk'),er=(t,id)=>{$('syErr').textContent=t;$(id)?.focus()};
-  if(!/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nomeId(nome)))return er('Digite um nome de 2 a 30 letras ou números.','syNome');
-  if(m==='reserva'&&$('syRes').value.replace(/[^a-z0-9]/gi,'').length!==20)return er('A chave reserva tem 20 letras e números. Confira se está completa.','syRes');
-  if(c.length<10)return er('Use pelo menos 10 caracteres na senha.','syCod');
-  if(novo&&m!=='criar'&&$('syCod2').value.trim()!==c)return er('As duas senhas não são iguais.','syCod2');
+  if(!/^[a-z0-9][a-z0-9 ._-]{1,29}$/.test(nomeId(nome)))return er(!nome?m==='criar'?'Escolha um nome para o seu perfil.':'Escreva o nome do seu perfil.':'O nome precisa ter de 2 a 30 letras ou números.','syNome');
+  if(m==='reserva'&&$('syRes').value.replace(/[^a-z0-9]/gi,'').length!==20)return er($('syRes').value.trim()?'A chave reserva tem 20 letras e números. Confira se está completa.':'Escreva a chave reserva que você guardou.','syRes');
+  if(c.length<10)return er(!c?novo?'Escolha uma senha com pelo menos 10 caracteres.':'Escreva sua senha.':novo?`Faltam ${10-c.length} ${c.length===9?'caractere':'caracteres'} na senha. O mínimo é 10.`.replace('Faltam 1','Falta 1'):'Sua senha tem pelo menos 10 caracteres. Confira se está completa.','syCod');
+  if(novo&&m!=='criar'&&$('syCod2').value.trim()!==c)return er('As duas senhas estão diferentes. Escreva a mesma nas duas.','syCod2');
   if(ok.getAttribute('aria-busy')==='true')return;
   ok.setAttribute('aria-busy','true');ok.textContent=MODOS[m].vai;$('syErr').textContent='';
   try{
@@ -1854,7 +1868,7 @@ $('syForm').addEventListener('submit',async e=>{
       while(syOn)await new Promise(r=>setTimeout(r,100));
       const d=await api('/trocar',chave,{nova:k});
       chave=k;guarda('radar-chave',k);setPerfil(d.perfil);$('syDlg').close();syncJa(0);
-      toast('Senha trocada. Nos outros aparelhos, entre com a senha nova.');return;
+      toast('Pronto, senha trocada. Nos outros aparelhos, entre com a senha nova.');return;
     }
     const d=m==='criar'?await api('/criar',k,{nome,prova:await botProva()}):m==='reserva'?await api('/redefinir',k,{nome,reserva:$('syRes').value}):await api('/sync',k,{});
     /* aparelho que era de outro perfil: não mistura as marcações */
@@ -1863,17 +1877,17 @@ $('syForm').addEventListener('submit',async e=>{
     guarda('radar-chave',k);guarda('radar-convite',null);
     const q=quer;$('syDlg').close();setPerfil(d.perfil);await ligar(k,true);render();const feito=fazQuer(q);
     if(novo&&!d.ja){rvAbrir(m==='criar'?`Perfil criado, ${d.perfil.nome}! ${feito}`:`Senha nova salva, ${d.perfil.nome}! `);return}
-    toast(d.ja?`Você já tinha esse perfil. Entrou como ${d.perfil.nome}. ${feito}`:`Você entrou como ${d.perfil.nome}. ${feito}`);
+    toast(d.ja?`Você já tinha esse perfil, ${d.perfil.nome}, e já entrou nele. ${feito}`:`Que bom ver você, ${d.perfil.nome}! ${feito}`);
   }catch(err){
-    er({codigo:m==='trocar'?'Este aparelho não está mais conectado. Entre de novo.':'Nome ou senha incorretos.',reserva:'Nome ou chave reserva incorretos.',robo:'Não consegui confirmar que você é uma pessoa. Tente de novo.',verificacao:'A verificação contra robôs não respondeu. Se você usa bloqueador de anúncios, pause para este site e tente de novo.',limite:'Muitos perfis foram criados hoje. Tente de novo amanhã.',nome:'Esse nome já está em uso. Se o perfil é seu, toque em Entrar. Se não, escolha outro nome.',nome_invalido:'Esse nome não pode ser usado. Escolha outro.',espera:'Muitas tentativas. Espere 15 minutos.'}[err.cod]||'Não consegui conectar. Confira a internet e tente de novo.',err.cod==='nome'?'syNome':'');
+    er({codigo:m==='trocar'?'Seu perfil não está mais aberto neste aparelho. Entre de novo.':'Esse nome e essa senha não combinam. Confira os dois ou use “Esqueci minha senha”.',reserva:'Esse nome e essa chave não combinam. Confira os dois. Vale só a última chave que você criou.',robo:'Não conseguimos confirmar que você é uma pessoa. Tente de novo.',verificacao:'A verificação de segurança não respondeu. Se você usa bloqueador de anúncios, pause neste site e tente de novo.',limite:'Chegamos ao limite de perfis novos por hoje. Tente de novo amanhã. A agenda continua aberta para você ver.',nome:'Esse nome já tem dono. Se é você, toque em “Já tenho perfil”. Se não, escolha outro nome.',nome_invalido:'Esse nome é reservado. Escolha outro.',espera:'Foram muitas tentativas seguidas. Espere 15 minutos e tente de novo.'}[err.cod]||FALHA(err,{entrar:'entrar',criar:'criar o perfil',trocar:'trocar a senha',reserva:'salvar a senha nova'}[m]),err.cod==='nome'?'syNome':'');
   }finally{ok.removeAttribute('aria-busy');ok.textContent=MODOS[syM].ok;if(syM==='criar'&&botTok)botNova()}
 });
 /* chave reserva: aparece só uma vez; vem = frase de quem acabou de criar o perfil ou o código */
 let rvVez=0;
 function rvAbrir(vem){
-  rvVez++;$('rvTxt2').hidden=$('rvFim').hidden=true;$('rvTxt2').textContent=$('rvErr').textContent='';
+  rvVez++;$('rvTxt2').hidden=true;$('rvFim').hidden=false;$('rvFim').textContent='Agora não';$('rvTxt2').textContent=$('rvErr').textContent='';
   $('rvOk').removeAttribute('aria-busy');$('rvOk').textContent='Criar chave reserva';
-  $('rvTxt').textContent=(vem||'')+'Se você esquecer a senha, a chave reserva permite criar outra e entrar de novo, sem depender de ninguém.'+(perfil?.reserva?' Criar uma nova cancela a anterior.':'');
+  $('rvTxt').textContent=(vem||'')+'Se você esquecer a senha, a chave reserva é o jeito de criar outra e entrar de novo. Leva um toque.'+(perfil?.reserva?' Criar uma nova cancela a anterior.':'');
   if(!$('rvDlg').open)$('rvDlg').showModal();$('rvOk').focus();
 }
 $('rvOk').addEventListener('click',async()=>{
@@ -1886,9 +1900,9 @@ $('rvOk').addEventListener('click',async()=>{
   b.setAttribute('aria-busy','true');b.textContent='Criando...';$('rvErr').textContent='';
   try{
     const d=await api('/reserva',chave);setPerfil({...perfil,reserva:true});if(vez!==rvVez)return;
-    $('rvTxt2').textContent=d.reserva;$('rvTxt2').hidden=$('rvFim').hidden=false;b.textContent='Copiar chave';
+    $('rvTxt2').textContent=d.reserva;$('rvTxt2').hidden=false;$('rvFim').textContent='Já guardei';b.textContent='Copiar chave';
     $('rvTxt').textContent='Guarde agora: ela não aparece de novo. Um bom lugar é o gerenciador de senhas ou uma nota protegida. Ela vale uma vez, e quem tiver a chave e o seu nome entra no seu perfil.';
-  }catch{if(vez===rvVez){$('rvErr').textContent='Não consegui criar a chave. Confira a internet e tente de novo.';b.textContent='Criar chave reserva'}}
+  }catch(err){if(vez===rvVez){$('rvErr').textContent=FALHA(err,'criar a chave');b.textContent='Criar chave reserva'}}
   finally{if(vez===rvVez)b.removeAttribute('aria-busy')}
 });
 for(const i of ['rvClose','rvFim'])$(i).addEventListener('click',()=>$('rvDlg').close());
@@ -1910,21 +1924,21 @@ $('exForm').addEventListener('submit',async e=>{
   e.preventDefault();const ok=$('exOk'),nome=$('exNome').value;
   if(ok.getAttribute('aria-busy')==='true')return;
   if(perfil&&perfil.dono)return;
-  if(!perfil||nomeId(nome)!==nomeId(perfil.nome)){$('exErr').textContent='O nome não é igual ao do seu perfil.';$('exNome').focus();return}
+  if(!perfil||nomeId(nome)!==nomeId(perfil.nome)){$('exErr').textContent=`Escreva o nome como está no perfil: ${perfil?.nome||''}.`;$('exNome').focus();return}
   ok.setAttribute('aria-busy','true');ok.textContent='Excluindo...';
   try{
     while(syOn)await new Promise(r=>setTimeout(r,100));
     await api('/excluir',chave,{nome});
     desconectar();limparLocal();guarda('radar-sem-reserva',null);$('exDlg').close();render();$('pfEntrar')?.focus();
-    toast('Perfil excluído. Suas marcações foram apagadas.');
-  }catch(err){$('exErr').textContent=err.cod==='codigo'?'Este aparelho não está mais conectado. Entre de novo.':'Não consegui excluir. Confira a internet e tente de novo.'}
+    toast('Seu perfil foi excluído, com tudo o que estava salvo nele.');
+  }catch(err){$('exErr').textContent=err.cod==='codigo'?'Seu perfil não está mais aberto neste aparelho. Entre de novo.':FALHA(err,'excluir o perfil')}
   finally{ok.removeAttribute('aria-busy');ok.textContent='Excluir para sempre'}
 });
 /* links para criar perfil: o novo (#criar-perfil) e os convites antigos, que continuam abrindo a mesma janela */
 function lerConvite(){
   if(!/^#(criar-perfil$|convite=)/.test(location.hash))return;
   history.replaceState(null,'',location.pathname+location.search);
-  if(le('radar-chave'))toast('Você já está conectado neste aparelho.');else if(API)syAbrir('criar');
+  if(le('radar-chave'))toast('Você já entrou neste aparelho.');else if(API)syAbrir('criar');
 }
 const cvEnvia=()=>!!navigator.share&&mqCoarse.matches;
 function cvAbrir(){$('cvLink').value=location.origin+location.pathname;$('cvOk').textContent=cvEnvia()?'Enviar link':'Copiar link';$('cvDlg').showModal()}
@@ -1986,7 +2000,7 @@ function trazer(){
   }
   for(const c of ['radar-view','radar-sem-reserva'])if(typeof d[c]==='string'&&!le(c))guarda(c,d[c]);
   guarda('radar-mudou','1');
-  if(k||novos.length)toast('A agenda mudou de endereço. '+(k?'Você continua conectado':'Suas marcações vieram junto')+'. Atualize seus favoritos.');
+  if(k||novos.length)toast('A agenda mudou de endereço. '+(k?'Você continua conectado':'Seus eventos vieram junto')+'. Atualize seus favoritos.');
 }
 function useLocal(msg){
   trazer();
@@ -2017,7 +2031,7 @@ function useLocal(msg){
 function act(a,b,id){
   const it=items[id]||{};
   if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
-  else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.');}
+  else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Tiramos da sua lista. Para ver de novo, use o filtro “Não vou”.');}
   else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg();d.scrollTop=0}
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
@@ -2107,12 +2121,12 @@ $('copyList').addEventListener('click',async()=>{
 });
 
 /* exportação e restauração após nova versão */
-addEventListener('claude:export',e=>e.detail.setRows('#out',sorted(visible()).map(x=>{const it=items[x.id]||{};return{'Evento':x.name,'Categoria':x.cat,'Início':br(x.start)||'em cartaz','Fim':br(x.end)||'não informado','Horário':x.time,'Local':x.venue,'Por que vale':x.why,'Link':x.url,'Verificação':({oficial:'Fonte oficial',imprensa:'Imprensa',confirmar:'A confirmar'})[x.ver],'Acompanhando':it.follow?'sim':'não','Decisão':it.decision||''}})));
+addEventListener('claude:export',e=>e.detail.setRows('#out',sorted(visible()).map(x=>{const it=items[x.id]||{};return{'Evento':x.name,'Categoria':x.cat,'Início':br(x.start)||'em cartaz','Fim':br(x.end)||'não informado','Horário':x.time,'Local':x.venue,'Por que vale':x.why,'Link':x.url,'Verificação':({oficial:'Fonte oficial',imprensa:'Imprensa',confirmar:'A confirmar'})[x.ver],'Salvo':it.follow?'sim':'não','Decisão':it.decision||''}})));
 function snap(){window.claude?.hot?.snapshot?.(()=>({F:{...F},view,v:2}))}
 function restore(d){
   if(!d)return;
   if(d.F){const {cats,...rest}=d.F;Object.assign(F,rest);delete F.perf;delete F.ending;F.cat=Array.isArray(rest.cat)?[...rest.cat]:rest.cat?[rest.cat]:(cats&&cats.length===1?[cats[0]]:[]);F.tags=Array.isArray(rest.tags)?[...rest.tags]:[];F.area=rest.area||''}
-  if(!['date','end','pmin','pmax','name','venue','none'].includes(F.sort))F.sort='date';
+  if(!['date','end','pmin','pmax','name','venue'].includes(F.sort))F.sort='date';
   if(d.v===2&&d.view)view=d.view;
 }
 
@@ -2123,7 +2137,7 @@ async function start(hot){
   $('count').innerHTML='<b>0</b> eventos';renderQuick();renderAtal();renderDias();cascaSub();
   const pAd=COM_AD?fetch('/anuncios.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null):null;
   if(COM_AD)$('pvAd').textContent='O Ilha em Cartaz é gratuito e não vende seus dados. A agenda pode ter anúncios, sempre com a etiqueta Publicidade, Apoio ou Promovido. Eles não usam cookies e não acompanham você.';
-  try{const r=await (window.pedeEV||fetch('/events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){casca.remove('carr');$('out').innerHTML='<div class="empty">Não consegui carregar a lista de eventos. Recarregue a página.</div>';return}
+  try{const r=await (window.pedeEV||fetch('/events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){casca.remove('carr');$('out').innerHTML='<div class="empty"><p>A agenda não carregou.</p><p class="hint2">Confira a internet e tente de novo.</p><button type="button" class="btn pri" onclick="location.reload()">Tentar de novo</button></div>';return}
   const dAd=await Promise.race([pAd,new Promise(r=>setTimeout(r,1500))]);if(dAd)AD={anuncios:dAd.anuncios||[],promovidos:dAd.promovidos||[]};
   fetch('/status.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
     const m=/^(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)$/.exec(d.atualizado);if(!m)return;
