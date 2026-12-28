@@ -689,6 +689,8 @@ nav.w{padding-top:18px}
 .pfm[hidden]{display:none}
 .pfm button{display:block;width:100%;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:none;color:inherit;font:600 14px/1.3 var(--head);text-align:left;cursor:pointer}
 .pfm button:hover{background:var(--actbg)}
+.pfm .meus{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:13px;position:relative;font-weight:700}.pfm .meus::after{content:'';position:absolute;left:14px;right:14px;bottom:-7px;height:1px;background:var(--line2)}
+.pfm .meus b{min-width:24px;padding:3px 7px;border-radius:99px;background:var(--act);color:var(--onact);font-size:12px;line-height:18px;text-align:center}.pfm .meus b:empty{display:none}
 .sybar[hidden]{display:none}.sybar .btn,.syf .btn{min-height:44px}
 #exDlg [hidden]{display:none}
 #syDlg,#cvDlg,#rvDlg,#exDlg,#pvDlg{width:min(440px,calc(100vw - 32px));max-width:none;padding:0;border:0;border-radius:24px;background:var(--sheet);color:var(--ink)}#syDlg::backdrop,#cvDlg::backdrop,#rvDlg::backdrop,#exDlg::backdrop,#pvDlg::backdrop{background:rgba(14,38,46,.45)}
@@ -1101,7 +1103,7 @@ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 
 let entered=false,EV=[],items={},meta=structuredClone(DEFAULT_META),mode='local',db=null,uid=null,syncMsg='',view='agenda';
-const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,showNo:false,dec:'',price:''};
+const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,meus:false,showNo:false,dec:'',price:''};
 const cloneS=S=>({...S,cat:[...S.cat],tags:[...S.tags]});
 const F=cloneS(FDEF);
 /* páginas por assunto (gratis/, hoje/, fim-de-semana/): ferramentas/paginas.py troca o null pelo título e pelo filtro de cada uma */
@@ -1177,6 +1179,7 @@ function match(e,S=F,skip=''){
   if(skip!=='price'){if(S.price==='free'&&!e.free)return false;if(S.price==='paid'&&e.free)return false}
   const it=items[e.id]||{};
   if(S.onlyFollow&&!it.follow)return false;
+  if(S.meus&&!meu(it))return false;
   if(S.onlyNew&&!isNew(e))return false;
   if(S.dec&&it.decision!==S.dec)return false;
   if(!S.showNo&&S.dec!=='nao'&&it.decision==='nao')return false;
@@ -1184,9 +1187,12 @@ function match(e,S=F,skip=''){
   if(tk.length){const h=hayOf(e);for(const w of tk)if(!h.includes(w))return false}
   return true;
 }
+/* Meus eventos: tudo o que a pessoa salvou ou marcou com Vou ou Talvez */
+const meu=it=>!!it.follow||it.decision==='vou'||it.decision==='talvez';
 const visible=(S=F,skip='')=>EV.filter(e=>match(e,S,skip));
 /* atalhos: uma só regra para aplicar, remover e contar (a contagem é o que o clique vai mostrar) */
 function toggleChip(k,S){
+  S.meus=false;
   if(k==='new'){const on=!S.onlyNew;if(on)Object.assign(S,cloneS(FDEF),{sort:S.sort});S.onlyNew=on}
   else if(k==='fol')S.onlyFollow=!S.onlyFollow;
   else if(k==='vou'){S.dec=S.dec==='vou'?'':'vou';if(S.dec)S.sort='date'}
@@ -1216,6 +1222,7 @@ function activeFilters(S=F){
   if(S.q.trim())add('q','Busca “'+S.q.trim()+'”','input',T=>{T.q=''});
   S.cat.forEach(c=>add('cat:'+c,c,'quick',T=>{T.cat=T.cat.filter(x=>x!==c)}));
   for(const k of ['new','fol','vou','went','nao'])if(chipOn(k,S))add('chip:'+k,CHIP_LABEL[k],'quick',T=>toggleChip(k,T));
+  if(S.meus)add('meus','Meus eventos','row',T=>{T.meus=false});
   const implied=S.when==='all'&&(S.dec==='fui'||S.dec==='nao');
   if(S.when!=='up'&&!implied){const lb=whenLabel(S);if(lb)add('when',lb,'row',T=>{T.when='up';T.from='';T.to=''})}
   if(S.area)add('area','Região: '+areaName(S.area),'row',T=>{T.area=''});
@@ -1490,7 +1497,7 @@ function detail(e){
   <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
-  <div class="dmais"><button type="button" data-a="envia">${ic('envia')}<span>${cvEnvia()?'Enviar para alguém':'Copiar link do evento'}</span></button>${podeCal(e,it)?`<button type="button" data-a="cal">${ic('cal')}<span>Pôr no calendário</span></button>`:''}</div>
+  <div class="dmais"><button type="button" data-a="envia">${ic('envia')}<span>${cvEnvia()?'Enviar para alguém':'Copiar link do evento'}</span></button></div>
   ${caixa(adUm('evento'),'adev')}
   <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou venda de ingressos',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
   <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Salvo':'Salvar'}</button></div>`;
@@ -1514,6 +1521,7 @@ function render(){
     /* o que dizer quando não há nada: o que aconteceu e o que fazer */
     const so=activeFilters().length===1,vz=F.q.trim()?[`Não encontramos “${esc(F.q.trim())}”.`,'Confira a escrita ou busque pelo artista, pelo local ou pelo bairro.']:
       F.onlyNew&&!lote?['Você já viu todas as novidades.','A agenda é atualizada todo dia.']:
+      so&&F.meus?['Nenhum evento guardado por enquanto.','Toque em “Salvar” ou em “Vou” em um evento, e ele aparece aqui.']:
       so&&F.onlyFollow?['Você ainda não salvou nenhum evento.','Toque em “Salvar” em um evento para guardar aqui.']:
       so&&F.dec==='vou'?['Você ainda não marcou nenhum “Vou”.','Abra um evento e responda “Você vai?”.']:
       so&&F.dec==='fui'?['Você ainda não marcou nenhum “Fui”.','Depois de ir, abra o evento e marque “Fui”. Aqui fica a sua história.']:
@@ -1583,26 +1591,6 @@ async function enviaEv(b,id){
   if(cvEnvia()){try{await navigator.share({title:e.name,text:`${e.name}, ${dateLabel(e)}, ${e.venue}`,url})}catch{}return}
   let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{}
   const s=b.querySelector('span');s.textContent=ok?'Link copiado':'Não foi possível copiar';setTimeout(()=>{s.textContent='Copiar link do evento'},2500);
-}
-/* calendário: para quem salvou ou marcou "Vou". O navegador de dentro do Instagram não abre esse tipo de arquivo */
-const podeCal=(e,it)=>!isPast(e)&&!!e.end&&(it.follow||it.decision==='vou')&&!/Instagram|FBAN|FBAV/.test(navigator.userAgent);
-function icsDe(e){
-  const x=s=>String(s).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n'),d8=s=>s.replace(/-/g,''),h=e.start===e.end?hourOf(e):null,z=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,'');
-  let q,nome=e.name,av='-PT3H';
-  /* horário de Florianópolis; antes das 6h já é a madrugada do dia seguinte */
-  if(h){const [H,M]=h.h.split('h'),D=+H<6?addDays(e.start,1):e.start;q=['DTSTART:'+z(new Date(`${D}T${pad(+H)}:${M||'00'}:00-03:00`))];if(h.door)nome+=' (portões)'}
-  else if(dated(e)){q=['DTSTART;VALUE=DATE:'+d8(e.start),'DTEND;VALUE=DATE:'+d8(addDays(e.end,1))];av='-PT12H'}
-  else{q=['DTSTART;VALUE=DATE:'+d8(e.end),'DTEND;VALUE=DATE:'+d8(addDays(e.end,1))];nome='Último dia: '+nome;av='-P2D'}
-  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Ilha em Cartaz//PT-BR','BEGIN:VEVENT','UID:'+e.id+'@ilhaemcartaz.com.br','DTSTAMP:'+z(new Date()),...q,'SUMMARY:'+x(nome),'LOCATION:'+x(placeOf(e)),'DESCRIPTION:'+x((e.time||'')+'\nConfira antes de ir: https://ilhaemcartaz.com.br/#evento='+e.id),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+x(nome),'TRIGGER:'+av,'END:VALARM','END:VEVENT','END:VCALENDAR'];
-  /* a norma pede linhas de até 75 bytes */
-  const te=new TextEncoder();
-  return L.map(l=>{let o='',n=0;for(const c of l){const k=te.encode(c).length;if(n+k>73){o+='\r\n ';n=1}o+=c;n+=k}return o}).join('\r\n')+'\r\n';
-}
-function poeCal(id){
-  const e=EV.find(x=>x.id===id);if(!e)return;
-  const u=URL.createObjectURL(new Blob([icsDe(e)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');
-  a.href=u;a.download=id+'.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
-  toast('Abra o arquivo para guardar o evento no seu calendário.');
 }
 /* data e hora em que a agenda foi atualizada (status.json); vale para todos, não depende de quem visita */
 let atual='';
@@ -1829,7 +1817,7 @@ function syUI(){
   radarVe();
   $('rvBar').hidden=mode!=='sync'||!perfil||perfil.reserva!==false||le('radar-sem-reserva')===perfil.id;
   const nm=perfil?perfil.nome:'Meu perfil';
-  $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Sair deste aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
+  $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="pfMeus" class="meus"><span>Meus eventos</span><b></b></button><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Sair deste aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
 }
 function setPerfil(p){if(!p)return;if(perfil&&perfil.id===p.id)p={...perfil,...p};const t=JSON.stringify(p),mudou=t!==JSON.stringify(perfil);perfil=p;guarda('radar-perfil',t);if(mudou)syUI()}
 function syncJa(ms=500){clearTimeout(syT);syT=setTimeout(sincronizar,ms)}
@@ -1953,12 +1941,17 @@ function fazQuer(q){
 }
 /* o motivo de pedir o perfil, na janela aberta por uma marcação */
 const querTxt=()=>{const e=quer&&EV.find(x=>x.id===quer.id);return e?`${quer.a==='follow'?'salvar':'marcar'} “${e.name.length>42?e.name.slice(0,40).trim()+'…':e.name}”`:''};
-function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre}
+function pfMenu(abre){const b=$('pfBtn');if(!b)return;b.setAttribute('aria-expanded',abre);$('pfMenu').hidden=!abre;
+  if(abre)$('pfMeus').lastElementChild.textContent=visible(Object.assign(cloneS(FDEF),{meus:true})).length||''}
+function verMeus(){
+  Object.assign(F,cloneS(FDEF),{sort:F.sort==='none'?'date':F.sort,meus:true});syncControls();render();snap();$('out').focus({preventScroll:true});
+  document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+}
 $('pf').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.id==='pfEntrar')syAbrir('entrar');else if(b.id==='pfCriar')syAbrir('criar');
   else if(b.id==='pfBtn')pfMenu($('pfMenu').hidden);
-  else{pfMenu(false);$('pfBtn').focus();if(b.id==='sySair')sair();else if(b.id==='syCodT')syAbrir('trocar');else if(b.id==='syRsv')rvAbrir();else if(b.id==='syExc')exAbrir();else cvAbrir()}
+  else{pfMenu(false);if(b.id==='pfMeus'){verMeus();return}$('pfBtn').focus();if(b.id==='sySair')sair();else if(b.id==='syCodT')syAbrir('trocar');else if(b.id==='syRsv')rvAbrir();else if(b.id==='syExc')exAbrir();else cvAbrir()}
 });
 $('pf').addEventListener('keydown',e=>{if(e.key==='Escape'&&$('pfMenu')&&!$('pfMenu').hidden){pfMenu(false);$('pfBtn').focus()}});
 $('pf').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('pf').contains(e.relatedTarget))pfMenu(false)});
@@ -2147,7 +2140,6 @@ function act(a,b,id){
   else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Tiramos da sua lista. Para ver de novo, use o filtro “Não vou”.');}
   else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg();d.scrollTop=0}
   else if(a==='envia')enviaEv(b,id);
-  else if(a==='cal')poeCal(id);
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
