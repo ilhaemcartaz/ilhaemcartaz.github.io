@@ -819,8 +819,8 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 @media(max-width:374px){.rside .vt{flex:none}}
 /* ---------- primeira tela, lista curta e botões fixos (28/12/2026) ---------- */
 .so-cel{display:none}#radar[hidden]{display:none}.bar2:has(#radar[hidden]) .rside{width:100%;justify-content:flex-end}.bar2:has(#radar[hidden]) .count{margin-right:auto}
-.vmais{display:flex;flex-direction:column;justify-content:center;gap:2px;width:100%;min-height:62px;margin-top:26px;padding:10px 18px;border-radius:14px;font-size:16px;font-weight:700;text-align:center}.vmais small{font-size:13.5px;font-weight:500;opacity:.85}
-.depois .vmais{margin-top:44px;background:#facc91;color:#1c3946;border:0;box-shadow:none}.depois .vmais:hover{background:#ffd9a3}
+.vmais{display:flex;align-items:center;gap:8px;width:max-content;max-width:100%;min-height:44px;margin:24px auto 0;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600}.vmais small{font-size:14px;font-weight:500;opacity:.75}
+.depois .vmais{margin-top:32px;background:transparent;color:#facc91;border:1px solid #facc9180;box-shadow:none}.depois .vmais:hover{background:#facc911f}
 .dfixo{position:sticky;bottom:0;z-index:5;padding:12px 40px calc(12px + env(safe-area-inset-bottom));background:var(--sheet);border-top:1px solid var(--hair)}.dfixo .btn{border-radius:12px;min-height:48px;font-weight:700}
 @media(min-width:641px){.hero{--hh:clamp(300px,25vw,360px);--pt:clamp(28px,2.8vw,40px)}.hero h1{font-size:clamp(40px,5vw,72px)}.cab .hero{--pb:84px}}
 @media(max-width:640px){
@@ -1366,7 +1366,7 @@ function agenda(list){
   if(curta){near=prox;title='Próximos 7 dias'}
   const G=new Map();for(const e of near){const k=dayKey(e);G.has(k)?G.get(k).push(e):G.set(k,[e])}
   let html='';
-  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos até ${dayLong(fim)}</small></button>`:''}</section>`;
+  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos</small></button>`:''}</section>`;
   if(ex.length){
     /* cartazes suficientes para as duas colunas terminarem juntas */
     const n=html?Math.min(ex.length,Math.max(4,Math.round((near.length*67+G.size*61-(adUm('meia')?400:0))/385)*2)):ex.length;
@@ -1381,7 +1381,7 @@ function agenda(list){
     for(const e of hz){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
     const item=e=>{const hr=hourOf(e),p=priceTxt(e),f=flags(e);
       return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span></p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
-    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${(n=>n+(n===1?' evento':' eventos'))(later.filter(e=>e.start.slice(0,7)===k).length)}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}${corta?`<button type="button" class="btn vmais" data-vmais="hz">Ver todos<small>${later.length} eventos a partir de ${MESL[+later[0].start.slice(5,7)-1]}</small></button>`:''}</div>`;
+    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${(n=>n+(n===1?' evento':' eventos'))(later.filter(e=>e.start.slice(0,7)===k).length)}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}${corta?`<button type="button" class="btn vmais" data-vmais="hz">Ver todos<small>${later.length} eventos</small></button>`:''}</div>`;
   }
   return [html,dep];
 }
