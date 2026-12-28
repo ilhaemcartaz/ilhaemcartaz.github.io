@@ -817,6 +817,24 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 .gz .bmk{top:4px;right:4px;background:none}.gz .bmk[aria-pressed=true]{background:var(--act)}
 .gf{margin:0 14px;min-height:40px;padding:8px 0;font-size:14px}.gi h3{font-size:16px}}
 @media(max-width:374px){.rside .vt{flex:none}}
+/* ---------- primeira tela, lista curta e botões fixos (28/12/2026) ---------- */
+.so-cel{display:none}#radar[hidden]{display:none}.bar2:has(#radar[hidden]) .rside{width:100%;justify-content:flex-end}.bar2:has(#radar[hidden]) .count{margin-right:auto}
+.vmais{display:flex;flex-direction:column;justify-content:center;gap:2px;width:100%;min-height:62px;margin-top:26px;padding:10px 18px;border-radius:14px;font-size:16px;font-weight:700;text-align:center}.vmais small{font-size:13.5px;font-weight:500;opacity:.85}
+.depois .vmais{margin-top:44px;background:#facc91;color:#1c3946;border:0;box-shadow:none}.depois .vmais:hover{background:#ffd9a3}
+.dfixo{position:sticky;bottom:0;z-index:5;padding:12px 40px calc(12px + env(safe-area-inset-bottom));background:var(--sheet);border-top:1px solid var(--hair)}.dfixo .btn{border-radius:12px;min-height:48px;font-weight:700}
+@media(min-width:641px){.hero{--hh:clamp(300px,25vw,360px);--pt:clamp(28px,2.8vw,40px)}.hero h1{font-size:clamp(40px,5vw,72px)}.cab .hero{--pb:84px}}
+@media(max-width:640px){
+.so-pc{display:none}.so-cel{display:inline}
+.fgrid{grid-template-columns:minmax(0,1fr) auto}.fgrid .fld:first-child,.fgrid .more{grid-column:auto}.fgrid .fld.more button{padding:0 16px}
+#morePanel>.mf,#morePanel .mf:nth-child(n){grid-column:auto}#morePanel>.mf.wide,#morePanel>.mf:has(#fVenue){grid-column:1/-1}#morePanel .sortsel{width:100%}
+.cab .hero{margin-top:16px;--pt:18px;--pb:44px}.hero .eyebrow{display:none}.cab .hero h1{font-size:35px}.hero .sub b{font-size:17px}
+.sdias{padding-top:14px}nav.w{padding-top:14px}.fbar{gap:10px}
+.bar2,.applied:not([hidden])+.bar2{margin:12px 0 16px}.count{flex:1 1 auto}#morePanel .vt{display:flex}#morePanel .vt button{flex:1;justify-content:center}.adt1{margin:22px 0 10px}
+.bar2:has(#radar[hidden]):has(#clear[hidden]):has(#listBtn[hidden]){margin:0 0 18px;height:0;overflow:hidden}
+.sa .sh h2,.sc .sh h2{font-size:25px}.sa .sh{padding-bottom:12px}
+.dfixo{padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.dfixo .btn{flex:1 1 0;padding:0 10px;justify-content:center;white-space:nowrap}
+}
+@media(max-width:480px){.cab .hero{--hh:216px}.hero .sol{--y:176}.hero[data-cena="2"] .sol{--x:58}.hero[data-cena="3"] .sol{--x:50;--y:160}.hero[data-cena="4"] .sol{--x:58;--y:92}.cena.c4 img{transform:translateY(34px)}}
 </style>
 </head>
 <body>
@@ -879,7 +897,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
    <select id="when"><option value="up">A partir de hoje</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
   <div class="fld" id="fArea"><label class="sr" for="area">Região</label>
    <select id="area"><option value="">Todas</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
-  <div class="fld more"><button type="button" id="moreBtn" aria-expanded="false" aria-controls="morePanel"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Mais filtros</button></div>
+  <div class="fld more"><button type="button" id="moreBtn" aria-expanded="false" aria-controls="morePanel"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span class="so-pc">Mais filtros</span><span class="so-cel">Filtros</span></button></div>
  </div>
  </div>
  <div id="morePanel" hidden>
@@ -1282,9 +1300,11 @@ function adFixar(){
   const b=$('adFixo'),v=!adFechou&&!!b.firstChild&&scrollY>500;b.hidden=!v;
   document.body.classList.toggle('comfixo',v);if(v)document.body.style.setProperty('--fixo',b.offsetHeight+'px');
 }
+/* no celular, com a agenda em lista, o anúncio do topo vem depois dos eventos do primeiro dia */
+const mqCel=matchMedia('(max-width:640px)');
 function renderAds(n){
   const p=(id,h)=>{$(id).innerHTML=h;$(id).hidden=!h};
-  p('adTopo',adUm('topo'));p('adFim',n>9&&!$('out').querySelector('.adgs')?adUm('faixa1'):'');
+  p('adTopo',$('out').querySelector('.adt1')?'':adUm('topo'));p('adFim',n>9&&!$('out').querySelector('.adgs')?adUm('faixa1'):'');
   const h=adUm('fixo');$('adFixo').innerHTML=h?h+`<button type="button" id="adX" aria-label="Fechar anúncio">${ic('x')}</button>`:'';adFixar();
   const ap=adsDe('apoio');
   $('adApoioL').innerHTML=ap.map(a=>`<li><a href="${esc(a.url)}" target="_blank" rel="sponsored noopener" data-ad="${esc(a.id)}">${adImg(a.logo)?`<img src="${esc(a.logo)}" alt="${esc(a.anunciante)}">`:esc(a.anunciante)}</a></li>`).join('');$('adApoio').hidden=!ap.length;
@@ -1329,6 +1349,7 @@ function grade(list){
   return S.map(([h,l],i)=>`<section class="gs" aria-labelledby="gs${i}"><div class="sh"><h2 id="gs${i}">${h}</h2><span>${l.length} ${l.length===1?'evento':'eventos'}</span></div>${bloco(l,i===ri,i===mi?(mx<0?36:12):0)}</section>${S.length>2&&i===1?caixa(adUm('faixa1'),'adgs'):S.length>3&&i===2?caixa(adUm('faixa2'),'adgs'):''}`).join('');
 }
 function linha(e){return `<article class="ln k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}</div><div class="bd">${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span><b>${until(e)}</b>${flags(e)}</p></div>${bmk(e,'bk')}</article>`}
+let verDias=false,verHz=false;
 function agenda(list){
   const t=todayStr(),lo=range()[0],w=F.when,past=list.filter(isPast),cur=list.filter(e=>!isPast(e));
   const dayKey=e=>[e.start,t,lo].reduce((a,b)=>b>a?b:a);
@@ -1337,11 +1358,15 @@ function agenda(list){
   /* o corte é o fim do mês; na última semana, o fim do mês seguinte */
   let fim=monthEnd(t,0);if(daysBetween(t,fim)<5)fim=monthEnd(t,1);
   const split=['up','all','90','custom'].includes(w);
-  const near=split?ev.filter(e=>dayKey(e)<=fim):ev,later=split?ev.filter(e=>dayKey(e)>fim):[];
-  const title=w.startsWith('d:')?'Dia '+dayLong(w.slice(2)):split?(fim.slice(5)==='12-31'?'Até o Réveillon':'Até '+dayLong(fim)):DATE_NAME[w]||'Agenda';
+  let near=split?ev.filter(e=>dayKey(e)<=fim):ev,later=split?ev.filter(e=>dayKey(e)>fim):[];
+  let title=w.startsWith('d:')?'Dia '+dayLong(w.slice(2)):split?(fim.slice(5)==='12-31'?'Até o Réveillon':'Até '+dayLong(fim)):DATE_NAME[w]||'Agenda';
+  /* abre com os próximos 7 dias; o resto vem no botão. Com busca ou filtro fino, ou se já são poucos, mostra tudo */
+  const d7=addDays(t,6),prox=near.filter(e=>dayKey(e)<=d7),falta=near.length-prox.length;
+  const curta=!verDias&&w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&prox.length>0&&falta>5;
+  if(curta){near=prox;title='Próximos 7 dias'}
   const G=new Map();for(const e of near){const k=dayKey(e);G.has(k)?G.get(k).push(e):G.set(k,[e])}
   let html='';
-  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${adDias(i,G.size)}`).join('')}</section>`;
+  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos até ${dayLong(fim)}</small></button>`:''}</section>`;
   if(ex.length){
     /* cartazes suficientes para as duas colunas terminarem juntas */
     const n=html?Math.min(ex.length,Math.max(4,Math.round((near.length*67+G.size*61-(adUm('meia')?400:0))/385)*2)):ex.length;
@@ -1352,10 +1377,11 @@ function agenda(list){
   let dep='';
   if(later.length){
     const y=later[0].start.slice(0,4),um=y>curYear()&&later.every(e=>e.start.slice(0,4)===y),M=new Map();
-    for(const e of later){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
+    const corta=!verDias&&!verHz&&w==='up'&&!F.q.trim()&&later.length>9,hz=corta?later.slice(0,6):later;
+    for(const e of hz){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
     const item=e=>{const hr=hourOf(e),p=priceTxt(e),f=flags(e);
       return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span></p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
-    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${l.length} ${l.length===1?'evento':'eventos'}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}</div>`;
+    dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${(n=>n+(n===1?' evento':' eventos'))(later.filter(e=>e.start.slice(0,7)===k).length)}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}${corta?`<button type="button" class="btn vmais" data-vmais="hz">Ver todos<small>${later.length} eventos a partir de ${MESL[+later[0].start.slice(5,7)-1]}</small></button>`:''}</div>`;
   }
   return [html,dep];
 }
@@ -1401,10 +1427,10 @@ function detail(e){
   <dl class="dinfo"><div><dt>Quando</dt><dd>${esc(dateLabel(e))}</dd><dd class="s">${esc(e.time&&!/^a confirmar$/i.test(e.time)?e.time:'Horário a confirmar')}</dd></div>
   <div><dt>${e.free?'Entrada':'Ingresso'}</dt><dd>${e.free?'Gratuita':e.inteira?'Inteira '+nb(e.inteira):'Valor não encontrado'}</dd>${e.pnote?`<dd class="s">${nb(e.pnote)}</dd>`:''}</div>
   <div class="wide"><dt>Fonte</dt><dd class="s">${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou agregador',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.</dd></div></dl>
-  <div class="foot">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Acompanhando':'Acompanhar'}</button></div>
   <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   ${caixa(adUm('evento'),'adev')}
-  <p class="credit">${esc(ph.credit)}</p></div>`;
+  <p class="credit">${esc(ph.credit)}</p></div>
+  <div class="foot dfixo">${link}<button type="button" class="btn" data-a="follow" aria-pressed="${!!it.follow}">${ic('bm')}${it.follow?'Acompanhando':'Acompanhar'}</button></div>`;
 }
 let curId=null;
 function renderDlg(){
@@ -1450,7 +1476,10 @@ function keep(root,fn){
   fn();
   if(d)[...root.querySelectorAll('button')].find(x=>(d.q&&x.dataset.q===d.q)||(d.cat&&x.dataset.cat===d.cat)||(d.dia&&x.dataset.dia===d.dia)||(d.tag&&x.dataset.tag===d.tag)||(d.id&&x.id===d.id))?.focus({preventScroll:true});
 }
+/* a faixa de marcações só aparece para quem tem perfil, ou para quem marcou algo antes de o perfil existir */
+function radarVe(){$('radar').hidden=!le('radar-chave')&&!Object.values(items).some(i=>i.follow||i.decision)&&!activeFilters().some(f=>f.id.startsWith('chip:'))}
 function renderQuick(){
+  radarVe();
   $('moreBtn').setAttribute('aria-expanded',String(!$('morePanel').hidden));
   const n=k=>{if(chipOn(k,F))return visible().length;const S=cloneS(F);toggleChip(k,S);return visible(S).length};
   const chip=(k,hot)=>{const c=n(k);return `<button type="button" class="q${hot&&c?' hot':''}${c?'':' zero'}" data-q="${k}" aria-pressed="${!!chipOn(k,F)}">${CHIP_LABEL[k]}<b>${c}</b></button>`};
@@ -1649,6 +1678,7 @@ async function api(rota,k,corpo){
   return d;
 }
 function syUI(){
+  radarVe();
   $('rvBar').hidden=mode!=='sync'||!perfil||perfil.reserva!==false||le('radar-sem-reserva')===perfil.id;
   const nm=perfil?perfil.nome:'Meu perfil';
   $('pf').innerHTML=!API?'':mode==='local'?'<span class="pfd"><button type="button" class="pfl" id="pfEntrar">Entrar</button><button type="button" class="pfb cria" id="pfCriar">Criar perfil</button></span>':mode!=='sync'?'':`<button type="button" class="pfb" id="pfBtn" aria-expanded="false" aria-controls="pfMenu" aria-label="Perfil: ${esc(nm)}"><span class="pfa" aria-hidden="true">${esc([...nm][0].toUpperCase())}</span><span class="nm">${esc(nm)}</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button><div class="pfm" id="pfMenu" hidden><button type="button" id="syConv">Convidar amigos</button><button type="button" id="syCodT">Trocar minha senha</button><button type="button" id="syRsv">${perfil&&perfil.reserva?'Nova chave reserva':'Criar chave reserva'}</button><button type="button" id="sySair">Desconectar este aparelho</button>${perfil?'<button type="button" id="syExc">Excluir meu perfil</button>':''}</div>`;
@@ -1965,10 +1995,15 @@ function act(a,b,id){
   const it=items[id]||{};
   if(a==='follow'){if(!it.follow&&semPerfil())return pedePerfil(a,'',id);patchItem(id,{follow:!it.follow})}
   else if(a==='dec'){const nv=it.decision===b.dataset.v?'':b.dataset.v;if(nv&&semPerfil())return pedePerfil(a,nv,id);patchItem(id,{decision:nv,wentAt:nv==='fui'?todayStr():''});if(nv==='nao'&&!F.showNo&&F.dec!=='nao')toast('Marcado como Não vou. O evento sai da lista. Para rever, use o filtro Não vou.');}
-  else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg()}
+  else if(a==='more'){curId=id;conta('abriu',id);const d=$('evDlg');if(!d.open){d.showModal?d.showModal():d.setAttribute('open','')}renderDlg();d.scrollTop=0}
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
+  const vm=ev.target.closest('[data-vmais]');
+  if(vm){/* o foco vai para o primeiro evento que apareceu; a tela não pula */
+    const onde=vm.dataset.vmais==='dias'?'#out .sa':'#depois',n=document.querySelectorAll(onde+' [data-id]').length,y=scrollY;
+    if(vm.dataset.vmais==='dias')verDias=true;else verHz=true;
+    render();scrollTo({top:y,behavior:'instant'});document.querySelectorAll(onde+' [data-id]')[n]?.querySelector('.nm')?.focus({preventScroll:true});return}
   const op=ev.target.closest('[data-id] .ph,[data-id] h3');
   if(op&&!ev.target.closest('[data-a],a')){const a=op.closest('[data-id]');if(a){act('more',op,a.dataset.id);return}}
   const b=ev.target.closest('[data-a]');if(!b)return;
@@ -1993,6 +2028,10 @@ for(const [id,k,fn] of [['q','q',v=>v],['when','when',v=>v],['sort','sort',v=>v]
   });
 }
 $('showNo').addEventListener('change',()=>{F.showNo=$('showNo').checked;render();snap()});
+/* no celular, data, região e ordem ficam dentro de Filtros, para os eventos aparecerem mais cedo */
+{const mq=mqCel,L=[$('fWhen'),$('fArea'),$('fSort'),document.querySelector('.vt')].map(el=>{const m=document.createElement('div');m.className='mf mv';return {el,m,pai:el.parentNode,dep:el.nextElementSibling}}).reverse();
+ const poe=()=>{for(const {el,m,pai,dep} of L){if(mq.matches){m.append(el);$('morePanel').prepend(m)}else{pai.insertBefore(el,dep);m.remove()}}};
+ poe();mq.addEventListener('change',()=>{poe();if(EV.length)render()})}
 $('moreBtn').addEventListener('click',()=>{const p=$('morePanel');p.hidden=!p.hidden;$('moreBtn').setAttribute('aria-expanded',String(!p.hidden))});
 for(const box of [$('quick'),$('radar')])box.addEventListener('click',ev=>{
   const c=ev.target.closest('[data-cat]');
