@@ -835,6 +835,11 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 .dfixo{padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.dfixo .btn{flex:1 1 0;padding:0 10px;justify-content:center;white-space:nowrap}
 }
 .rw,.ln,.rd,.cz,.gz{cursor:pointer}.rw:active,.ln:active{background:light-dark(#fbe7d3,#1f4753)}.xbtn svg{pointer-events:none}
+/* lista enxuta: abrir o resto do dia e ir para Em cartaz */
+.mdia,.irec{display:inline-flex;align-items:center;gap:6px;min-height:44px;border:0;background:none;color:var(--act);font:700 14px/1.2 var(--head);padding:0;cursor:pointer}.mdia .ic,.irec .ic{width:16px;height:16px;flex:none}.mdia:hover,.irec:hover{text-decoration:underline;text-underline-offset:4px}
+.irec{display:none}.irec b{font-weight:500}#ecT{outline:none;scroll-margin-top:20px}
+@media(max-width:1060px){.irec{display:inline-flex;margin:-9px 0}.sa .sh{align-items:center}}
+@media(max-width:640px){.mdia{margin-left:70px}}@media(min-width:641px){.mdia{margin-left:12px}}
 /* atalhos no alto: só no celular */
 .atal{display:none}
 @media(max-width:640px){
@@ -844,8 +849,8 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 .sdias{padding-top:10px}nav.w{padding-top:10px}.fbar{gap:8px}
 #quick .qg{gap:1px}#quick .q{padding:0 8px}
 }
-@media(max-width:374px){.at b{display:none}}
-@media(max-width:480px){.cab .hero{--hh:236px;--pt:20px;--pb:44px;margin-top:14px}.cab .hero h1{font-size:clamp(33px,9.6vw,40px)}.hwave{height:104px}.hero .sol{--u:calc(140cqw/1110)}.cena img{position:absolute;right:0;bottom:0;width:140%;max-width:none;height:auto;object-fit:fill}.hero[data-cena="2"] .sol{--x:188;--y:240}.hero[data-cena="3"] .sol{--x:188;--y:262}.hero[data-cena="4"] .sol{--x:196}}
+@media(max-width:389px){#quick .q[data-cat='*'] b{display:none}}@media(max-width:374px){.at b{display:none}}@media(max-width:345px){#quick .q b{display:none}}
+@media(max-width:480px){.cab .hero{--hh:236px;--pt:20px;--pb:44px;margin-top:14px}.cab .hero h1{font-size:clamp(33px,9.6vw,40px)}.hero .sub b{max-width:236px}.hwave{height:104px}.hero .sol{--u:calc(140cqw/1110)}.cena img{position:absolute;right:0;bottom:0;width:140%;max-width:none;height:auto;object-fit:fill}.hero[data-cena="2"] .sol{--x:188;--y:240}.hero[data-cena="3"] .sol{--x:188;--y:262}.hero[data-cena="4"] .sol{--x:196}}
 </style>
 </head>
 <body>
@@ -1362,7 +1367,9 @@ function grade(list){
   return S.map(([h,l],i)=>`<section class="gs" aria-labelledby="gs${i}"><div class="sh"><h2 id="gs${i}">${h}</h2><span>${l.length} ${l.length===1?'evento':'eventos'}</span></div>${bloco(l,i===ri,i===mi?(mx<0?36:12):0)}</section>${S.length>2&&i===1?caixa(adUm('faixa1'),'adgs'):S.length>3&&i===2?caixa(adUm('faixa2'),'adgs'):''}`).join('');
 }
 function linha(e){return `<article class="ln k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}</div><div class="bd">${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span><b>${until(e)}</b>${flags(e)}</p></div>${bmk(e,'bk')}</article>`}
-let verDias=false,verHz=false;
+let verDias=false,verHz=false,verEc=false;
+/* dias que a pessoa abriu por inteiro */
+const verDia=new Set();
 function agenda(list){
   const t=todayStr(),lo=range()[0],w=F.when,past=list.filter(isPast),cur=list.filter(e=>!isPast(e));
   const dayKey=e=>[e.start,t,lo].reduce((a,b)=>b>a?b:a);
@@ -1377,14 +1384,18 @@ function agenda(list){
   const d7=addDays(t,6),prox=near.filter(e=>dayKey(e)<=d7),falta=near.length-prox.length;
   const curta=!verDias&&w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&prox.length>0&&falta>5;
   if(curta){near=prox;title='Próximos 7 dias'}
+  /* na agenda sem busca nem filtro fino, cada dia mostra os primeiros eventos e um botão abre o resto; nunca esconde um só */
+  const enxuta=w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&!F.price,porDia=mqCel.matches?4:6;
+  const cabe=(k,l)=>enxuta&&!verDia.has(k)&&l.length>porDia+1?porDia:l.length;
   const G=new Map();for(const e of near){const k=dayKey(e);G.has(k)?G.get(k).push(e):G.set(k,[e])}
   let html='';
-  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2></div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.map(row).join('')}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos</small></button>`:''}</section>`;
+  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2>${near.length&&ex.length?`<button type="button" class="irec" data-irec>Em cartaz<b>${ex.length}</b>${ic('chev')}</button>`:''}</div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.slice(0,cabe(k,l)).map(row).join('')}${cabe(k,l)<l.length?`<button type="button" class="mdia" data-vmais="d:${k}">Mais ${l.length-cabe(k,l)} eventos neste dia${ic('chev')}</button>`:''}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos</small></button>`:''}</section>`;
   if(ex.length){
     /* cartazes suficientes para as duas colunas terminarem juntas */
-    const n=html?Math.min(ex.length,Math.max(4,Math.round((near.length*67+G.size*61-(adUm('meia')?400:0))/385)*2)):ex.length;
-    html+=`<section class="sc${html?'':' full'}" aria-labelledby="ecT"><div class="sh"><h2 id="ecT">Em cartaz</h2><span>Terminam primeiro</span></div><div class="cg">${ex.slice(0,n).map((e,i)=>cartaz(e)+(i===3&&n>5?caixa(adUm('meia'),'admeia'):'')).join('')}</div></section>`;
-    if(ex.length>n)html+=`<section class="sm" aria-labelledby="mcT"><h2 id="mcT">Também em cartaz, com mais tempo</h2><div class="lg">${ex.slice(n).map(linha).join('')}</div></section>`;
+    const vis=[...G].reduce((a,[k,l])=>a+cabe(k,l)+(cabe(k,l)<l.length?.7:0),0),ecCurto=!!html&&enxuta&&mqCel.matches&&ex.length>8;
+    const n=ecCurto?6:html?Math.min(ex.length,Math.max(4,Math.round((vis*67+G.size*61-(adUm('meia')?400:0))/385)*2)):ex.length;
+    html+=`<section class="sc${html?'':' full'}" aria-labelledby="ecT"><div class="sh"><h2 id="ecT" tabindex="-1">Em cartaz</h2><span>Terminam primeiro</span></div><div class="cg">${ex.slice(0,n).map((e,i)=>cartaz(e)+(i===3&&n>5?caixa(adUm('meia'),'admeia'):'')).join('')}</div>${ecCurto&&!verEc?`<button type="button" class="btn vmais" data-vmais="ec">Ver tudo em cartaz<small>${ex.length} eventos</small></button>`:''}</section>`;
+    if(ex.length>n&&!(ecCurto&&!verEc))html+=`<section class="sm" aria-labelledby="mcT"><h2 id="mcT">Também em cartaz, com mais tempo</h2><div class="lg">${ex.slice(n).map(linha).join('')}</div></section>`;
   }
   if(past.length)html+=`<section class="sm" aria-labelledby="jpT"><h2 id="jpT">Já passaram</h2><div class="lg">${past.map(linha).join('')}</div></section>`;
   let dep='';
@@ -2022,11 +2033,12 @@ function act(a,b,id){
   else if(a==='close'){const d=$('evDlg');d.close?d.close():d.removeAttribute('open')}
 }
 for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
+  if(ev.target.closest('[data-irec]')){const h=$('ecT');h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});return}
   const vm=ev.target.closest('[data-vmais]');
   if(vm){/* o foco vai para o primeiro evento que apareceu; a tela não pula */
-    const onde=vm.dataset.vmais==='dias'?'#out .sa':'#depois',n=document.querySelectorAll(onde+' [data-id]').length,y=scrollY;
-    if(vm.dataset.vmais==='dias')verDias=true;else verHz=true;
-    render();scrollTo({top:y,behavior:'instant'});document.querySelectorAll(onde+' [data-id]')[n]?.querySelector('.nm')?.focus({preventScroll:true});return}
+    const T=()=>[...document.querySelectorAll('#out [data-id],#depois [data-id]')],antes=new Set(T().map(x=>x.dataset.id)),y=scrollY,v=vm.dataset.vmais;
+    if(v==='dias')verDias=true;else if(v==='ec')verEc=true;else if(v.startsWith('d:'))verDia.add(v.slice(2));else verHz=true;
+    render();scrollTo({top:y,behavior:'instant'});T().find(x=>!antes.has(x.dataset.id))?.querySelector('.nm')?.focus({preventScroll:true});return}
   /* a linha inteira abre o evento: nome, horário, local, preço e o espaço em volta */
   const op=ev.target.closest('[data-id]');
   if(op&&!ev.target.closest('[data-a],a')&&!String(getSelection())){const a=op.closest('[data-id]');if(a){act('more',op,a.dataset.id);return}}
