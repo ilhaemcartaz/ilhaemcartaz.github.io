@@ -146,7 +146,11 @@ const MAX_EVENTOS_DIA = 1000, MAX_TOTAL_DIA = 5000;
 async function contar(env, req) {
   const txt = (await req.text()).slice(0, 400);
   let c; try { c = JSON.parse(txt) || {}; } catch { return json({ erro: 'pedido' }, 400); }
-  if (!['abriu', 'fonte'].includes(c.acao) || typeof c.evento !== 'string' || !/^[a-z0-9][\w-]{0,119}$/i.test(c.evento)) return json({ erro: 'pedido' }, 400);
+  /* visita: só "primeira" ou "voltou", e só do Brasil, porque de fora quase tudo é robô */
+  if (c.acao === 'visita') {
+    if (!['primeira', 'voltou'].includes(c.evento)) return json({ erro: 'pedido' }, 400);
+    if (req.cf?.country !== 'BR') return new Response(null, { status: 204, headers: cab });
+  } else if (!['abriu', 'fonte'].includes(c.acao) || typeof c.evento !== 'string' || !/^[a-z0-9][\w-]{0,119}$/i.test(c.evento)) return json({ erro: 'pedido' }, 400);
   const dia = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10); // horário de Brasília
   await env.DB.prepare('INSERT INTO cliques (dia, evento, acao, total) SELECT ?1, ?2, ?3, 1 WHERE EXISTS (SELECT 1 FROM cliques WHERE dia = ?1 AND evento = ?2 AND acao = ?3) OR (SELECT COUNT(*) FROM cliques WHERE dia = ?1) < ?4 ON CONFLICT(dia, evento, acao) DO UPDATE SET total = total + 1 WHERE total < ?5').bind(dia, c.evento, c.acao, MAX_EVENTOS_DIA, MAX_TOTAL_DIA).run();
   return new Response(null, { status: 204, headers: cab });
