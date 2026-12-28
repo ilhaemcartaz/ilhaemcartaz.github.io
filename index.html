@@ -676,7 +676,7 @@ nav.w{padding-top:18px}
 @media(max-width:600px){.cab .hero{--pt:28px;--pb:78px;--hh:330px;border-radius:22px}.cab .hero .sub{font-size:13.5px}}
 @media(max-width:640px){.cab .bar{flex-wrap:nowrap}.cab .tools{flex:none}.cab .btn.pri{white-space:nowrap}}
 @media(max-width:374px){.cab .btn.pri .ic{display:none}.cab .btn.pri{padding:0 12px;font-size:13px}.cab .logo{height:40px}.cab .hero h1{font-size:31px}}@media(max-width:350px){.hero .sub b{font-size:18px}}
-@media(max-width:480px){.cab .hero{--hh:max(366px,90vw)}.hero .sol{--u:max(calc(100cqw/340),calc(var(--hh)/336));--x:21;--y:329;--r:49;width:calc(var(--u)*98);box-shadow:0 0 0 calc(var(--u)*16) light-dark(rgba(250,204,145,.34),rgba(250,204,145,.12)),0 0 0 calc(var(--u)*36) light-dark(rgba(250,204,145,.2),rgba(250,204,145,.06));transform:translate(calc(var(--u)*(49 - var(--x))),calc(var(--u)*(49 - var(--y)))) scale(calc(var(--r)/49))}.hero[data-cena="2"] .sol{--x:76;--y:132;--r:27}.hero[data-cena="3"] .sol{--x:132;--y:128;--r:27}.hero[data-cena="4"] .sol{--x:100;--y:124;--r:27}.cena img{object-position:50% 100%}.hwave{height:104px}}
+@media(max-width:480px){.hwave{height:104px}}
 /* ---------- sincronização ---------- */
 .sybar{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:18px 0 0;padding:10px 10px 10px 18px;border-radius:14px;background:light-dark(#fdeedd,#1d434e);color:var(--ink);font-size:14.5px}
 .pf{position:relative;margin-left:auto;min-height:44px;flex:0 1 auto;min-width:0}
@@ -834,7 +834,18 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 .sa .sh h2,.sc .sh h2{font-size:25px}.sa .sh{padding-bottom:12px}
 .dfixo{padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.dfixo .btn{flex:1 1 0;padding:0 10px;justify-content:center;white-space:nowrap}
 }
-@media(max-width:480px){.cab .hero{--hh:216px}.hero .sol{--y:176}.hero[data-cena="2"] .sol{--x:58}.hero[data-cena="3"] .sol{--x:50;--y:160}.hero[data-cena="4"] .sol{--x:58;--y:92}.cena.c4 img{transform:translateY(34px)}}
+.rw,.ln,.rd,.cz,.gz{cursor:pointer}.rw:active,.ln:active{background:light-dark(#fbe7d3,#1f4753)}.xbtn svg{pointer-events:none}
+/* atalhos no alto: só no celular */
+.atal{display:none}
+@media(max-width:640px){
+.atal{display:flex;gap:8px;padding-top:12px}
+.at{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 8px;border:0;border-radius:12px;background:var(--actbg);color:var(--act);font:700 14px/1 var(--head);letter-spacing:-.01em;white-space:nowrap}
+.at b{font-weight:500}.at[aria-pressed=true]{background:var(--act);color:var(--onact)}
+.sdias{padding-top:10px}nav.w{padding-top:10px}.fbar{gap:8px}
+#quick .qg{gap:1px}#quick .q{padding:0 8px}
+}
+@media(max-width:374px){.at b{display:none}}
+@media(max-width:480px){.cab .hero{--hh:236px;--pt:20px;--pb:44px;margin-top:14px}.cab .hero h1{font-size:clamp(33px,9.6vw,40px)}.hwave{height:104px}.hero .sol{--u:calc(140cqw/1110)}.cena img{position:absolute;right:0;bottom:0;width:140%;max-width:none;height:auto;object-fit:fill}.hero[data-cena="2"] .sol{--x:188;--y:240}.hero[data-cena="3"] .sol{--x:188;--y:262}.hero[data-cena="4"] .sol{--x:196}}
 </style>
 </head>
 <body>
@@ -876,7 +887,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 <div class="sheet">
 <header class="cab"><div class="w">
  <div class="bar">
-  <div class="brand"><svg viewBox="8 7 338 86.500" class="logo" role="img" aria-label="Ilha em Cartaz"><path fill="currentColor" d="M8 8H62C62 50 43 80 8 92Z"/><path fill="var(--logo2)" d="M66.500 8H92V58C76.500 48 66.500 30 66.500 8Z"/><circle cx="74" cy="74" r="18" fill="#ee6c33"/><g class="ltx" fill="currentColor" aria-hidden="true"><text x="110" y="45.4">ilha</text><text x="110" y="88">em cartaz</text></g></svg></div>
+  <a class="brand" href="/"><svg viewBox="8 7 338 86.500" class="logo" role="img" aria-label="Ilha em Cartaz, página inicial"><path fill="currentColor" d="M8 8H62C62 50 43 80 8 92Z"/><path fill="var(--logo2)" d="M66.500 8H92V58C76.500 48 66.500 30 66.500 8Z"/><circle cx="74" cy="74" r="18" fill="#ee6c33"/><g class="ltx" fill="currentColor" aria-hidden="true"><text x="110" y="45.4">ilha</text><text x="110" y="88">em cartaz</text></g></svg></a>
   <div class="pf" id="pf"></div>
  </div>
  <div class="hero" id="hero" data-cena="1">
@@ -887,6 +898,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
   <button type="button" class="hpausa" id="hpausa" hidden aria-pressed="false" aria-label="Pausar a troca de paisagens" title="Pausar a troca de paisagens"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="parar" d="M4 2.500h2.600v11H4zM9.400 2.500H12v11H9.400z"/><path class="tocar" d="M4.500 2.200 13 8l-8.500 5.800z"/></svg></button>
  </div>
 </div></header>
+<div class="w atal" id="atal" role="group" aria-label="Atalhos"></div>
 <section class="w sdias" aria-label="Próximos 14 dias"><div class="dscroll"><div class="dias" id="dias" role="group" aria-label="Escolha um dia"></div></div></section>
 
 <nav class="w" aria-label="Filtros">
@@ -1018,7 +1030,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 <footer>
 <div class="fmar" aria-hidden="true"><i></i><svg viewBox="0 0 1440 84" preserveAspectRatio="none" focusable="false"><path class="o1" d="M0 40C200 4 420 10 640 34S1040 62 1230 30S1390 12 1440 18V84H0Z"/><path class="o2" d="M0 62C220 34 430 40 660 60S1060 80 1240 56S1390 44 1440 50V84H0Z"/></svg></div>
 <div class="w fr"><div class="fb">
- <a class="fbrand" href="#" aria-label="Ilha em Cartaz, voltar ao topo"><svg viewBox="8 7 338 86.500" class="logo" role="img" aria-label="Ilha em Cartaz"><path fill="currentColor" d="M8 8H62C62 50 43 80 8 92Z"/><path fill="var(--logo2)" d="M66.500 8H92V58C76.500 48 66.500 30 66.500 8Z"/><circle cx="74" cy="74" r="18" fill="#ee6c33"/><g class="ltx" fill="currentColor" aria-hidden="true"><text x="110" y="45.4">ilha</text><text x="110" y="88">em cartaz</text></g></svg></a>
+ <a class="fbrand" href="#" aria-label="Ilha em Cartaz, voltar ao topo"><svg viewBox="8 7 338 86.500" class="logo" role="img" aria-label="Ilha em Cartaz, página inicial"><path fill="currentColor" d="M8 8H62C62 50 43 80 8 92Z"/><path fill="var(--logo2)" d="M66.500 8H92V58C76.500 48 66.500 30 66.500 8Z"/><circle cx="74" cy="74" r="18" fill="#ee6c33"/><g class="ltx" fill="currentColor" aria-hidden="true"><text x="110" y="45.4">ilha</text><text x="110" y="88">em cartaz</text></g></svg></a>
  <p>Teatro, shows e exposições em Florianópolis e região.</p>
  <a class="fk fig" href="https://www.instagram.com/ilhaemcartaz/" target="_blank" rel="me noopener" aria-label="Instagram do Ilha em Cartaz, ilhaemcartaz (abre em outra aba)"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg><span>ilhaemcartaz</span></a></div>
  <nav class="fcols" id="fNav" aria-label="Atalhos da agenda"></nav>
@@ -1386,6 +1398,16 @@ function agenda(list){
   }
   return [html,dep];
 }
+/* atalhos no alto, no celular: os três caminhos mais pedidos. Tocar de novo desfaz */
+const ATAL=[['hoje','Hoje',S=>S.when==='d:'+todayStr()||S.when==='today',(S,on)=>{S.when=on?'d:'+todayStr():'up'}],['fds','Fim de semana',S=>S.when==='weekend',(S,on)=>{S.when=on?'weekend':'up'}],['free','Gratuitos',S=>S.price==='free',(S,on)=>{S.price=on?'free':''}]];
+function renderAtal(){
+  const box=$('atal');
+  keep(box,()=>{box.innerHTML=ATAL.map(([k,l,on,poe])=>{const o=on(F),S=cloneS(F);if(!o){poe(S,true);if(k!=='free')S.from=S.to=''}const n=visible(S).length;return `<button type="button" class="at" data-q="${k}" aria-pressed="${o}">${l}${EV.length?`<b>${n}</b>`:''}</button>`}).join('')});
+}
+$('atal').addEventListener('click',ev=>{
+  const a=ATAL.find(x=>x[0]===ev.target.closest('[data-q]')?.dataset.q);if(!a)return;
+  a[3](F,!a[2](F));if(a[0]!=='free')F.from=F.to='';syncControls();render();snap();
+});
 function renderDias(){
   const t=todayStr(),box=$('dias'),L=EV.filter(e=>dated(e)&&match(e,F,'when'));
   keep(box,()=>{box.innerHTML=Array.from({length:14},(_,i)=>{
@@ -1457,7 +1479,7 @@ function render(){
   out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
-  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderDias();renderSub();renderDlg();renderFoot();pgUrl();
+  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();pgUrl();
 }
 /* data e hora em que a agenda foi atualizada (status.json); vale para todos, não depende de quem visita */
 let atual='';
@@ -1625,7 +1647,7 @@ function syncControls(){
   $('fVenue').classList.toggle('on',!!F.venue);$('fArea').classList.toggle('on',!!F.area);
   $('fWhen').classList.toggle('on',F.when!=='up');$('fFrom').classList.toggle('on',!!F.from);$('fTo').classList.toggle('on',!!F.to);$('fVer').classList.toggle('on',!!F.ver);$('fPrice').classList.toggle('on',!!F.price);
   {const ag=view==='agenda'&&F.sort==='date';$('vGrid').setAttribute('aria-pressed',String(!ag));$('vList').setAttribute('aria-pressed',String(ag))}
-  if(F.when==='custom'||F.venue||F.ver||(F.price&&!pgOn())||F.showNo||F.from||F.to||F.tags.length)$('morePanel').hidden=false;
+  if(F.when==='custom'||F.venue||F.ver||(F.price&&!pgOn()&&!(F.price==='free'&&mqCel.matches))||F.showNo||F.from||F.to||F.tags.length)$('morePanel').hidden=false;
   refreshAllSk();
 }
 
@@ -2005,8 +2027,9 @@ for(const box of [$('out'),$('depois')])box.addEventListener('click',ev=>{
     const onde=vm.dataset.vmais==='dias'?'#out .sa':'#depois',n=document.querySelectorAll(onde+' [data-id]').length,y=scrollY;
     if(vm.dataset.vmais==='dias')verDias=true;else verHz=true;
     render();scrollTo({top:y,behavior:'instant'});document.querySelectorAll(onde+' [data-id]')[n]?.querySelector('.nm')?.focus({preventScroll:true});return}
-  const op=ev.target.closest('[data-id] .ph,[data-id] h3');
-  if(op&&!ev.target.closest('[data-a],a')){const a=op.closest('[data-id]');if(a){act('more',op,a.dataset.id);return}}
+  /* a linha inteira abre o evento: nome, horário, local, preço e o espaço em volta */
+  const op=ev.target.closest('[data-id]');
+  if(op&&!ev.target.closest('[data-a],a')&&!String(getSelection())){const a=op.closest('[data-id]');if(a){act('more',op,a.dataset.id);return}}
   const b=ev.target.closest('[data-a]');if(!b)return;
   const art=b.closest('[data-id]');if(!art)return;
   act(b.dataset.a,b,art.dataset.id);
@@ -2096,7 +2119,7 @@ function restore(d){
 async function start(hot){
   Object.assign(F,pgF());restore(hot);
   const casca=document.documentElement.classList;casca.add('carr');
-  $('count').innerHTML='<b>0</b> eventos';renderQuick();renderDias();cascaSub();
+  $('count').innerHTML='<b>0</b> eventos';renderQuick();renderAtal();renderDias();cascaSub();
   const pAd=COM_AD?fetch('anuncios.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null):null;
   if(COM_AD)$('pvAd').textContent='O Ilha em Cartaz é gratuito e não vende seus dados. A agenda pode ter anúncios, sempre com a etiqueta Publicidade, Apoio ou Promovido. Eles não usam cookies e não acompanham você.';
   try{const r=await (window.pedeEV||fetch('events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){casca.remove('carr');$('out').innerHTML='<div class="empty">Não consegui carregar a lista de eventos. Recarregue a página.</div>';return}
@@ -2115,7 +2138,7 @@ async function start(hot){
   const abre=async()=>{
     if(rm.matches)return;
     const tema=document.documentElement.dataset.theme;if(tema)return;
-    const P=[['ilha','c2'],['praia','c3'],['aviao','c4']].map(([a,c])=>{const d=document.createElement('div');d.className='cena '+c;d.setAttribute('aria-hidden','true');d.innerHTML=`<picture><source media="(max-width:480px)" srcset="img/hero/${a}-m.svg"><img src="img/hero/${a}.svg" alt=""></picture>`;h.prepend(d);return d.querySelector('img').decode()});
+    const P=[['ilha','c2'],['praia','c3'],['aviao','c4']].map(([a,c])=>{const d=document.createElement('div');d.className='cena '+c;d.setAttribute('aria-hidden','true');d.innerHTML=`<picture><source media="(max-width:480px)" srcset="img/hero/${a}-m.svg?2"><img src="img/hero/${a}.svg" alt=""></picture>`;h.prepend(d);return d.querySelector('img').decode()});
     try{await Promise.all(P)}catch(e){h.querySelectorAll('.c2,.c3,.c4').forEach(x=>x.remove());return}
     b.hidden=false;
     b.onclick=()=>{parado=!parado;b.setAttribute('aria-pressed',parado);b.title=parado?'Retomar a troca de paisagens':'Pausar a troca de paisagens';b.setAttribute('aria-label',b.title);vai()};
