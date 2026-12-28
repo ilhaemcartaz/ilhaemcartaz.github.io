@@ -1434,7 +1434,7 @@ function agenda(list){
   let dep='';
   if(later.length){
     const y=later[0].start.slice(0,4),um=y>curYear()&&later.every(e=>e.start.slice(0,4)===y),M=new Map();
-    const corta=!verDias&&!verHz&&w==='up'&&!F.q.trim()&&later.length>9,hz=corta?later.slice(0,6):later;
+    const /* o primeiro mês aparece inteiro; os seguintes abrem no botão */ mes1=later.filter(e=>e.start.slice(0,7)===later[0].start.slice(0,7)),corta=!verDias&&!verHz&&w==='up'&&!F.q.trim()&&later.length>9&&later.length-mes1.length>3,hz=corta?mes1:later;
     for(const e of hz){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
     const item=e=>{const hr=hourOf(e),p=priceTxt(e),f=flags(e);
       return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span></p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
