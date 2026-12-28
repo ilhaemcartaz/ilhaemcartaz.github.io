@@ -72,10 +72,11 @@
     ],
     "added": "2026-12-21",
     "free": false,
-    "inteira": "a partir de R$ 220,00",
-    "updated": "2026-12-23T00:06",
-    "pnote": "Menor inteira, na pista (4º lote). Camarote premium R$ 300,00, terraço central R$ 320,00, VIP frente palco R$ 400,00, premium open bar R$ 430,00. Na pista, meia R$ 110,00 e solidário R$ 154,00 (1 kg de alimento). Taxa de 20% à parte. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 320,00",
+    "updated": "2026-12-28T14:31",
+    "pnote": "Menor inteira à venda, no terraço central; meia R$ 160,00 e solidário R$ 224,00, com 1 kg de alimento. Premium open bar R$ 430,00. A pista, a VIP e o camarote premium saíram da lista de venda. Taxa de 20% à parte. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "supercombo-john-bull",
@@ -137,8 +138,8 @@
     "venue": "Kartódromo Sapiens Parque",
     "area": "Canasvieiras",
     "why": "11ª edição, com Gilberto Gil, Criolo, Jão, Jota.pê, NandaTsunami e Dandara Manoela com o Preta Coral. Festival de música brasileira com foco em sustentabilidade.",
-    "url": "https://arvofestival.com.br/",
-    "src": "Site oficial do ARVO",
+    "url": "https://shotgun.live/festivals/arvo-festival-2027",
+    "src": "Site oficial do ARVO e Shotgun (venda de ingressos)",
     "ver": "oficial",
     "base": 4,
     "tags": [
@@ -148,10 +149,11 @@
     ],
     "added": "2026-12-21",
     "free": false,
-    "inteira": null,
-    "pnote": "O site oficial não informa valores. A venda é só pela Shotgun e muda a cada lote. A meia social dá 40% de desconto com 1 kg de alimento.",
-    "updated": "2026-12-23T00:06",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 400,00",
+    "pnote": "Pista, 2º lote. Meia social R$ 240,00, com 1 kg de alimento, e meia R$ 200,00. Frontstage R$ 660,00. Os lotes mudam. Visto em 28/12/2026.",
+    "updated": "2026-12-28T14:31",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "hassis-circo-mvm",
@@ -173,10 +175,12 @@
       "circo"
     ],
     "added": "2026-12-21",
-    "free": false,
+    "free": true,
     "inteira": null,
-    "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "updated": "2026-12-28T14:31",
+    "checado": "2026-12-28",
+    "pnote": "O museu tem entrada gratuita, segundo o site oficial. Fecha nos feriados. Visto em 28/12/2026.",
+    "compra": "2026-12-28"
   },
   {
     "id": "hassis-instante-mhsc",
@@ -473,7 +477,7 @@
     "time": "20h à 1h",
     "venue": "Célula Showcase",
     "area": "João Paulo",
-    "why": "Três bandas na mesma noite no Célula Showcase (Rodovia João Paulo, 75): Sugar Kane e Zander, de hardcore melódico, e Jonabug, de shoegaze. A página da Blumie não mostra lotes à venda nem preço.",
+    "why": "Três bandas na mesma noite no Célula Showcase (Rodovia João Paulo, 75): Sugar Kane e Zander, de hardcore melódico, e Jonabug, de shoegaze.",
     "url": "https://blumie.com.br/event/G6EBI8TZ8G",
     "src": "Blumie (venda de ingressos)",
     "ver": "imprensa",
@@ -485,9 +489,11 @@
     ],
     "added": "2026-12-21T12:00",
     "free": false,
-    "inteira": null,
-    "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "inteira": "R$ 50,00",
+    "updated": "2026-12-28T14:31",
+    "checado": "2026-12-28",
+    "pnote": "2º lote. O primeiro, de R$ 30,00, esgotou. Taxa de R$ 6,10 à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "compra": "2026-12-28"
   },
   {
     "id": "embruxados-galeria-berlin",
@@ -511,9 +517,10 @@
     "added": "2026-12-21T12:00",
     "free": false,
     "inteira": null,
-    "pnote": null,
+    "pnote": "A página não informa se a entrada é paga. Visto em 28/12/2026.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "tracos-paginas-bpsc",
@@ -538,7 +545,9 @@
     "free": false,
     "inteira": null,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-28",
+    "pnote": "A página não informa o valor da entrada. Visto em 28/12/2026.",
+    "compra": "2026-12-28"
   },
   {
     "id": "cinco-seculos-bpsc",
@@ -796,9 +805,9 @@
     "venue": "Bar DeRaiz",
     "area": "Lagoa da Conceição",
     "free": false,
-    "inteira": null,
-    "pnote": null,
-    "why": "Mad Professor e a convidada Regiane Cordeiro no Bar DeRaiz, como esquenta do Tawai Dub. Dados da Shotgun; a página não informa preço.",
+    "inteira": "a partir de R$ 50,00",
+    "pnote": "Lote promocional. Depois dele, 1º lote a R$ 90,00 e meia ou solidário, com 1 kg de alimento, a R$ 60,00. Os lotes mudam. Visto em 28/12/2026.",
+    "why": "Mad Professor e a convidada Regiane Cordeiro no Bar DeRaiz, como esquenta do Tawai Dub.",
     "url": "https://shotgun.live/pt-br/events/mad-professor-encontra-i-land-rebels-2",
     "src": "Shotgun (plataforma de venda)",
     "ver": "imprensa",
@@ -809,8 +818,9 @@
       "bar"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T12:29",
-    "checado": "2026-12-23"
+    "updated": "2026-12-28T14:31",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "chuck-ragan-desgosto-2027",
@@ -1543,12 +1553,12 @@
     "venue": "Underground Rock Bar",
     "area": "João Paulo",
     "free": false,
-    "inteira": "R$ 10,00",
-    "pnote": "Valor da listagem da Shotgun; a página do evento não mostra a seção de ingressos e cita ingressos sociais com troca por alimentos.",
-    "why": "Festa de reencontro do público do rock e da cena alternativa, em homenagem ao bar (Rodovia João Paulo, 75). Tocam Os Cafonas, Minds Away e Borboletas Acrobáticas e O Menino Isoladinho, com DJs da casa. Lido pela última vez em 21/12/2026: em 28/12 a Shotgun recusou a leitura e nenhuma outra fonte foi encontrada.",
+    "inteira": "R$ 20,00",
+    "pnote": "1º lote. Ingresso social R$ 10,00, com 1 kg de alimento, e duplo R$ 30,00. A cortesia com alimento esgotou. Visto em 28/12/2026.",
+    "why": "Festa de reencontro do público do rock e da cena alternativa, em homenagem ao bar (Rodovia João Paulo, 75). Tocam Os Cafonas, Minds Away e Borboletas Acrobáticas e O Menino Isoladinho, com DJs da casa.",
     "url": "https://shotgun.live/pt-br/events/underground-rock-bar-a-festa",
     "src": "Shotgun (plataforma de venda)",
-    "ver": "confirmar",
+    "ver": "imprensa",
     "base": 4,
     "tags": [
       "bar",
@@ -1558,7 +1568,8 @@
     ],
     "added": "2026-12-21T12:00",
     "checado": "2026-12-28",
-    "updated": "2026-12-28T07:04"
+    "updated": "2026-12-28T14:31",
+    "compra": "2026-12-28"
   },
   {
     "id": "de-carona-com-patife-2-deraiz-04-01",
@@ -1570,12 +1581,12 @@
     "venue": "Bar DeRaiz",
     "area": "Lagoa da Conceição",
     "free": false,
-    "inteira": "R$ 30,00",
-    "pnote": "Valor da listagem da Shotgun; a página do evento está com a seção de ingressos vazia.",
-    "why": "Noite de drum & bass e jungle com o DJ Patife, primeira parada da turnê brasileira dele em 2027, na abertura da temporada de verão (edição Summer da festa Na Banguela, no Bar DeRaiz). Lido pela última vez em 21/12/2026: em 28/12 a Shotgun recusou a leitura e nenhuma outra fonte foi encontrada.",
+    "inteira": "R$ 35,00",
+    "pnote": "1º lote. Duplo R$ 60,00. O promocional de R$ 30,00 esgotou. Os lotes mudam. Visto em 28/12/2026.",
+    "why": "Noite de drum & bass e jungle com o DJ Patife, primeira parada da turnê brasileira dele em 2027, na abertura da temporada de verão (edição Summer da festa Na Banguela, no Bar DeRaiz).",
     "url": "https://shotgun.live/pt-br/events/de-carona-com-patife-2",
     "src": "Shotgun (plataforma de venda)",
-    "ver": "confirmar",
+    "ver": "imprensa",
     "base": 3,
     "tags": [
       "bar",
@@ -1585,7 +1596,8 @@
     ],
     "added": "2026-12-21T12:00",
     "checado": "2026-12-28",
-    "updated": "2026-12-28T07:04"
+    "updated": "2026-12-28T14:31",
+    "compra": "2026-12-28"
   },
   {
     "id": "moscovis-motociclista-globo-da-morte",
@@ -1634,8 +1646,8 @@
     "updated": "2026-12-22T23:59",
     "free": false,
     "inteira": "a partir de R$ 100,00",
-    "pnote": "Menor inteira, na plateia alta. Plateia baixa R$ 140,00 (filas K a S) e R$ 180,00 (filas A a J). Meia pela metade. Taxa de 12% à parte. Preços vistos na sessão de sábado. Fonte: DiskIngressos, 22/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Menor inteira, na plateia alta. Plateia baixa R$ 140,00 (filas K a S) e R$ 180,00 (filas A a J). Meia pela metade. Taxa de 12% à parte. Preços vistos na sessão de sábado. Visto em 28/12/2026.",
+    "checado": "2026-12-28"
   },
   {
     "id": "ballet-kiev-lago-cisnes",
@@ -1908,11 +1920,12 @@
       "pagode"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-23T17:34",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": "A página de venda não mostra os valores. Desconto de 40% com 1 kg de alimento. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 250,00",
+    "pnote": "Menor inteira à venda, na cadeira bronze. Terraço central R$ 300,00, cadeiras de R$ 350,00 a R$ 950,00. A pista, de R$ 130,00, esgotou no 1º lote. Meia e solidário em todos os setores. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "kid-abelha-arena-opus-06-03",
@@ -1920,12 +1933,12 @@
     "cat": "Show",
     "start": "2027-03-06",
     "end": "2027-03-06",
-    "time": "Show 21h",
+    "time": "Abertura 18h, show 21h",
     "venue": "Arena Opus",
     "area": "São José",
     "why": "Turnê de reencontro do Kid Abelha. O show era em 17/10/2026 e passou para 06/03/2027. Quem comprou para a data antiga não precisa trocar o ingresso.",
-    "url": "https://www.arenaopus.com/",
-    "src": "Site da Arena Opus. Horário publicado pelo Voyage Voyage, com base na Ticketmaster",
+    "url": "https://www.ticketmaster.com.br/event/venda-geral-kid-abelha-florianopolis",
+    "src": "Ticketmaster (venda de ingressos) e site da Arena Opus",
     "ver": "imprensa",
     "base": 4,
     "tags": [
@@ -1933,11 +1946,12 @@
       "rock brasileiro"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-23T17:34",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": "Preço não encontrado. Venda em ticketmaster.com.br. A agenda do Pensa no Evento marca 18h, que pode ser a abertura dos portões. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 260,00",
+    "pnote": "Pista, inteira. Meia R$ 130,00. Pista premium com meia a partir de R$ 245,00, terraço individual a partir de R$ 170,00. Taxa de 20% à parte. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "slash-myles-kennedy-arena-opus-10-04",
@@ -1945,12 +1959,12 @@
     "cat": "Show",
     "start": "2027-04-10",
     "end": "2027-04-10",
-    "time": "Abertura 19h. Menores de 16 com responsável",
+    "time": "Abertura 19h, show 21h. Menores de 16 com responsável",
     "venue": "Arena Opus",
     "area": "São José",
     "why": "Primeiro dos quatro shows no Brasil da turnê mundial do guitarrista do Guns N' Roses.",
-    "url": "https://www.deolhonailha.com.br/florianopolis/noticias/slash-arena-opus-sao-jose-flying-blind-tour-2027/",
-    "src": "De Olho na Ilha",
+    "url": "https://minhaentrada.com.br/evento/slash-featuring-myles-kennedy-and-the-conspirators--30517",
+    "src": "Minha Entrada (venda de ingressos) e De Olho na Ilha",
     "ver": "imprensa",
     "base": 4,
     "tags": [
@@ -1958,11 +1972,12 @@
       "internacional"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-23T17:34",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": "R$ 350,00",
-    "pnote": "Pista, 1º lote. Entrada social R$ 210,00 e meia R$ 175,00. Pista Premium R$ 650,00. Venda em minhaentrada.com.br. Os lotes mudam.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 380,00",
+    "pnote": "Pista, 2º lote. Entrada social R$ 228,00. Terraço central R$ 500,00. Pista Premium a partir de R$ 420,00, na social. Taxa de 20% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "bela-fera-symphonic-arena-opus-11-04",
@@ -2663,11 +2678,12 @@
       "pagode"
     ],
     "added": "2026-12-23T12:29",
-    "updated": "2026-12-23T12:29",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": "a partir de R$ 560,00",
-    "pnote": "Preço promocional de Natal, com comida e bebida. Casal R$ 1.040,00, área VIP R$ 760,00. Taxa de 15% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 740,00",
+    "pnote": "4º lote, com comida e bebida. Casal R$ 1.320,00, área VIP R$ 940,00 e casal VIP R$ 1.720,00. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "floripou-casa-dipraia-09-01",
@@ -3712,11 +3728,12 @@
       "festival"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-27T07:03",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": "R$ 180,00",
-    "pnote": "9º lote. Os anteriores esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 160,00",
+    "pnote": "8º lote, com 1 ingresso restante quando a página foi lida. Os anteriores esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "pre-reveillon-protegidos-30-12",
@@ -4047,9 +4064,10 @@
     "added": "2026-12-23T12:40",
     "updated": "2026-12-27T07:03",
     "free": false,
-    "inteira": null,
-    "pnote": "A página não mostra ingressos à venda. Visto em 27/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 20,00",
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "green-tea-secreto-21-01",
@@ -5393,8 +5411,8 @@
     "venue": "Desgosto",
     "area": "Centro",
     "why": "Show único marca a reunião do La Leuca, quarteto de dream pop, na mesma noite do Exclusive os Cabides. Rua Padre Roma, 174.",
-    "url": "https://underfloripa.com.br/agenda/exclusive-os-cabides-la-leuca/",
-    "src": "Under Floripa (agenda e serviço do show). A data e a casa também estão na agenda do Rifferama",
+    "url": "https://101tickets.com.br/events/details/Exclusive-os-Cabides-e-La-Leuca-no-Desgosto",
+    "src": "101 Tickets (venda de ingressos) e Under Floripa",
     "ver": "imprensa",
     "base": 3,
     "tags": [
@@ -5402,11 +5420,12 @@
       "indie"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-28T07:04",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": "Ingressos a partir de R$ 30,00 segundo o Under Floripa, que não diz se é inteira. Venda na 101 Tickets. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 80,00",
+    "pnote": "1º lote. Meia ou entrada com 1 kg de alimento R$ 40,00. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "lagum-vila-dos-aracas-16-01",
@@ -5414,23 +5433,24 @@
     "cat": "Show",
     "start": "2027-01-16",
     "end": "2027-01-16",
-    "time": "A confirmar",
+    "time": "Abertura 21h, show 0h. 16+, menores de 18 com responsável",
     "venue": "Vila dos Araçás",
     "area": "Lagoa da Conceição",
-    "why": "O site da banda confirma a data e a casa. A venda é na Ticketmaster, que recusa leitura automática: falta o horário.",
-    "url": "https://www.lagum.com.br/",
-    "src": "Site da Lagum (agenda) e Rifferama",
-    "ver": "confirmar",
+    "why": "Show da turnê \"Lagum em Todo Lugar\", na Lagoa. Rua João Pacheco da Costa, 31.",
+    "url": "https://www.ticketmaster.com.br/event/lagum-florianopolis",
+    "src": "Ticketmaster (venda de ingressos) e site da Lagum",
+    "ver": "oficial",
     "base": 4,
     "tags": [
       "pop"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": null,
-    "checado": "2026-12-28"
+    "inteira": "R$ 180,00",
+    "pnote": "Pista premium, 3º lote. Solidário e meia R$ 110,00. Taxa de 20% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "melhores-do-ano-rifferama-celula-16-01",
@@ -5631,8 +5651,9 @@
     "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": null,
-    "pnote": null,
-    "checado": "2026-12-25"
+    "pnote": "O site do Veras não informa o valor da entrada. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "vava-marcio-amo-floripa-sunset-03-01",
@@ -5917,23 +5938,24 @@
     "cat": "Show",
     "start": "2027-01-16",
     "end": "2027-01-16",
-    "time": "Abertura 22h. 18+",
+    "time": "Abertura 18h. 18+",
     "venue": "O Baixo Centro",
     "area": "Centro",
-    "why": "A banda paulistana Surto Coletivo divide a noite com Cranqz e Desculpa, com feira e exposição de arte. Av. Hercílio Luz, 455.",
-    "url": "https://underfloripa.com.br/agenda/surto-coletivo-cranqz-desculpa-florianopolis/",
-    "src": "Under Floripa (agenda e serviço do show)",
+    "why": "A banda paulistana Surto Coletivo divide a noite com Cranqz e Desculpa, com feira e exposição de arte. Av. Hercílio Luz, 455. A venda marca 18h; o Under Floripa informa portas às 22h.",
+    "url": "https://cheers.com.br/evento/lodo-larva-em-surto-coletivo-cranqz-desculpa-feiras-e-exibicoes-no-o-baixo-centro-39537",
+    "src": "Cheers (venda de ingressos) e Under Floripa",
     "ver": "imprensa",
     "base": 2,
     "tags": [
       "alternativo"
     ],
     "added": "2026-12-28T07:04",
-    "updated": "2026-12-28T07:04",
+    "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote, segundo o Under Floripa. Venda na Cheers. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "1º lote. Taxa de R$ 2,00 à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "warlock-corpse-desgosto-05-02",
@@ -5945,8 +5967,8 @@
     "venue": "Desgosto",
     "area": "Centro",
     "why": "Projeto de dungeon synth e black metal de Nikita Bondarenko, do Cazaquistão, na sexta-feira de Carnaval. Rua Padre Roma, 174.",
-    "url": "https://underfloripa.com.br/agenda/warlock-corpse-florianopolis/",
-    "src": "Under Floripa (agenda e serviço do show)",
+    "url": "https://101tickets.com.br/events/details/Warlock-Corpse-Florianopolis",
+    "src": "101 Tickets (venda de ingressos) e Under Floripa",
     "ver": "imprensa",
     "base": 2,
     "tags": [
@@ -5955,11 +5977,12 @@
       "metal"
     ],
     "added": "2026-12-28T07:04",
-    "updated": "2026-12-28T07:04",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": "Ingressos a partir de R$ 80,00 segundo o Under Floripa, que não diz se é inteira. Venda na 101 Tickets. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 160,00",
+    "pnote": "1º lote. Meia ou entrada com 1 kg de alimento R$ 80,00. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   },
   {
     "id": "australian-crawl-life-club-07-08",
@@ -5967,12 +5990,12 @@
     "cat": "Show",
     "start": "2027-08-07",
     "end": "2027-08-07",
-    "time": "Abertura 19h. 18+",
+    "time": "Abertura 19h, show 21h. 18+",
     "venue": "Life Club Floripa",
     "area": "Vargem Pequena",
     "why": "Show da banda Australian Crawl no Life Club, na SC-401, 14525.",
-    "url": "https://underfloripa.com.br/agenda/australian-crawl/",
-    "src": "Under Floripa (agenda e serviço do show)",
+    "url": "https://q2ingressos.com.br/events/australian-crawl-florianopolis",
+    "src": "Q2 Ingressos (venda de ingressos) e Under Floripa",
     "ver": "imprensa",
     "base": 3,
     "tags": [
@@ -5980,10 +6003,11 @@
       "rock"
     ],
     "added": "2026-12-28T07:04",
-    "updated": "2026-12-28T07:04",
+    "updated": "2026-12-28T14:31",
     "free": false,
-    "inteira": null,
-    "pnote": "Preço não aparece na página. Venda na Q2 Ingressos. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 782,22",
+    "pnote": "Pista, 2º lote. Solidário R$ 431,11 e meia R$ 391,11. Taxas à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "checado": "2026-12-28",
+    "compra": "2026-12-28"
   }
 ]

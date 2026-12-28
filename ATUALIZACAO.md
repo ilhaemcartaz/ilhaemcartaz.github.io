@@ -22,7 +22,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 - Em toda rodada, procure pelo menos uma fonte que ainda não esteja no cadastro: site ou agenda de teatro, centro cultural, museu, galeria, casa de show, grupo de teatro, universidade, prefeitura, produtora, bilheteria ou veículo local. Comece por teatro.
 - Comece pelas referências do dono: cada link que ele enviou aponta para uma casa, uma produtora e uma bilheteria. Procure a agenda de cada uma e o que mais publicam na Grande Florianópolis.
 - Pensa no Evento, Sympla e Blueticket só mostram preço no navegador. Para achar a venda de um evento visto em agregador, busque o nome da casa em pensanoevento.com.br/eventos/busca?q= e em blueticket.com.br/shows.
-- Ticketmaster, Eventim e Shotgun recusam navegador automático. Não insista: busque a data no site da casa e horário e preço na imprensa.
+- Ticketmaster e Shotgun recusam a leitura simples, mas costumam abrir no navegador (abriram em 28/12/2026): tente uma vez por rodada. Se recusarem, e no caso da Eventim, não insista: busque a data no site da casa e horário e preço na imprensa.
 - Caminhos: o local de um evento encontrado, links de agenda nas páginas visitadas, buscas por bairro ou por tipo de espaço.
 - Só entra fonte que você abriu, que publica eventos presenciais da Grande Florianópolis e que teve programação nos últimos 6 meses. Use o endereço da página de agenda, não a página inicial, quando houver.
 - Não entram: sites que exigem login, redes sociais, cópias de outros agregadores e páginas suspeitas.
@@ -32,7 +32,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 
 ## Regras de verificação
 - **O que pode aparecer no site (obrigatória).** O principal é: nome, data, local, horário e a certeza de que o evento está de pé. Se qualquer um deles não puder ser confirmado, use `ver: "confirmar"`. A página esconde sozinha todo evento com `confirmar`; ele continua em `events.json` e as marcações das pessoas ficam guardadas.
-  - Faltou só o preço: o evento aparece, com `inteira: null`. A página avisa que o valor não foi encontrado.
+  - Faltou só o preço, mesmo depois de abrir a página de compra: o evento aparece, com `inteira: null`. A página avisa que o valor não foi encontrado.
   - Link fora do ar ("evento não encontrado", 404, 410): procure outra fonte na mesma rodada. Achou, troque `url` e `src`. Não achou, `ver: "confirmar"`. Nunca deixe no ar um evento cujo link não abre.
   - Única exceção de horário: festival de vários dias com datas publicadas no site oficial. Aparece com `"A confirmar"` no horário.
   - Evento novo sem o principal confirmado pode ser gravado com `confirmar`, para ser buscado todo dia, sem aparecer.
@@ -40,13 +40,23 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 - **Conferência dupla (obrigatória, vale para todos os eventos).** Nenhuma informação entra ou continua no ar com uma leitura só. Confira nome, data, horário, local, preço e situação (confirmado, mudou, adiado, cancelado, esgotado):
   1. **Primeira conferência:** rode `python3 ferramentas/conferir.py`. Ele abre o link de todos os eventos futuros, mostra os que saíram do ar, separa os que vencem no dia e compara nome, data e horário com a página de origem. Resolva tudo o que sair em LINK FORA DO AR e leia tudo o que sair em DIVERGE ou LER À MÃO. Se ele não tiver acesso à internet, abra as páginas uma a uma.
   2. **Segunda conferência:** depois de editar, releia a fonte e compare de novo com o que ficou gravado, campo por campo. Sempre que houver, use outra fonte: a agenda da própria casa, a bilheteria ou a imprensa. A página da casa no Pensa no Evento mostra todas as datas de uma vez.
-  3. **Prazos:** evento de hoje até depois de amanhã, todo dia. Os demais, a cada 7 dias. Os "a confirmar", todo dia.
-  4. Grave em `checado` a data (`AAAA-MM-DD`) em que as duas conferências foram feitas de verdade. Nunca grave sem ter lido. O validador reprova a rodada quando algum prazo vence.
-  5. **Fontes que discordam:** vale a casa ou a página de venda oficial. Se não der para decidir, use `ver: "confirmar"` e explique em `why`.
-  6. **Página que saiu do ar, ou evento que sumiu da agenda da casa:** mude para `ver: "confirmar"` (sai da vista) e anote o motivo em `why`. Só escreva "Cancelado: " com aviso da casa, do artista ou da produção.
-  7. **Site que recusa a leitura:** não insista. Procure outra fonte. Se nenhuma confirmar até o prazo, mude para `ver: "confirmar"`.
+  3. **Página de compra (obrigatória, para todos os eventos).** Valor, entrada gratuita e esgotado só valem depois de lidos na página de compra ou de retirada do ingresso. Notícia e agenda de terceiros servem para achar o evento, não para confirmar o valor:
+     - Abra a página do evento. Se ela não mostra o valor, procure o botão de compra ("Comprar", "Ingressos", "Garanta seu ingresso", "Retirar ingresso") e siga até a página onde os valores aparecem. Se os setores vierem fechados, abra um por um. Nunca coloque ingresso no carrinho, não entre em conta e não preencha dados.
+     - Muitas páginas só mostram o valor no navegador. Não conclua que não há preço pela leitura simples: abra no navegador e olhe a tela.
+     - Leia todos os lotes: qual é a inteira à venda agora, se há meia ou solidário, se algum está esgotado e se todos estão. "A partir de" em notícia costuma ser a meia: confira.
+     - `inteira` é o valor sem a taxa. Se a página só mostra o valor com a taxa, use esse e diga em `pnote`.
+     - Leia também data, horário e local na página de compra. Se ela discordar da notícia, vale a página de compra.
+     - Aponte `url` para a página de compra, para a pessoa chegar direto aos ingressos. Se ela recusa leitura automática, mantenha o link que abre e diga em `pnote` onde comprar.
+     - Exposição e museu sem venda: procure a página de visitação do próprio espaço.
+     - `inteira: null` só depois de tudo isso. Grave em `compra` a data (`AAAA-MM-DD`) dessa busca e explique em `pnote` o que a página mostrou. Refaça a busca a cada 7 dias. O validador reprova sem isso.
+     - Exemplo de 28/12/2026: a notícia dizia que o show do Dazaranha era pago. No Sympla o ingresso era gratuito, com 1 kg de alimento, e estava esgotado.
+  4. **Prazos:** evento de hoje até depois de amanhã, todo dia. Os demais, a cada 7 dias. Os "a confirmar", todo dia.
+  5. Grave em `checado` a data (`AAAA-MM-DD`) em que as duas conferências foram feitas de verdade. Nunca grave sem ter lido. O validador reprova a rodada quando algum prazo vence.
+  6. **Fontes que discordam:** vale a casa ou a página de venda oficial. Se não der para decidir, use `ver: "confirmar"` e explique em `why`.
+  7. **Página que saiu do ar, ou evento que sumiu da agenda da casa:** mude para `ver: "confirmar"` (sai da vista) e anote o motivo em `why`. Só escreva "Cancelado: " com aviso da casa, do artista ou da produção.
+  8. **Site que recusa a leitura:** não insista. Procure outra fonte. Se nenhuma confirmar até o prazo, mude para `ver: "confirmar"`.
 - Abra a página de cada evento novo antes de incluir. Resultado de busca não basta.
-- Data, horário, local e preço só entram se estiverem escritos na página. Não deduza. Sem horário: `"A confirmar"` e `ver: "confirmar"`. Sem preço: `inteira: null`.
+- Data, horário, local e preço só entram se estiverem escritos na página. Não deduza. Sem horário: `"A confirmar"` e `ver: "confirmar"`. Sem preço nem na página de compra: `inteira: null`.
 - `ver`: `oficial` (site do espaço, do órgão ou do artista), `imprensa` (veículo, página de venda ou agregador), `confirmar` (só uma listagem, ou falta local ou horário).
 - Agregador que reproduz o post da própria casa, do artista ou da produção com a data e o local, e informa o horário, vale como `imprensa`.
 - **Checagem diária dos "a confirmar" (obrigatória).** Em toda rodada, qualquer que seja o dia da semana e antes de procurar eventos novos, cheque um por um todos os eventos que ainda não passaram, inclusive os que estão fora da vista, e que têm `ver: "confirmar"` ou "A confirmar" no horário:
@@ -70,7 +80,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 - `esgotado`: ponha `true` só quando a página de venda mostra **todos** os ingressos esgotados. Um lote ou setor esgotado não conta (vai em `pnote`). A lista mostra a etiqueta "Esgotado". Se voltar a ter ingresso, tire o campo. Confira de novo em toda rodada.
 - Entrada solidária sem preço (só 1 kg de alimento): `free: true`, `inteira: null`, e o alimento em `pnote`.
 - `cat`: `Teatro`, `Show` ou `Exposição`. Exposição sem fim informado: `end: null`. Show de um dia: `end` igual a `start`.
-- Campos: `id, name, cat, start, end, time, venue, area, why, url, src, ver, base, tags, added, updated, free, inteira, pnote`. `base` é a relevância de 1 a 5. `checado` é a data da última conferência dupla. `area` é o bairro, ou `Florianópolis` se não informado.
+- Campos: `id, name, cat, start, end, time, venue, area, why, url, src, ver, base, tags, added, updated, free, inteira, pnote`. `base` é a relevância de 1 a 5. `checado` é a data da última conferência dupla. `compra` é a data da última busca do valor na página de compra, obrigatória em evento sem valor. `area` é o bairro, ou `Florianópolis` se não informado.
 - Reaproveite nomes de local, bairros e tags que já existem.
 - `why`: uma ou duas frases com fatos da página (quem, o quê, por que é diferente). Sem elogio vazio e sem copiar o texto da fonte.
 - Texto em português do Brasil, sem travessão longo e sem emojis. Links sem `utm_`.
