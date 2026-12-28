@@ -12,7 +12,7 @@ def data(v):
     try: return isinstance(v, str) and len(v) == 10 and bool(D.date.fromisoformat(v))
     except ValueError: return False
 OB = 'id name cat start end time venue area why url src ver base tags added updated free inteira pnote'.split()
-OP = 'photo imgSrc imgUrl photoKind photoPos checado'.split()
+OP = 'photo imgSrc imgUrl photoKind photoPos checado esgotado'.split()
 ids, chave = set(), {}
 for e in ev:
     i = e.get('id', '?'); novo = i not in old
@@ -30,6 +30,7 @@ for e in ev:
         if e.get('ver') not in ('oficial', 'imprensa', 'confirmar'): x('ver inválido')
         if e.get('base') not in (1, 2, 3, 4, 5): x('base inválida')
         if not isinstance(e.get('free'), bool): x('free deve ser true ou false')
+        if 'esgotado' in e and e['esgotado'] is not True: x('esgotado só pode ser true; se voltou a ter ingresso, tire o campo')
         if not isinstance(e.get('tags'), list) or not all(isinstance(t, str) and t for t in e['tags']): x('tags inválidas')
         for k in ('start', 'end'):
             if e.get(k) is not None and not data(e[k]): x(f'{k} inválido')
