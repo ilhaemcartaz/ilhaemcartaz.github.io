@@ -452,7 +452,7 @@ dialog#evDlg,dialog#listDlg{border-radius:24px}
 </style>
 <style id="novo">
 /* ---------- desenho atual: página em faixas, topo com o mar e os sóis, agenda por dia ---------- */
-:root{--sand2:light-dark(#fde6cf,#1d4452);--sea1:light-dark(#c5e6ea,#2a6472);--sea2:light-dark(#a5ddd6,#1f5159);--sol:light-dark(#f7ab68,#eaa465);--solh:light-dark(#e8743b,#f28b50);--deepbg:light-dark(#1c3946,#0b1f27);--act:light-dark(#1c566d,#8fdad3);--acth:light-dark(#1c3946,#b5ece6);--brd:light-dark(#a9bfc7,#3f6875);--hair:light-dark(#ecdfd2,#24485a);--warn:light-dark(#a03320,#f7b5a6)}
+:root{--sand2:light-dark(#fde6cf,#1d4452);--sea1:light-dark(#c5e6ea,#2a6472);--sea2:light-dark(#a5ddd6,#1f5159);--deepbg:light-dark(#1c3946,#0b1f27);--act:light-dark(#1c566d,#8fdad3);--acth:light-dark(#1c3946,#b5ece6);--brd:light-dark(#a9bfc7,#3f6875);--hair:light-dark(#ecdfd2,#24485a);--warn:light-dark(#a03320,#f7b5a6)}
 body{padding:0;background:var(--sheet)}
 .sheet{max-width:none;border-radius:0;padding:0}
 .w{max-width:1296px;margin:0 auto;padding-left:24px;padding-right:24px}
@@ -470,10 +470,6 @@ body{padding:0;background:var(--sheet)}
 .dscroll{overflow-x:auto;margin:0 -24px;padding:0 24px;scrollbar-width:none}.dscroll::-webkit-scrollbar{display:none}
 .dias{display:grid;grid-template-columns:repeat(14,minmax(74px,1fr));gap:4px;height:336px;padding-bottom:20px}
 .dia{height:100%;padding:0;border:0;background:none;color:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
-.sois{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:3px;margin-bottom:-10px}
-.sois i{width:34px;height:34px;border-radius:50%;background:var(--sol)}
-.sois.mt i{width:15px;height:15px}
-.dia.hj .sois i,.dia[aria-pressed=true] .sois i{background:var(--solh)}
 .rot{position:relative;z-index:3;margin-top:34px;width:100%;padding:8px 2px;border-radius:12px;display:flex;flex-direction:column;align-items:center;transition:background .2s}
 .rot small{font-size:12px;font-weight:600;line-height:1.45;white-space:nowrap}
 .rot b{font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-.03em}
@@ -662,12 +658,10 @@ footer .logo{--logo2:#fffaf7}
 .cab .hero h1{max-width:none}
 /* dias: faixa compacta fora do hero */
 .sdias{padding-top:22px}
-.dias{height:auto;gap:8px;min-height:91px;padding-bottom:0;align-items:stretch}
+.dias{height:auto;gap:8px;min-height:69px;padding-bottom:0;align-items:stretch}
 .dia{height:auto;justify-content:flex-start}
-.rot{margin-top:0;height:100%;padding:10px 2px 11px;background:light-dark(#fdf6ee,#1a3640)}
+.rot{margin-top:0;height:100%;padding:12px 2px 13px;background:light-dark(#fdf6ee,#1a3640)}
 .dia.hj .rot{background:light-dark(#fdecda,#1f424e)}
-.sois,.sois.mt{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:3px;margin:8px 0 0;min-height:5px;max-width:46px}
-.sois i,.sois.mt i{width:5px;height:5px}
 .dia:hover .rot{background:light-dark(#d9edf4,#2f6a75)}.dia[aria-pressed=true] .rot{background:light-dark(#1c3946,#fffaf7)}
 nav.w{padding-top:18px}
 @media(max-width:600px){.cab .hero{--pt:28px;--pb:78px;--hh:330px;border-radius:24px}.cab .hero .sub{font-size:14px}}
@@ -1459,10 +1453,10 @@ $('atal').addEventListener('click',ev=>{
   a[3](F,!a[2](F));if(a[0]!=='free')F.from=F.to='';syncControls();render();snap();
 });
 function renderDias(){
-  const t=todayStr(),box=$('dias'),L=EV.filter(e=>dated(e)&&match(e,F,'when'));
+  /* a quantidade é lida em voz alta (aria-label); é a mesma da lista que o toque no dia mostra */const t=todayStr(),box=$('dias');
   keep(box,()=>{box.innerHTML=Array.from({length:14},(_,i)=>{
-    const d=addDays(t,i),n=L.filter(e=>e.start<=d&&e.end>=d).length,on=F.when==='d:'+d,q=n===1?'1 evento':n+' eventos';
-    return `<button type="button" class="dia${i?'':' hj'}" data-dia="${d}" aria-pressed="${on}" aria-label="${i?wdOf(d):'Hoje'}, ${dayLong(d)}: ${q}"><span class="rot" aria-hidden="true"><small>${i?wdOf(d):'hoje'}</small><b>${d.slice(8)}</b><span class="sois">${'<i></i>'.repeat(Math.min(n,12))}</span></span></button>`}).join('')});
+    const d=addDays(t,i),n=visible({...F,when:'d:'+d}).length,on=F.when==='d:'+d,q=n===1?'1 evento':n+' eventos';
+    return `<button type="button" class="dia${i?'':' hj'}" data-dia="${d}" aria-pressed="${on}" aria-label="${i?wdOf(d):'Hoje'}, ${dayLong(d)}: ${q}"><span class="rot" aria-hidden="true"><small>${i?wdOf(d):'hoje'}</small><b>${d.slice(8)}</b></span></button>`}).join('')});
 }
 function typeCover(e){
   const h=hash(e.venue),x=[74,82,66,88][h%4],y=[58,64,54,70][(h>>>3)%4],w=(h>>>6)%3;
