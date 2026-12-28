@@ -78,7 +78,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 
 ## status.json
 - `conferido`: data da conferência (`AAAA-MM-DD`), mesmo quando nada mudou.
-- `atualizado`: data e hora de São Paulo (`AAAA-MM-DDTHH:MM`) do fim da rodada. Aparece na página como "Última atualização". Preencha logo antes de enviar, sempre que mudar `conferido`, mesmo sem evento novo.
+- `atualizado`: data e hora de São Paulo (`AAAA-MM-DDTHH:MM`) do fim da rodada. Aparece na página como "Última atualização". Preencha logo antes de enviar, sempre que mudar `conferido`, mesmo sem evento novo, e em **qualquer** ajuste de `events.json`, até de um evento só (preço, etiqueta, horário). O `validar.py` recusa o envio se a agenda mudar e este horário não.
 - `curadoria`: registro interno sobre a programação dos teatros (não aparece mais na página). Atualize quando deixar de ser verdade.
 
 ## Antes de enviar
