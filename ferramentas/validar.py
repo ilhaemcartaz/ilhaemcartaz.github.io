@@ -57,6 +57,9 @@ at = st.get('atualizado')
 if not re.fullmatch(r'\d{4}-\d\d-\d\dT([01]\d|2[0-3]):[0-5]\d', str(at)) or not data(at[:10]): err.append('status.json: atualizado fora do formato AAAA-MM-DDTHH:MM')
 elif at > hoje: err.append('status.json: atualizado está no futuro (use a hora de São Paulo)')
 elif data(st.get('conferido')) and at[:10] < st['conferido']: err.append('status.json: atualizado é anterior a conferido')
+# regra: mudou a agenda, muda o horário do rodapé, mesmo em ajuste pequeno ou em manutenção
+ats = json.loads(git('show', 'origin/main:status.json')).get('atualizado') or ''
+if ev != list(old.values()) and str(at) <= ats: err.append(f'status.json: events.json mudou, mas o horário do rodapé continua {ats}; ponha em atualizado a hora de agora')
 # conferência dupla: todo evento que ainda não passou tem prazo para ser lido de novo
 if data(st.get('conferido')):
     c0 = st['conferido']; mais = lambda k: (D.date.fromisoformat(c0) + D.timedelta(k)).isoformat()
