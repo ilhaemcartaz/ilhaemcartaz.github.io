@@ -532,8 +532,10 @@ main.w{padding-top:0;padding-bottom:64px}main.w::before{content:"";display:block
 .bk[aria-pressed=true] .ic{fill:currentColor}
 .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:30px 20px}
 .cz{position:relative;display:flex;flex-direction:column}
-.cz .ph{aspect-ratio:1;border-radius:18px;cursor:pointer}
+/* mesma altura da imagem da grade */
+.cz .ph{aspect-ratio:auto;height:165px;border-radius:18px;cursor:pointer}
 .cz h3{margin-top:12px;font:700 18px/1.28 var(--head);letter-spacing:-.015em;cursor:pointer}
+.cz .falta{bottom:auto;top:10px}
 .cz .bmk{width:44px;height:44px;top:8px;right:8px;background:light-dark(#fffaf7,#132f39);color:var(--act)}
 .cz .bmk .ic{width:19px;height:19px}
 .cz .bmk[aria-pressed=true]{background:var(--act);color:var(--onact)}
@@ -546,7 +548,8 @@ main.w{padding-top:0;padding-bottom:64px}main.w::before{content:"";display:block
 .ln h3{font:700 16px/1.3 var(--head);letter-spacing:-.01em;cursor:pointer}
 .ln .mt{font-size:14px;margin-top:4px}
 @media(max-width:380px){.ln{gap:12px}.ln .ph{width:80px;height:80px;border-radius:12px}.ln h3{font-size:16px}}
-.cz .tcv .sn,.ln .tcv .sn{transform:translateX(-72px)}.cz .tcv .w1,.ln .tcv .w1{opacity:.5}.cz .tcv .w2,.ln .tcv .w2{opacity:.85}.cz .tv{width:auto;max-width:calc(100% - 76px)}
+
+.ln .tcv .sn{transform:translateX(-72px)}.cz .tcv .w1,.ln .tcv .w1{opacity:.5}.cz .tcv .w2,.ln .tcv .w2{opacity:.85}.cz .tv{width:auto;max-width:calc(100% - 76px)}
 /* depois */
 .depois{background:var(--deepbg);color:#fffaf7}
 .depois .w{padding-top:64px;padding-bottom:72px}
@@ -594,7 +597,7 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 #out.ag{gap:52px}.sa,.sc{flex-basis:100%}
 .dg{flex-direction:column;gap:4px}.dh2{flex:none;display:flex;align-items:baseline;gap:10px;padding:0}
 .rw{padding-left:0;padding-right:0}.hr{flex-basis:56px}
-.cg{grid-template-columns:1fr 1fr;gap:26px 14px}.cz h3{font-size:16px}.cz .tv{font-size:14px}
+.cg{grid-template-columns:1fr 1fr;gap:26px 14px}.cz .ph{height:132px}.cz .falta{top:auto;left:8px;bottom:8px;padding:2px 7px;font-size:12px}.cz h3{font-size:16px}.cz .tv{font-size:14px}
 .dph{height:132px}.dbd{padding:20px 20px 24px;gap:20px}
 .dinfo{grid-template-columns:1fr;gap:16px}
 }
