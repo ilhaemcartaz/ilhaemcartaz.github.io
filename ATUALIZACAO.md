@@ -2,7 +2,7 @@
 
 Endereço do site: **https://ilhaemcartaz.com.br/** (dados em https://ilhaemcartaz.com.br/events.json). O endereço antigo, ilhaemcartaz.github.io, só redireciona: confira a publicação sempre no novo.
 
-Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, se necessário, `img/`. Nunca altere `index.html`, `servico/` ou `ferramentas/`.
+Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `agenda-completa/index.html`, `sitemap.xml` e, se necessário, `img/`. `agenda-completa/index.html` e `sitemap.xml` são gerados: nunca edite à mão. Nunca altere `index.html`, `servico/` ou `ferramentas/`.
 
 ## O que entra
 - Eventos presenciais em Florianópolis de **teatro, shows e exposições**. Vizinhas (São José, Palhoça) só para atração de destaque.
@@ -92,4 +92,6 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json` e, s
 - `curadoria`: registro interno sobre a programação dos teatros (não aparece mais na página). Atualize quando deixar de ser verdade.
 
 ## Antes de enviar
+Depois da última mudança em `events.json` ou `status.json`, rode `python3 ferramentas/paginas.py`. Ele refaz `agenda-completa/` (a lista em texto que os buscadores e as ferramentas de IA leem) e o `sitemap.xml`. Envie os dois junto com a agenda.
+
 Rode `python3 ferramentas/validar.py`. Se falhar, corrija os dados, não o validador. Se não der para corrigir, não envie nada e avise.

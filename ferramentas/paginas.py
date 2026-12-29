@@ -1,6 +1,7 @@
 """Páginas por assunto (gratis/, hoje/, fim-de-semana/), geradas a partir do index.html.
 São a mesma página, com título, endereço e filtro próprios; os eventos vêm sempre do mesmo events.json.
-Rode depois de mudar o index.html: python3 ferramentas/paginas.py   (com --conferir, só avisa se estão desatualizadas)"""
+Gera ainda agenda-completa/ (igual à home, com os eventos escritos no código) e o sitemap.xml.
+Rode depois de mudar o index.html, o events.json ou o status.json: python3 ferramentas/paginas.py   (com --conferir, só avisa se estão desatualizadas)"""
 import html, json, pathlib, re, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://ilhaemcartaz.com.br/'
@@ -12,6 +13,9 @@ PAGINAS = {
     'fim-de-semana': dict(titulo='O que fazer no fim de semana em Florianópolis', h1='Fim de semana <br>em Florianópolis', sub='Programação cultural de sexta a domingo', f={'when': 'weekend'},
                           desc='Shows, teatro e exposições deste fim de semana em Florianópolis, de sexta a domingo, com horário, local e preço.'),
 }
+# igual à home para quem abre (mesmo título, topo e agenda; o canonical aponta para a home), mas com os eventos já escritos no código,
+# para as ferramentas de IA e os buscadores que não rodam a agenda. Fica fora do sitemap; a home aponta para ela num <noscript>.
+LISTA = 'agenda-completa'
 
 def gera(t, slug):
     p = PAGINAS[slug]; url = f'{SITE}{slug}/'; tit = html.escape(p['titulo'] + ' | Ilha em Cartaz'); desc = html.escape(p['desc'])
@@ -30,15 +34,61 @@ def gera(t, slug):
     troca(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script>')
     troca(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{p["h1"]}</h1>', 1)
     troca(r'const PG=null;', 'const PG=' + json.dumps({**{k: p[k] for k in ('h1', 'sub', 'f')}, 'url': f'/{slug}/'}, ensure_ascii=False, separators=(',', ':')) + ';', 1)
+    return raiz(t)
+
+def raiz(t):
     # a página fica numa pasta: os caminhos passam a partir da raiz
     t = re.sub(r'''(?<=["'`])img/''', '/img/', t)
     t = re.sub(r"fetch\('(events|status|anuncios)\.json'", r"fetch('/\1.json'", t)
     return t
 
+def completa(t):
+    ler = lambda n: json.loads((R / n).read_text('utf-8')); txt = lista(ler('events.json'), ler('status.json'))
+    t, n = re.subn(r'(?<=<div id="out" class="grid" tabindex="-1">)<noscript>.*?</noscript>', lambda m: txt, t, flags=re.S); assert n == 1, n
+    return raiz(t)
+
+MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
+SEM = 'segunda terça quarta quinta sexta sábado domingo'.split()
+
+# a lista em texto: a agenda de verdade entra no lugar dela assim que a página abre
+def lista(eventos, status):
+    import datetime as D
+    E = lambda s: html.escape(str(s), quote=True); hoje = status['conferido']
+    d = lambda s: D.date.fromisoformat(s)
+    curto = lambda s: f'{d(s).day} de {MES[d(s).month - 1]}' + (f' de {s[:4]}' if s[:4] != hoje[:4] else '')
+    # a mesma regra da agenda: sem o principal confirmado, não aparece; o que passou também não
+    ev = [e for e in eventos if e['ver'] != 'confirmar' and (e.get('end') or '9999') >= hoje]
+    # como na agenda: tem dia marcado o que começa e termina em até 7 dias; o resto fica em cartaz
+    marcado = lambda e: bool(e.get('start') and e.get('end')) and (d(e['end']) - d(e['start'])).days <= 7
+    cartaz = sorted((e for e in ev if not marcado(e)), key=lambda e: (e.get('end') or '9999', e['name']))
+    datas = sorted((e for e in ev if marcado(e)), key=lambda e: (e['start'], e['name']))
+    def quando(e):
+        if not marcado(e):
+            ini = f"A partir de {curto(e['start'])}. " if e.get('start') and e['start'] > hoje else ''
+            return ini + (f"Até {curto(e['end'])}" if e.get('end') else 'Sem data de término')
+        return curto(e['start']) + (f" a {curto(e['end'])}" if e.get('end') and e['end'] != e['start'] else '')
+    def preco(e):
+        p = 'Gratuito' if e.get('free') else e.get('inteira') or 'Valor não encontrado'
+        return p[0].upper() + p[1:] + ('. Esgotado' if e.get('esgotado') else '')
+    def item(e):
+        return (f'<li><h4><a href="/#evento={E(e["id"])}">{E(e["name"])}</a></h4><p class="d">{E(quando(e))}. {E(e["time"])}</p>'
+                f'<p>{E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</p><p>{E(e["why"])}</p><p class="f">Fonte: <a href="{E(e["url"])}" rel="noopener">{E(e["src"])}</a></p></li>')
+    corpo = ''; mes = dia = None
+    for e in datas:
+        s = max(e['start'], hoje)
+        if s[:7] != mes: corpo += ('</ul>' if dia else '') + f'<h2>{MES[int(s[5:7]) - 1].capitalize()} de {s[:4]}</h2>'; mes = s[:7]; dia = None
+        if s != dia: corpo += ('</ul>' if dia else '') + f'<h3>{SEM[d(s).weekday()].capitalize()}, {curto(s)}</h3><ul>'; dia = s
+        corpo += item(e)
+    corpo += '</ul>' if dia else ''
+    return (f'<div class="lt"><p>{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.</p>{corpo}<h2>Em cartaz</h2><ul>{"".join(map(item, cartaz))}</ul></div>')
+
+def mapa(status):
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f' <url><loc>{SITE}{s}</loc><lastmod>{status["atualizado"]}:00-03:00</lastmod></url>\n' for s in ['', *(f'{k}/' for k in PAGINAS)]) + '</urlset>\n'
+
 if __name__ == '__main__':
     base = (R / 'index.html').read_text('utf-8'); velhas = []
-    mapa = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f' <url><loc>{SITE}{s}</loc></url>\n' for s in ['', *(f'{k}/' for k in PAGINAS)]) + '</urlset>\n'
-    for arq, novo in [(R / s / 'index.html', gera(base, s)) for s in PAGINAS] + [(R / 'sitemap.xml', mapa)]:
+    st = json.loads((R / 'status.json').read_text('utf-8'))
+    for arq, novo in [(R / s / 'index.html', gera(base, s)) for s in PAGINAS] + [(R / LISTA / 'index.html', completa(base)), (R / 'sitemap.xml', mapa(st))]:
         if not arq.exists() or arq.read_text('utf-8') != novo:
             velhas.append(str(arq.relative_to(R)))
             if '--conferir' not in sys.argv: arq.parent.mkdir(exist_ok=True); arq.write_text(novo, 'utf-8')

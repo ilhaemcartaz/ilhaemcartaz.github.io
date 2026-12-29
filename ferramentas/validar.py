@@ -84,7 +84,7 @@ if data(st.get('conferido')):
             if not (e.get('pnote') or '').strip(): err.append(f"{e.get('id')}: sem valor; diga em pnote o que a página de compra mostrou")
 if not isinstance(st.get('curadoria'), str) or not 20 < len(st['curadoria']) < 400 or '\u2014' in st['curadoria']: err.append('status.json: curadoria inválida')
 mud = [l[3:] for l in git('status', '--porcelain', '-uall').splitlines()] + git('diff', '--name-only', 'origin/main', 'HEAD').split()
-fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json') and not m.startswith('img/')})
+fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json', 'sitemap.xml', 'agenda-completa/index.html') and not m.startswith('img/')})
 if fora and '--manutencao' not in sys.argv: err.append(f'arquivos que não podem mudar: {fora}')
 try:
     fo = json.loads((R / 'fontes.json').read_text('utf-8')); vu = set()
@@ -104,6 +104,11 @@ try:
     if len(fo) < len(fv): err.append('fontes apagadas')
 except Exception as e:
     err.append(f'fontes.json inválido: {e}')
+# a lista em texto (lida por buscadores e ferramentas de IA) tem de mostrar a mesma agenda
+try:
+    sys.path.insert(0, str(R / 'ferramentas')); import paginas
+    if (R / paginas.LISTA / 'index.html').read_text('utf-8') != paginas.completa((R / 'index.html').read_text('utf-8')) or (R / 'sitemap.xml').read_text('utf-8') != paginas.mapa(st): err.append('agenda-completa/ ou sitemap.xml desatualizado: rode python3 ferramentas/paginas.py e envie os dois')
+except Exception as e: err.append(f'agenda-completa/: {e!r}')
 if err: print('REPROVADO'); print('\n'.join('- ' + m for m in err)); sys.exit(1)
 nov = [i for i in ids if i not in old]; alt = [e['id'] for e in ev if e['id'] in old and e != old[e['id']]]
 print(f'APROVADO: {len(ev)} eventos, {len(nov)} novos, {len(alt)} alterados')
