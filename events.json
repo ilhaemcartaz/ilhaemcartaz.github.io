@@ -99,9 +99,9 @@
     "added": "2026-12-21",
     "free": false,
     "inteira": "R$ 180,00",
-    "pnote": "Valor do 3º lote na Articket, mais R$ 27,00 de taxas. Meia R$ 90,00 mediante 1 kg de alimento. Outra fonte indicava R$ 70,00 a R$ 140,00; os lotes mudam.",
+    "pnote": "Valor do 3º lote na Articket, mais R$ 27,00 de taxas. Meia R$ 90,00 mediante 1 kg de alimento. Outra fonte indicava R$ 70,00 a R$ 140,00; os lotes mudam. Visto em 29/12/2026.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "natal-dazaranha",
@@ -253,7 +253,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "juarez-machado-mis",
@@ -322,7 +322,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "mulheres-acervo-masc",
@@ -347,7 +347,7 @@
     "free": true,
     "inteira": null,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "damiana-bregalda-mis",
@@ -371,7 +371,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "raizes-reflexos-cic",
@@ -417,7 +417,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "tchello-casa-literatura",
@@ -441,7 +441,7 @@
     "free": true,
     "inteira": null,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "bruna-foss-celula",
@@ -570,7 +570,7 @@
     "added": "2026-12-21T12:00",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "presepios-cic",
@@ -593,7 +593,7 @@
     "added": "2026-12-21T12:00",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "museu-florianopolis",
@@ -616,9 +616,9 @@
     "added": "2026-12-21T12:00",
     "free": false,
     "inteira": "R$ 12,00",
-    "pnote": "Valor da inteira; meia R$ 6,00 (Sesc). A página informa \"de 1º de dezembro a 28 de fevereiro\" sem dizer o ano.",
+    "pnote": "Valor da inteira; meia R$ 6,00 (Sesc). A página informa \"de 1º de dezembro a 28 de fevereiro\" sem dizer o ano. Visto em 29/12/2026.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "maratona-cultural-2027",
@@ -644,7 +644,7 @@
     "free": true,
     "pnote": null,
     "inteira": null,
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "muitas-maos-bpsc",
@@ -668,7 +668,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "tradicoes-natalinas-ufsc",
@@ -693,7 +693,7 @@
     "free": true,
     "pnote": "Gratuita, segundo a página da SeCArte/UFSC.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "wailers-pato-banton-john-bull",
@@ -877,7 +877,7 @@
   },
   {
     "id": "john-bull-rappa-natiruts-29-12",
-    "name": "Especial O Rappa x Natiruts, com Banda Lado A Lado B",
+    "name": "Especial O Rappa x Natiruts, com Banda Lado B Lado A",
     "cat": "Show",
     "start": "2026-12-29",
     "end": "2026-12-29",
@@ -886,9 +886,9 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "why": "Tributo a O Rappa e Natiruts pela Banda Lado A Lado B, com convidados, no John Bull.",
-    "url": "https://meaple.com.br/johnbullfloripa/especial-o-rappa-x-natiruts-com-a-banda-lado-a-lado-b",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 (lote 2) e solidário R$ 55,00 com 1 kg de alimento (lote 3). Taxa de 12,5% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "why": "Tributo a O Rappa e Natiruts pela Banda Lado B Lado A, com convidados, no John Bull.",
+    "url": "https://meaple.com.br/johnbullfloripa/especial-o-rappa-x-natiruts-com-a-banda-lado-b-lado-a",
     "src": "Meaple (venda de ingressos do John Bull)",
     "ver": "imprensa",
     "base": 2,
@@ -899,8 +899,8 @@
       "reggae"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-23T00:06",
-    "checado": "2026-12-28"
+    "updated": "2026-12-29T07:04",
+    "checado": "2026-12-29"
   },
   {
     "id": "john-bull-pre-reveillon-ed1000sons-30-12",
@@ -913,7 +913,7 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 28/12/2026.",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 29/12/2026.",
     "why": "Pré-réveillon no John Bull com Ed1000sons e banda, no projeto Eu Só Quero Amar.",
     "url": "https://meaple.com.br/johnbullfloripa/pre-reveillon-com-ed1000sons-eu-so-quero-amar",
     "src": "Meaple (venda de ingressos do John Bull)",
@@ -926,7 +926,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T00:06",
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "john-bull-rock-90-2000-02-01",
@@ -939,7 +939,7 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 24/12/2026.",
+    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 29/12/2026.",
     "why": "Noite de rock dos anos 90 e 2000 no John Bull, com as bandas Jah Eh e O Fluxo.",
     "url": "https://meaple.com.br/johnbullfloripa/rock-anos-90-e-2000-banda-jah-eh",
     "src": "Meaple (venda de ingressos do John Bull)",
@@ -952,7 +952,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-24"
+    "checado": "2026-12-29"
   },
   {
     "id": "hirax-ratos-de-porao-rattus-john-bull",
@@ -1108,8 +1108,8 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "pnote": "Pista com open bar e shows. Com jantar no bistrô ou mesa de apoio R$ 1.100,00, com jantar e mesa no mezanino R$ 1.500,00. Taxa de 10% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Pista com open bar e shows, 2º lote, com 3 unidades na leitura; o 3º custa R$ 600,00. Com jantar no bistrô ou mesa de apoio R$ 1.100,00, com jantar e mesa no mezanino R$ 1.500,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "franz-ed1000sons-08-01",
@@ -1211,7 +1211,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "delfino-146-arele-comadres-12-01",
@@ -1374,7 +1374,7 @@
     "venue": "Nidus",
     "area": "Rio Tavares",
     "free": false,
-    "inteira": "R$ 70,00",
+    "inteira": "R$ 80,00",
     "why": "R&B brasileiro da banda Reis do Nada, de Florianópolis. Cacau Porto abre às 19h e o DJ Koke fecha a noite a partir das 22h30.",
     "url": "https://www.pensanoevento.com.br/eventos/115308/reis-do-nada",
     "src": "Pensanoevento (venda de ingressos do Nidus)",
@@ -1386,9 +1386,9 @@
       "banda local"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-27T07:03",
-    "pnote": "Ingresso do 4º lote. Os anteriores esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "updated": "2026-12-29T07:04",
+    "pnote": "Ingresso do 5º lote. Os anteriores esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "garden-sextinha-mc-soul-samba-26-12",
@@ -1504,7 +1504,7 @@
     "venue": "Garden Family & Friends",
     "area": "Campeche",
     "free": false,
-    "inteira": "R$ 125,00",
+    "inteira": "R$ 135,00",
     "why": "Tarde e noite de pagode com o grupo Kamisa 10 e a participação de Vit, no Garden Family & Friends (Av. Campeche, 3050). Classificação 18 anos.",
     "url": "https://www.pensanoevento.com.br/eventos/114507/garden-apresenta-kamisa-10",
     "src": "Pensa no Evento (plataforma de venda)",
@@ -1515,9 +1515,9 @@
       "pagode"
     ],
     "added": "2026-12-21T12:00",
-    "pnote": "Ingresso do 6º lote. Os cinco primeiros esgotaram. Mesas e camarotes à parte. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "updated": "2026-12-26T07:00",
-    "checado": "2026-12-28"
+    "pnote": "Ingresso do 7º lote. Os seis primeiros esgotaram. Mesas e camarotes à parte. Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "updated": "2026-12-29T07:04",
+    "checado": "2026-12-29"
   },
   {
     "id": "michel-de-moraes-duo-balburdia-22-12",
@@ -1693,11 +1693,11 @@
       "música de câmara"
     ],
     "added": "2026-12-23T00:06",
-    "updated": "2026-12-23T00:06",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "R$ 138,00",
-    "pnote": "Inteira na zona B. Meia R$ 69,00 e entrada social R$ 96,60. A página anuncia ingressos a partir de R$ 53,50, sem dizer a zona. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "R$ 131,00",
+    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 65,50 e entrada social R$ 91,70. A página anuncia ingressos a partir de R$ 53,50. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "trip-to-deep-mahamudra-26-12",
@@ -1743,11 +1743,11 @@
       "música eletrônica"
     ],
     "added": "2026-12-23T00:06",
-    "updated": "2026-12-23T00:06",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "a partir de R$ 600,00",
-    "pnote": "Open bar, 4º lote: feminino R$ 600,00, masculino R$ 700,00. Com open food R$ 1.000,00 (3º lote). Taxa de 12% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 700,00",
+    "pnote": "Open bar, 5º lote: feminino R$ 700,00, masculino R$ 800,00. Com open food R$ 1.200,00 (4º lote). Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "museu-das-ilusoes-floripa-shopping",
@@ -1849,8 +1849,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "jazzinn-disco-funkzilla-02-01",
@@ -1875,8 +1875,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "jazz-room-nova-orleans-24-01",
@@ -1896,11 +1896,11 @@
       "jazz"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-23T00:11",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "R$ 135,00",
-    "pnote": "Meia R$ 67,50 e entrada social R$ 76,00. Sem taxa de reserva. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "R$ 150,00",
+    "pnote": "Meia R$ 74,00 e entrada social R$ 83,00. Sem taxa de reserva. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "raca-negra-arena-opus-20-02",
@@ -1998,11 +1998,11 @@
       "musical"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-23T00:11",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "a partir de R$ 25,00",
-    "pnote": "A página diz apenas \"a partir de\", sem informar se é inteira ou meia. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "inteira": "a partir de R$ 50,00",
+    "pnote": "Inteira popular nos setores Bronze, Prata, Prata Lateral e Camarote Ouro. Meia popular R$ 25,00. A página não abriu o valor dos outros setores. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "bruno-marrone-arena-opus-20-11",
@@ -2332,7 +2332,7 @@
     "free": true,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "dino-fonseca-stage-15-01",
@@ -2681,9 +2681,9 @@
     "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "a partir de R$ 740,00",
-    "pnote": "4º lote, com comida e bebida. Casal R$ 1.320,00, área VIP R$ 940,00 e casal VIP R$ 1.720,00. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "pnote": "4º lote, com comida e bebida. Casal R$ 1.320,00, área VIP R$ 940,00 e casal VIP R$ 1.720,00. Taxa de 15% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
   },
   {
     "id": "floripou-casa-dipraia-09-01",
@@ -3014,11 +3014,11 @@
       "rock"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "R$ 30,00",
+    "pnote": "2º lote. O 1º esgotou e o 3º custa R$ 40,00. Taxa de R$ 3,00 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "green-day-cover-sc-balburdia-30-12",
@@ -3043,8 +3043,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "funkzilla-balburdia-01-01",
@@ -3052,7 +3052,7 @@
     "cat": "Show",
     "start": "2027-01-01",
     "end": "2027-01-01",
-    "time": "Casa abre às 17h, show 21h, até meia-noite. 18+",
+    "time": "Casa abre às 17h, show 21h, até 1h. 18+",
     "venue": "Balbúrdia Cervejeira",
     "area": "Centro",
     "why": "Banda com mais de 20 anos de estrada abre o ano com clássicos da disco music.",
@@ -3065,11 +3065,11 @@
       "disco"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "dudu-fileti-balburdia-02-01",
@@ -3094,8 +3094,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. No 2º lote, R$ 30,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote. No 2º lote, R$ 30,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "vintage-cult-balburdia-03-01",
@@ -3119,8 +3119,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 10,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "rolling-stones-a-folha-balburdia-06-01",
@@ -3509,8 +3509,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "haikaiss-vila-dos-aracas-29-12",
@@ -3533,8 +3533,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "a partir de R$ 90,00",
-    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "atitude-67-vila-dos-aracas-30-12",
@@ -3554,11 +3554,11 @@
       "pagode"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "a partir de R$ 90,00",
-    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "inteira": "a partir de R$ 120,00",
+    "pnote": "Feminino R$ 120,00 no 4º lote, masculino R$ 120,00 no 3º, com poucas unidades. Taxa de 11% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "tz-da-coronel-vila-dos-aracas-02-01",
@@ -3579,11 +3579,11 @@
       "trap"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "a partir de R$ 90,00",
-    "pnote": "Feminino R$ 90,00 no 3º lote, masculino R$ 90,00 no 2º. Taxa de 11% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "caio-luccas-espartano-surf-house-30-12",
@@ -3607,8 +3607,8 @@
     "updated": "2026-12-27T07:03",
     "free": false,
     "inteira": "a partir de R$ 40,00",
-    "pnote": "2º lote: feminino R$ 40,00, masculino R$ 100,00. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "2º lote: feminino R$ 40,00, masculino R$ 100,00. Taxa de 15% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "cynthia-luz-nog-espartano-surf-house-02-01",
@@ -3632,8 +3632,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "a partir de R$ 56,00",
-    "pnote": "4º lote: feminino R$ 56,00, masculino R$ 88,00. Taxa de 12% à parte. Os lotes mudam. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "4º lote: feminino R$ 56,00, masculino R$ 88,00. Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "kamisa-10-virou-zueira-vilarejo-beach-30-12",
@@ -3656,8 +3656,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 90,00",
-    "pnote": "4º lote. Os anteriores, as mesas e os bistrôs esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "4º lote. Os anteriores, as mesas e os bistrôs esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "os-travessos-amo-floripa-sunset-27-12",
@@ -3728,12 +3728,13 @@
       "festival"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-28T14:31",
+    "updated": "2026-12-29T07:04",
     "free": false,
-    "inteira": "R$ 160,00",
-    "pnote": "8º lote, com 1 ingresso restante quando a página foi lida. Os anteriores esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "inteira": "R$ 180,00",
+    "pnote": "Todos os lotes esgotaram; o último, o 9º, custava R$ 180,00. A produção anuncia a próxima edição para 16 de janeiro. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29",
+    "esgotado": true
   },
   {
     "id": "pre-reveillon-protegidos-30-12",
@@ -3757,8 +3758,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "2º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "2º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "forrozin-sunset-graffi-30-12",
@@ -3766,10 +3767,10 @@
     "cat": "Show",
     "start": "2026-12-30",
     "end": "2026-12-30",
-    "time": "Abre às 16h, show 19h, até 22h. 18+",
+    "time": "Aula 15h, Forrozim da Bia 18h30, Quarteto Pé de Cabra 20h, até 22h. 18+",
     "venue": "Graffi Beach House",
     "area": "Campeche",
-    "why": "Baile de forró de frente para a praia, com vista para a Ilha do Campeche.",
+    "why": "Baile de forró de frente para a praia, com vista para a Ilha do Campeche. Aula aberta para iniciantes e duas bandas. O cadastro da mesma página diz abertura às 16h e show às 19h; os horários aqui são os da programação.",
     "url": "https://www.pensanoevento.com.br/eventos/113224",
     "src": "Pensa no Evento (plataforma de venda)",
     "ver": "imprensa",
@@ -3778,11 +3779,11 @@
       "forró"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "shimshai-susana-goma-23-01",
@@ -4040,7 +4041,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 27/12/2026.",
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "charlie-brown-jr-dz6-balburdia-30-01",
@@ -4066,7 +4067,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
+    "checado": "2026-12-29",
     "compra": "2026-12-28"
   },
   {
@@ -4560,8 +4561,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis com nome na lista. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis com nome na lista. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "forro-bembao-o-araca-30-12",
@@ -4585,8 +4586,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "roda-de-choro-o-araca-02-01",
@@ -4612,7 +4613,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "checado": "2026-12-29"
   },
   {
     "id": "samba-diz-o-tom-calixto-o-araca-03-01",
@@ -4636,8 +4637,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "cem-palavras-para-a-neve-cic-23-01",
@@ -4868,7 +4869,7 @@
     "free": false,
     "inteira": "R$ 60,00",
     "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "john-bull-jelusick-14-03",
@@ -4993,8 +4994,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "a partir de R$ 100,00",
-    "pnote": "Ingresso feminino, 6º lote. Masculino R$ 150,00, 5º lote. Taxa de 12% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Ingresso feminino, 6º lote. Masculino R$ 150,00, 5º lote. Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "nidus-tri-quilha-26-12",
@@ -5043,8 +5044,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "Ingresso feminino, 1º lote. Masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso feminino, 1º lote. Masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "samba-madalena-garden-02-01",
@@ -5069,8 +5070,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Ingresso do 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Ingresso do 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "quarteto-pe-de-cabra-tree-house-02-01",
@@ -5094,8 +5095,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "a partir de R$ 20,00",
-    "pnote": "1º lote. 2º lote R$ 35,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "1º lote. 2º lote R$ 35,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "nissin-oriente-deekapz-search-house-03-01",
@@ -5120,8 +5121,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 90,00",
-    "pnote": "Feminino no 3º lote e masculino no 2º, mesmo valor. Taxa de 11% à parte. Os lotes mudam. Visto em 24/12/2026.",
-    "checado": "2026-12-24"
+    "pnote": "Feminino no 3º lote e masculino no 2º, mesmo valor. Taxa de 11% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "entre-elas-bar-do-boni-06-01",
@@ -5475,7 +5476,7 @@
     "free": false,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-28"
+    "checado": "2026-12-29"
   },
   {
     "id": "reveillon-oficial-florianopolis-2027",
@@ -5500,7 +5501,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-25"
+    "checado": "2026-12-29"
   },
   {
     "id": "ernesto-neto-ananta-ananda-veras",
@@ -5551,8 +5552,8 @@
     "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": "R$ 45,00",
-    "pnote": "Em pé, na área do bar. Mesa para dois R$ 90,00, para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 25/12/2026.",
-    "checado": "2026-12-25"
+    "pnote": "Em pé, na área do bar. Mesa para dois R$ 90,00, para quatro R$ 180,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "nidus-bemba-sounds-29-12",
@@ -5576,8 +5577,8 @@
     "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "Ingresso individual, 1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Ingresso individual, 1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "forrozin-sunset-graffi-24-01",
@@ -5676,8 +5677,8 @@
     "updated": "2026-12-27T07:03",
     "free": false,
     "inteira": "a partir de R$ 19,90",
-    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 27/12/2026.",
-    "checado": "2026-12-27"
+    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "judivan-galeria-lama-06-01",
@@ -5903,8 +5904,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "ed1000sons-casa-floresta-02-01",
@@ -5929,8 +5930,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Taxa de R$ 2,50 à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   },
   {
     "id": "surto-coletivo-cranqz-desculpa-baixo-centro-16-01",
@@ -6009,5 +6010,187 @@
     "pnote": "Pista, 2º lote. Solidário R$ 431,11 e meia R$ 391,11. Taxas à parte. Os lotes mudam. Visto em 28/12/2026.",
     "checado": "2026-12-28",
     "compra": "2026-12-28"
+  },
+  {
+    "id": "noite-brasileira-erva-rasteira-trio-cascaes-john-bull-03-01",
+    "name": "Noite Brasileira, com Erva Rasteira e Trio Cascaes",
+    "cat": "Show",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "Portões 20h, show 22h, até 2h. 16+",
+    "venue": "John Bull Pub Floripa",
+    "area": "Lagoa da Conceição",
+    "why": "Edição do Tudo Vira Forró no John Bull, com a Banda Erva Rasteira, o Trio Cascaes e DJ Vick.",
+    "url": "https://meaple.com.br/johnbullfloripa/noite-brasileira-tudoviraforrotriocascaes",
+    "src": "Meaple (venda de ingressos do John Bull)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "forró"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Lote promocional, único à venda. Taxa de R$ 3,13 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
+  },
+  {
+    "id": "joe-cipriano-berlin-06-01",
+    "name": "Joe Cipriano, canções de Paul McCartney e Beatles",
+    "cat": "Show",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "time": "Portas 19h, show 21h",
+    "venue": "Berlin Floripa",
+    "area": "Centro",
+    "why": "Brasileiro radicado na Alemanha, integrante da banda Recartney, em apresentação solo. O repertório inclui também músicas do disco The Stonewall Celebration Concert, de Renato Russo.",
+    "url": "https://www.pensanoevento.com.br/eventos/116257",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "tributo",
+      "rock"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": true,
+    "inteira": null,
+    "pnote": "Reserva gratuita, retirada na página. A reserva vale até as 20h30. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
+  },
+  {
+    "id": "the-cringers-berlin-14-01",
+    "name": "The Cringers",
+    "cat": "Show",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "time": "Portas 19h, show 21h",
+    "venue": "Berlin Floripa",
+    "area": "Centro",
+    "why": "Neco Thompson, Emília Carmona, Chico Abreu e Fernando Filhote tocam pop, MPB e rock, de Tim Maia e Mutantes a Lauryn Hill.",
+    "url": "https://www.pensanoevento.com.br/eventos/116260",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "pop",
+      "mpb"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": false,
+    "inteira": "R$ 35,00",
+    "pnote": "Em pé, na área do bar. Mesa para dois R$ 70,00, para quatro R$ 140,00. Taxa de 10% à parte. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
+  },
+  {
+    "id": "the-patrol-balburdia-03-02",
+    "name": "The Patrol, classic rock",
+    "cat": "Show",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "time": "Casa abre às 17h, show 20h, até meia-noite. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Banda de classic rock em noite de quarta na Balbúrdia.",
+    "url": "https://www.pensanoevento.com.br/eventos/115827",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": false,
+    "inteira": null,
+    "pnote": "A página ainda não abriu a venda nem mostra valor. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
+  },
+  {
+    "id": "banda-bravo-balburdia-04-02",
+    "name": "Banda Bravo",
+    "cat": "Show",
+    "start": "2027-02-04",
+    "end": "2027-02-04",
+    "time": "Casa abre às 17h, show às 20h30 no cadastro e às 20h no texto da página. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Banda com 17 anos de estrada, que toca do rock dos anos 60 ao indie dos anos 2000.",
+    "url": "https://www.pensanoevento.com.br/eventos/115828",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock",
+      "indie"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": false,
+    "inteira": "R$ 10,00",
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
+  },
+  {
+    "id": "bad-kelly-balburdia-05-02",
+    "name": "Bad Kelly",
+    "cat": "Show",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "time": "Casa abre às 17h, show 21h, até 1h. Livre",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Banda formada por integrantes da Black Tainha toca clássicos do rock nacional e internacional.",
+    "url": "https://www.pensanoevento.com.br/eventos/115829",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:04",
+    "free": false,
+    "inteira": null,
+    "pnote": "A página ainda não abriu a venda nem mostra valor. Visto em 29/12/2026.",
+    "checado": "2026-12-29",
+    "compra": "2026-12-29"
+  },
+  {
+    "id": "candlelight-quatro-estacoes-vivaldi-22-01",
+    "name": "Candlelight: Vivaldi, As Quatro Estações",
+    "cat": "Show",
+    "start": "2027-01-22",
+    "end": "2027-01-22",
+    "time": "19h. 60 min. 8+",
+    "venue": "Teatro Dionísio",
+    "area": "Ingleses",
+    "why": "Tributo a Vivaldi pelo quarteto de cordas Monte Cristo, à luz de velas. Outras datas: 12/03, 15/05 e 17/09. Não é permitida a entrada após o início.",
+    "url": "https://feverup.com/m/309148",
+    "src": "Fever (venda de ingressos)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "música clássica"
+    ],
+    "added": "2026-12-29T07:04",
+    "updated": "2026-12-29T07:05",
+    "free": false,
+    "inteira": "R$ 107,00",
+    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 53,50 e entrada social R$ 74,90. A página anuncia ingressos a partir de R$ 41,50. Visto em 29/12/2026.",
+    "checado": "2026-12-29"
   }
 ]

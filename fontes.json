@@ -41,7 +41,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-28",
+    "visita": "2026-12-29",
     "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve. Em 28/12/2026 a capa destacava Djavan em 21 de março."
   },
   {
@@ -77,8 +77,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-27",
-    "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret. Em 27/12/2026 a agenda do Franz ia até maio de 2027."
+    "visita": "2026-12-29",
+    "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret. Em 27/12/2026 a agenda do Franz ia até maio de 2027. Em 29/12/2026 a banda 3afio seguia fora da agenda."
   },
   {
     "nome": "Meaple, John Bull Floripa",
@@ -86,7 +86,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-27",
+    "visita": "2026-12-29",
     "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
@@ -123,7 +123,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": null,
-    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026."
+    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026. Em 29/12/2026 recusou de novo."
   },
   {
     "nome": "De Olho na Ilha",
@@ -204,7 +204,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Concertos Candlelight no Teatro Dionísio e sessões no Floripa Comedy Club."
+    "nota": "Concertos Candlelight no Teatro Dionísio e sessões no Floripa Comedy Club. Em 29/12/2026 a página do Teatro Dionísio foi cadastrada à parte."
   },
   {
     "nome": "Ingresse",
@@ -276,7 +276,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos. Em 24/12 e em 26/12/2026 abriu sem conteúdo."
+    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos. Em 24/12 e em 26/12/2026 abriu sem conteúdo. Em 29/12/2026, sem conteúdo de novo."
   },
   {
     "nome": "C5 Produções",
@@ -311,8 +311,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-28",
-    "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo."
+    "visita": "2026-12-29",
+    "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo. Em 29/12/2026, sem peça nova."
   },
   {
     "nome": "Sympla, teatro em Florianópolis",
@@ -320,8 +320,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-28",
-    "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora."
+    "visita": "2026-12-29",
+    "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora. Em 29/12/2026 trazia três itens; a página do Clube dos Canalhas (23/01) abriu sem conteúdo."
   },
   {
     "nome": "Sesc SC, programação dos teatros",
@@ -383,7 +383,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-28",
+    "visita": "2026-12-29",
     "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir."
   },
   {
@@ -392,7 +392,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-29",
     "nota": "Show quase todo dia. Entram bandas e tributos; duos de música de bar ficam de fora. Abrir em navegador."
   },
   {
@@ -556,5 +556,23 @@
     "desde": "2026-12-28",
     "visita": "2026-12-28",
     "nota": "Rock, punk, metal e indie. A página de cada show traz abertura das portas, endereço, classificação e link de venda. Só abre no navegador. Cobre Desgosto, John Bull, Célula, O Baixo Centro, Stage, Arena Opus e Life Club. Bom para horários que a 101 Tickets não mostra. Em 28/12/2026 a agenda trocava o local da Bruna Foss: a página de venda diz Célula."
+  },
+  {
+    "nome": "Teatro Dionísio (Fever)",
+    "url": "https://feverup.com/en/florianopolis/venue/teatro-dionisio",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-29",
+    "visita": "2026-12-29",
+    "nota": "Teatro. Sala de 384 lugares nos Ingleses, com os concertos Candlelight. Em 29/12/2026 havia dez programas até outubro de 2027. Falta abrir: Queen e ABBA (22/01), Disney (23/01), Senhor dos Anéis e Clássicos do Rock (29/01), Linkin Park e Mozart e Beethoven (26/02), Hans Zimmer e Michael Jackson (27/02)."
+  },
+  {
+    "nome": "Casa Floresta (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/3278/casa-floresta",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-29",
+    "visita": "2026-12-29",
+    "nota": "Casa nova no Rio Tavares, com inauguração em 01/01/2027 e bandas locais quase todo dia. Entram os shows; noites só com DJ ficam de fora. Abrir em navegador."
   }
 ]
