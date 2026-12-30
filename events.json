@@ -5,7 +5,7 @@
     "cat": "Show",
     "start": "2027-02-18",
     "end": "2027-02-18",
-    "time": "Abertura 17h30. Menores de 16 com responsável",
+    "time": "Abertura 17h30, Donavon Frankenreiter e G. Love 19h45, Jack Johnson 21h. Menores de 16 com responsável",
     "venue": "Stage Music Park",
     "area": "Jurerê",
     "why": "Show único em Santa Catarina da turnê Surfilmusic, no Stage Music Park, em Jurerê, com abertura de Donavon Frankenreiter e G. Love.",
@@ -22,7 +22,7 @@
     "free": false,
     "inteira": "R$ 290,60",
     "pnote": "Pista Premium R$ 460,60 e Área VIP R$ 690,60. Venda pela Livepass.",
-    "updated": "2026-12-23T17:34",
+    "updated": "2026-12-30T07:02",
     "checado": "2026-12-23"
   },
   {
@@ -644,7 +644,7 @@
     "free": true,
     "pnote": null,
     "inteira": null,
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "muitas-maos-bpsc",
@@ -913,7 +913,7 @@
     "area": "Lagoa da Conceição",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 29/12/2026.",
+    "pnote": "Inteira do lote 1. Meia R$ 40,00 e solidário R$ 45,00 com 1 kg de alimento (lote 2). Taxa de 12,5% à parte. Os lotes mudam. Visto em 30/12/2026.",
     "why": "Pré-réveillon no John Bull com Ed1000sons e banda, no projeto Eu Só Quero Amar.",
     "url": "https://meaple.com.br/johnbullfloripa/pre-reveillon-com-ed1000sons-eu-so-quero-amar",
     "src": "Meaple (venda de ingressos do John Bull)",
@@ -926,7 +926,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T00:06",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "john-bull-rock-90-2000-02-01",
@@ -1108,8 +1108,8 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "pnote": "Pista com open bar e shows, 2º lote, com 3 unidades na leitura; o 3º custa R$ 600,00. Com jantar no bistrô ou mesa de apoio R$ 1.100,00, com jantar e mesa no mezanino R$ 1.500,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Pista com open bar e shows, 2º lote, com 2 unidades na leitura; o 3º custa R$ 600,00. Com jantar no bistrô ou mesa de apoio R$ 1.100,00, com jantar e mesa no mezanino R$ 1.500,00. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "franz-ed1000sons-08-01",
@@ -1211,7 +1211,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "delfino-146-arele-comadres-12-01",
@@ -1374,7 +1374,7 @@
     "venue": "Nidus",
     "area": "Rio Tavares",
     "free": false,
-    "inteira": "R$ 80,00",
+    "inteira": "R$ 90,00",
     "why": "R&B brasileiro da banda Reis do Nada, de Florianópolis. Cacau Porto abre às 19h e o DJ Koke fecha a noite a partir das 22h30.",
     "url": "https://www.pensanoevento.com.br/eventos/115308/reis-do-nada",
     "src": "Pensanoevento (venda de ingressos do Nidus)",
@@ -1386,9 +1386,9 @@
       "banda local"
     ],
     "added": "2026-12-21T12:00",
-    "updated": "2026-12-29T07:04",
-    "pnote": "Ingresso do 5º lote. Os anteriores esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "updated": "2026-12-30T07:02",
+    "pnote": "Ingresso do 6º lote. Os anteriores esgotaram. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "garden-sextinha-mc-soul-samba-26-12",
@@ -1621,8 +1621,8 @@
     "updated": "2026-12-22T23:59",
     "free": false,
     "inteira": "a partir de R$ 150,00",
-    "pnote": "Menor inteira, nas frisas e nos mezaninos. Plateia alta R$ 180,00, plateia VIP R$ 200,00. Meia pela metade. Taxa de 12% à parte. Preços vistos na sessão de sábado. Fonte: DiskIngressos, 22/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Menor inteira, nas frisas e nos mezaninos. Plateia alta R$ 180,00, plateia VIP R$ 200,00. Meia pela metade. Taxa de 12% à parte. Preços da sessão de sábado. Fonte: DiskIngressos. Menor inteira vista em 30/12/2026, plateias em 22/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "tom-na-fazenda-ademir-rosa-2027",
@@ -1746,8 +1746,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "a partir de R$ 700,00",
-    "pnote": "Open bar, 5º lote: feminino R$ 700,00, masculino R$ 800,00. Com open food R$ 1.200,00 (4º lote). Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Open bar, 5º lote: feminino R$ 700,00, masculino R$ 800,00. Com open food R$ 1.200,00 (4º lote). Taxa de 12% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "museu-das-ilusoes-floripa-shopping",
@@ -1849,8 +1849,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "jazzinn-disco-funkzilla-02-01",
@@ -2075,8 +2075,8 @@
     "updated": "2026-12-23T08:13",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "Assento individual. Mesa para dois R$ 80,00, para quatro R$ 160,00. Taxa de 10% à parte. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Assento individual. Mesa para dois R$ 80,00, para quatro R$ 160,00. Taxa de 10% à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "jazzinn-especial-70-80-maquina-vapor-07-01",
@@ -2681,8 +2681,8 @@
     "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "a partir de R$ 740,00",
-    "pnote": "4º lote, com comida e bebida. Casal R$ 1.320,00, área VIP R$ 940,00 e casal VIP R$ 1.720,00. Taxa de 15% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29",
+    "pnote": "4º lote, com comida e bebida. Casal R$ 1.320,00, área VIP R$ 940,00 e casal VIP R$ 1.720,00. Taxa de 15% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
     "compra": "2026-12-29"
   },
   {
@@ -3043,8 +3043,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "funkzilla-balburdia-01-01",
@@ -3068,8 +3068,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "dudu-fileti-balburdia-02-01",
@@ -3145,8 +3145,8 @@
     "updated": "2026-12-23T12:37",
     "free": true,
     "inteira": null,
-    "pnote": "Ingresso gratuito, 1º lote, retirado na página. Visto em 23/12/2026.",
-    "checado": "2026-12-23"
+    "pnote": "Ingresso gratuito, 1º lote, retirado na página. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "dezadose-balburdia-08-01",
@@ -3509,8 +3509,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "haikaiss-vila-dos-aracas-29-12",
@@ -3554,11 +3554,11 @@
       "pagode"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-29T07:04",
+    "updated": "2026-12-30T07:02",
     "free": false,
     "inteira": "a partir de R$ 120,00",
-    "pnote": "Feminino R$ 120,00 no 4º lote, masculino R$ 120,00 no 3º, com poucas unidades. Taxa de 11% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "4º lote: feminino R$ 120,00, masculino R$ 150,00. Os anteriores esgotaram. Taxa de 11% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "tz-da-coronel-vila-dos-aracas-02-01",
@@ -3607,8 +3607,8 @@
     "updated": "2026-12-27T07:03",
     "free": false,
     "inteira": "a partir de R$ 40,00",
-    "pnote": "2º lote: feminino R$ 40,00, masculino R$ 100,00. Taxa de 15% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "2º lote: feminino R$ 40,00, masculino R$ 100,00. Taxa de 15% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "cynthia-luz-nog-espartano-surf-house-02-01",
@@ -3653,11 +3653,11 @@
       "pagode"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-28T07:04",
+    "updated": "2026-12-30T07:02",
     "free": false,
-    "inteira": "R$ 90,00",
-    "pnote": "4º lote. Os anteriores, as mesas e os bistrôs esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "inteira": "R$ 95,00",
+    "pnote": "5º lote. O 6º custa R$ 120,00. Os anteriores, as mesas para quatro e os bistrôs esgotaram. Taxa de 12% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "os-travessos-amo-floripa-sunset-27-12",
@@ -3755,11 +3755,11 @@
       "pagode"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-23T12:37",
+    "updated": "2026-12-30T07:02",
     "free": false,
-    "inteira": "R$ 25,00",
-    "pnote": "2º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "inteira": "R$ 30,00",
+    "pnote": "3º lote. Taxa de R$ 3,00 à parte. A venda pela internet fecha ao meio-dia de 30/12. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "forrozin-sunset-graffi-30-12",
@@ -3779,11 +3779,11 @@
       "forró"
     ],
     "added": "2026-12-23T12:37",
-    "updated": "2026-12-29T07:04",
+    "updated": "2026-12-30T07:02",
     "free": false,
-    "inteira": "R$ 40,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 50,00 e R$ 60,00. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "inteira": "R$ 50,00",
+    "pnote": "2º lote. O 3º custa R$ 60,00. O 1º esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "shimshai-susana-goma-23-01",
@@ -4026,7 +4026,7 @@
     "time": "Casa abre às 17h, show 21h, até 1h. 18+",
     "venue": "Balbúrdia Cervejeira",
     "area": "Centro",
-    "why": "Data em dúvida: em 27/12/2026 o cadastro de venda e a agenda dizem sábado, 30/01, e o texto da mesma página diz sexta, 29/01. Confirme com a Balbúrdia. Banda catarinense de hard rock em releituras de clássicos.",
+    "why": "Data em dúvida: em 30/12/2026 o cadastro de venda e a agenda dizem sábado, 30/01, e o texto da mesma página diz sexta, 29/01. Confirme com a Balbúrdia. Banda catarinense de hard rock em releituras de clássicos.",
     "url": "https://www.pensanoevento.com.br/eventos/112129",
     "src": "Pensa no Evento (plataforma de venda)",
     "ver": "confirmar",
@@ -4040,22 +4040,23 @@
     "updated": "2026-12-27T07:03",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 27/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "charlie-brown-jr-dz6-balburdia-30-01",
     "name": "Especial Charlie Brown Jr., com DZ6",
     "cat": "Show",
-    "start": "2027-01-30",
-    "end": "2027-01-30",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
     "time": "Casa abre às 17h, show 21h, até 1h. Livre",
     "venue": "Balbúrdia Cervejeira",
     "area": "Centro",
-    "why": "Data em dúvida: em 27/12/2026 o cadastro e a agenda dizem sexta, 29/01, e o texto da mesma página diz sábado, 30/01. Confirme com a Balbúrdia. A banda paulista DZ6 toca os sucessos do Charlie Brown Jr.",
+    "why": "Data corrigida: é na sexta, 29/01, e não no dia 30. A banda paulista DZ6 toca os sucessos do Charlie Brown Jr.",
     "url": "https://www.pensanoevento.com.br/eventos/115785",
     "src": "Pensa no Evento (plataforma de venda)",
-    "ver": "confirmar",
+    "ver": "imprensa",
     "base": 2,
     "tags": [
       "bar",
@@ -4063,12 +4064,12 @@
       "rock brasileiro"
     ],
     "added": "2026-12-23T12:40",
-    "updated": "2026-12-27T07:03",
+    "updated": "2026-12-30T07:02",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-29",
-    "compra": "2026-12-28"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "green-tea-secreto-21-01",
@@ -4586,8 +4587,8 @@
     "updated": "2026-12-23T13:15",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Preço na porta depois das 20h. Com nome na lista até as 18h do dia, entrada grátis chegando até as 20h e R$ 20,00 depois. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Regra da lista vista em 30/12/2026, valores vistos em 29/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "roda-de-choro-o-araca-02-01",
@@ -4868,8 +4869,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "john-bull-jelusick-14-03",
@@ -5476,7 +5477,7 @@
     "free": false,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "reveillon-oficial-florianopolis-2027",
@@ -5501,7 +5502,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "ernesto-neto-ananta-ananda-veras",
@@ -5904,8 +5905,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "ed1000sons-casa-floresta-02-01",
@@ -6192,5 +6193,354 @@
     "inteira": "R$ 107,00",
     "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 53,50 e entrada social R$ 74,90. A página anuncia ingressos a partir de R$ 41,50. Visto em 29/12/2026.",
     "checado": "2026-12-29"
+  },
+  {
+    "id": "synthetica-taberna-garten-30-12",
+    "name": "Synthetica, especial rock anos 80",
+    "cat": "Show",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "19h às 23h30. Livre",
+    "venue": "Taberna Garten",
+    "area": "Campeche",
+    "why": "A banda Synthetica faz a noite de anos 80 da casa. A página não informa a hora em que o show começa.",
+    "url": "https://www.pensanoevento.com.br/eventos/116276",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock",
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 15,00",
+    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "via-101-taberna-garten-02-01",
+    "name": "Via 101, noite de hard rock",
+    "cat": "Show",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "19h às 23h59. Livre",
+    "venue": "Taberna Garten",
+    "area": "Campeche",
+    "why": "Sábado de hard rock com a banda Via 101. A página não informa a hora em que o show começa.",
+    "url": "https://www.pensanoevento.com.br/eventos/116278",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock",
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 15,00",
+    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "rock-n-groove-taberna-garten-03-01",
+    "name": "Rock'N Groove, sunset na Taberna Garten",
+    "cat": "Show",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "19h às 23h59. Livre",
+    "venue": "Taberna Garten",
+    "area": "Campeche",
+    "why": "A banda Rock'N Groove fecha a semana de shows da casa no domingo. A página não informa a hora em que o show começa.",
+    "url": "https://www.pensanoevento.com.br/eventos/116279",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "rock",
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 15,00",
+    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "luiz-meira-luiza-secreto-15-01",
+    "name": "Luiz Meira e Luiza Meira",
+    "cat": "Show",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "time": "Portas 19h, show 22h30, até 2h. Livre",
+    "venue": "Secreto Listening Bar",
+    "area": "Centro",
+    "why": "O violonista e guitarrista de Florianópolis, que tocou com Gal Costa, Elza Soares e Luiz Melodia, canta com a filha Luiza um repertório de Tom Jobim a Marisa Monte.",
+    "url": "https://www.pensanoevento.com.br/eventos/116300",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 3,
+    "tags": [
+      "bar",
+      "MPB",
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 50,00",
+    "pnote": "Banqueta individual, 1º lote, com 3 unidades na leitura. O ingresso individual esgotou. Mesa para dois R$ 100,00, para quatro R$ 200,00. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "stevie-wonder-amando-secreto-05-02",
+    "name": "Stevie Wonder Greatest Hits, por Amando",
+    "cat": "Show",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "time": "Portas 19h, show 22h30, até 2h. Livre",
+    "venue": "Secreto Listening Bar",
+    "area": "Centro",
+    "why": "O cantor Amando interpreta os sucessos de Stevie Wonder.",
+    "url": "https://www.pensanoevento.com.br/eventos/116310",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "soul",
+      "tributo"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 50,00",
+    "pnote": "Banqueta individual, 1º lote, com 3 unidades na leitura. O ingresso individual esgotou. Mesa para dois R$ 100,00, para quatro R$ 200,00. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "stel-night-rb-secreto-19-02",
+    "name": "Night R&B, por Stel",
+    "cat": "Show",
+    "start": "2027-02-19",
+    "end": "2027-02-19",
+    "time": "Portas 19h, show 22h30, até 2h. Livre",
+    "venue": "Secreto Listening Bar",
+    "area": "Centro",
+    "why": "Isa Machry e Felipe Pessoa convidam Moriah Rickli e Luka Macêdo para uma noite de R&B.",
+    "url": "https://www.pensanoevento.com.br/eventos/116298",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "R&B"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 50,00",
+    "pnote": "Banqueta individual, 1º lote, com 3 unidades na leitura. O ingresso individual esgotou. Mesa para dois R$ 100,00, para quatro R$ 200,00. Taxa de 10% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "baile-do-meira-balburdia-08-02",
+    "name": "Baile do Meira",
+    "cat": "Show",
+    "start": "2027-02-08",
+    "end": "2027-02-08",
+    "time": "Casa abre às 17h, show 20h, até meia-noite. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Sete músicos e dois cantores tocam música brasileira dos anos 60 até hoje, de Caetano Veloso e Jorge Ben Jor a Marisa Monte e Duda Beat.",
+    "url": "https://www.pensanoevento.com.br/eventos/115895",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "bar",
+      "brasilidades",
+      "MPB"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 10,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "baile-da-brisa-balburdia-13-02",
+    "name": "Baile da Brisa, com Banda Brisa",
+    "cat": "Show",
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "time": "Casa abre às 17h, show 21h, até 1h. 18+",
+    "venue": "Balbúrdia Cervejeira",
+    "area": "Centro",
+    "why": "Atração em dúvida: em 30/12/2026 o cadastro e a agenda dizem Banda Brisa, e o texto da mesma página anuncia a On The System, tributo ao System of a Down.",
+    "url": "https://www.pensanoevento.com.br/eventos/115897",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "confirmar",
+    "base": 2,
+    "tags": [
+      "bar"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 20,00",
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "samba-da-vila-gui-damada-casa-floresta-03-01",
+    "name": "Samba da Vila, com Gui Damadá",
+    "cat": "Show",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "Abre às 18h, até meia-noite. Livre",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "Gui Damadá e banda tocam samba no domingo, com o DJ Sócrates em seguida. O cadastro de venda e a agenda da casa dizem abertura às 18h; o texto da mesma página fala em 16h.",
+    "url": "https://www.pensanoevento.com.br/eventos/116142",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 2,
+    "tags": [
+      "samba"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "gus-duarte-casa-floresta-04-01",
+    "name": "Gus Duarte e banda",
+    "cat": "Show",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "time": "19h à meia-noite. 18+",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "Gus Duarte e banda tocam na casa nova do Rio Tavares, com o DJ Sorriso Beats. A página de venda repete o texto da inauguração da casa e não descreve a banda nem diz a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/116156",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 1,
+    "tags": [
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "banda-navala-casa-floresta-05-01",
+    "name": "Banda Navala",
+    "cat": "Show",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "time": "19h à meia-noite. 18+",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "A Banda Navala toca na casa nova do Rio Tavares, com DJ. A página de venda repete o texto da inauguração da casa e não descreve a banda nem diz a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/116144",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 1,
+    "tags": [
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "piu-abreu-casa-floresta-06-01",
+    "name": "Piu Abreu e banda",
+    "cat": "Show",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "time": "19h à meia-noite. 18+",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "Piu Abreu e banda tocam na casa nova do Rio Tavares, com DJ. A página de venda repete o texto da inauguração da casa e não descreve a banda nem diz a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/116146",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 1,
+    "tags": [
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "naquela-mesa-casa-floresta-07-01",
+    "name": "Naquela Mesa",
+    "cat": "Show",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "time": "19h à meia-noite. 18+",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "O Naquela Mesa toca na casa nova do Rio Tavares, com DJ. A página de venda repete o texto da inauguração da casa e não descreve a banda nem diz a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/116147",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 1,
+    "tags": [
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
+  },
+  {
+    "id": "banda-kush-casa-floresta-08-01",
+    "name": "Banda Kush",
+    "cat": "Show",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "time": "19h à meia-noite. 18+",
+    "venue": "Casa Floresta",
+    "area": "Rio Tavares",
+    "why": "A Banda Kush toca na casa nova do Rio Tavares. A página de venda repete o texto da inauguração da casa e não descreve a banda nem diz a hora do show.",
+    "url": "https://www.pensanoevento.com.br/eventos/116157",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "ver": "imprensa",
+    "base": 1,
+    "tags": [
+      "banda local"
+    ],
+    "added": "2026-12-30T07:02",
+    "updated": "2026-12-30T07:02",
+    "free": false,
+    "inteira": "R$ 25,00",
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   }
 ]

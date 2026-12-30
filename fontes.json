@@ -41,7 +41,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-29",
+    "visita": "2026-12-30",
     "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve. Em 28/12/2026 a capa destacava Djavan em 21 de março."
   },
   {
@@ -50,7 +50,7 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-27",
+    "visita": "2026-12-30",
     "nota": "Teatro. Abre no navegador. Traz data, local e link de venda. Mistura humor de clube, que fica de fora."
   },
   {
@@ -77,7 +77,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-29",
+    "visita": "2026-12-30",
     "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret. Em 27/12/2026 a agenda do Franz ia até maio de 2027. Em 29/12/2026 a banda 3afio seguia fora da agenda."
   },
   {
@@ -86,7 +86,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-29",
+    "visita": "2026-12-30",
     "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
@@ -105,7 +105,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-23",
-    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos. Em 24/12/2026 abriu sem conteúdo."
+    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos. Em 24/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo. A página dos eventos mostra \"Evento não encontrado\" para o navegador automático, porque a consulta é recusada: não quer dizer que o evento saiu do ar."
   },
   {
     "nome": "Articket",
@@ -140,7 +140,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-25",
+    "visita": "2026-12-30",
     "nota": "Abre no navegador. Em 25/12/2026 confirmou a programação do Réveillon oficial, palco por palco. Buscar por assunto: a página inicial não é agenda."
   },
   {
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026 foi lido até maio de 2027. A página geral de programação ignora esse filtro. Em 25 e 26/12/2026, janeiro de 2027 seguia sem peça publicada. Em 27/12/2026, sem mudança."
+    "visita": "2026-12-30",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 30/12/2026, janeiro trazia Marco Luque (24/01) e as exposições já cadastradas. Fevereiro em diante lido em 24/12."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -383,7 +383,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-29",
+    "visita": "2026-12-30",
     "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir."
   },
   {
@@ -510,7 +510,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-23",
-    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. De 24 a 27/12/2026 abriu sem conteúdo."
+    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. De 24 a 27/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo."
   },
   {
     "nome": "Centro Cultural Veras, programação atual",
@@ -572,7 +572,25 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-29",
-    "visita": "2026-12-29",
-    "nota": "Casa nova no Rio Tavares, com inauguração em 01/01/2027 e bandas locais quase todo dia. Entram os shows; noites só com DJ ficam de fora. Abrir em navegador."
+    "visita": "2026-12-30",
+    "nota": "Casa nova no Rio Tavares, com inauguração em 01/01/2027 e bandas locais quase todo dia. Entram os shows; noites só com DJ ficam de fora. Abrir em navegador. Em 30/12/2026, cinco páginas repetiam o texto da inauguração. Falta abrir Gui Damadá e banda (10/01)."
+  },
+  {
+    "nome": "Taberna Garten (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/3106/taberna-garten",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Bar no Campeche com bandas de rock nos fins de semana. Entram os shows; karaokê e palco aberto ficam de fora. Abrir em navegador."
+  },
+  {
+    "nome": "Stage Music Park (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/3/stage-music-park",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Shows nacionais e internacionais em Jurerê. Mostra data, abertura e horários, e leva à bilheteria oficial, sem valores. Lista só parte da agenda: em 30/12/2026, Dino Fonseca e Jack Johnson. Abrir em navegador."
   }
 ]
