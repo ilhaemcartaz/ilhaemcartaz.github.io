@@ -144,6 +144,13 @@ async function sincronizar(env, p, c) {
    Os tetos impedem que alguém encha o banco com pedidos falsos */
 /* botões principais do site: a mesma lista de BOTOES e CAMPOS do index.html */
 const BOTOES = ['atalhos-do-rodape', 'busca', 'calendario', 'categoria', 'confirmar-perfil', 'convidar', 'criar-perfil', 'data', 'e-mail', 'entrar', 'enviar-evento', 'estilo', 'filtros', 'fim-de-semana', 'gratuitos', 'hoje', 'instagram', 'limpar-filtros', 'local', 'meus-eventos', 'novidades', 'ordem', 'preco', 'privacidade', 'regiao', 'salvar', 'situacao', 'ver-em-agenda', 'ver-em-grade', 'ver-mais', 'voltar-ao-topo', 'vou-talvez-fui'];
+/* contagens com lista ou formato fixo: opção escolhida nos filtros, link marcado, nada encontrado e agenda que não carregou */
+const FORMATOS = {
+  escolheu: /^(tipo|estilo|regiao|preco):[\p{L}\d][\p{L}\d &'.-]{0,39}$/u,
+  origem: /^((story|destaque|reel|post)(-[a-z0-9-]{1,40})?|amigo|convite)$/,
+  vazio: /^(busca|filtros)$/,
+  falha: /^agenda$/
+};
 const MAX_EVENTOS_DIA = 1000, MAX_TOTAL_DIA = 5000;
 async function contar(env, req) {
   const txt = (await req.text()).slice(0, 400);
@@ -155,6 +162,9 @@ async function contar(env, req) {
   } else if (['celular', 'computador'].includes(c.acao)) {
     /* quantas visitas usaram cada botão; o nome tem de estar na lista */
     if (!BOTOES.includes(c.evento)) return json({ erro: 'pedido' }, 400);
+    if (req.cf?.country !== 'BR') return new Response(null, { status: 204, headers: cab });
+  } else if (typeof c.acao === 'string' && Object.hasOwn(FORMATOS, c.acao)) {
+    if (typeof c.evento !== 'string' || !FORMATOS[c.acao].test(c.evento)) return json({ erro: 'pedido' }, 400);
     if (req.cf?.country !== 'BR') return new Response(null, { status: 204, headers: cab });
   } else if (!['abriu', 'fonte'].includes(c.acao) || typeof c.evento !== 'string' || !/^[a-z0-9][\w-]{0,119}$/i.test(c.evento)) return json({ erro: 'pedido' }, 400);
   const dia = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10); // horário de Brasília

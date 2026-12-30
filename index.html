@@ -1041,7 +1041,7 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
  <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações e buscas não entram nessa contagem.</p>
  <h3>Como o site é usado</h3>
  <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
- <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Contamos ainda quantas visitas usaram os botões principais, como busca, filtros e salvar, no celular ou no computador, sem registrar o que foi buscado, filtrado ou salvo. Guardamos só o evento ou o botão, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
+ <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Contamos ainda quantas visitas usaram os botões principais, como busca, filtros e salvar, no celular ou no computador, e quais tipos, estilos, regiões e preços foram escolhidos. O que você escreve na busca e o que você salva não entram nessa conta. Também contamos quando uma busca ou um filtro não mostra nenhum evento, quando a agenda não carrega e quando a visita chega por um link nosso no Instagram, por um evento enviado ou por um convite. Guardamos só o nome do que foi contado, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <p>Uma vez por dia, seu navegador avisa se é a primeira visita dele ao site ou se ele já esteve aqui. Vai só “primeira” ou “voltou”, sem a data e sem nada que identifique você. Guardamos só o total de cada dia.</p>
  <h3>Sem perfil</h3>
  <p>Você vê a agenda inteira, sem se identificar. Seu navegador guarda só o dia e a hora das suas últimas visitas, para mostrar os eventos novos. Essas datas não saem do seu aparelho. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
@@ -1529,7 +1529,7 @@ function render(){
   }
   else if(ag)[html,later]=agenda(list);
   else html=grade(list);
-  out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
+  vazio(list.length);out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
   renderAds(list.length);renderFacets();renderApplied();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();renderVolta();pgUrl();
@@ -1588,7 +1588,7 @@ function lerEvento(){
 }
 addEventListener('hashchange',lerEvento);
 async function enviaEv(b,id){
-  const e=EV.find(x=>x.id===id);if(!e)return;const url=location.origin+'/#evento='+id;
+  const e=EV.find(x=>x.id===id);if(!e)return;const url=location.origin+'/?de=amigo#evento='+id;
   if(cvEnvia()){try{await navigator.share({title:e.name,text:`${e.name}, ${dateLabel(e)}, ${e.venue}`,url})}catch{}return}
   let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{}
   const s=b.querySelector('span');s.textContent=ok?'Link copiado':'Não foi possível copiar';setTimeout(()=>{s.textContent='Copiar link do evento'},2500);
@@ -1808,7 +1808,7 @@ async function derivar(nome,cod){
 const contados=new Set();
 function conta(acao,evento){const k=acao+' '+evento;if(!evento||perfil?.dono||contados.has(k))return;contados.add(k);contaEnvia(JSON.stringify({acao,evento}))}
 function contaEnvia(t){if(location.hostname==='ilhaemcartaz.com.br'&&!navigator.webdriver&&!/Headless/.test(navigator.userAgent))try{navigator.sendBeacon(API+'/clique',t)}catch{}}
-/* botões principais: quantas visitas usaram cada um, no celular ou no computador. Vai só o nome do botão; nunca o evento, o filtro escolhido ou o que foi escrito.
+/* botões principais: quantas visitas usaram cada um, no celular ou no computador. Vai só o nome do botão; nunca o evento ou o que foi escrito.
    Uma vez por abertura da página. Desligar um botão que já estava ligado não conta. Botão novo entra aqui, em BOTOES do serviço e em BOTOES do painel */
 const BOTOES=[['#dias [data-dia]','calendario'],['[data-q=hoje],[data-q=today]','hoje'],['[data-q=fds],[data-q=weekend],[data-q=wk]','fim-de-semana'],['[data-q=free]','gratuitos'],['[data-q=new]','novidades'],['[data-q=fol],[data-q=vou],[data-q=went],#pfMeus','meus-eventos'],
   ['[data-cat]','categoria'],['[data-tag]','estilo'],['#moreBtn','filtros'],['#clear,[data-rm]','limpar-filtros'],['#vGrid','ver-em-grade'],['#vList','ver-em-agenda'],['[data-vmais],[data-irec]','ver-mais'],
@@ -1816,11 +1816,20 @@ const BOTOES=[['#dias [data-dia]','calendario'],['[data-q=hoje],[data-q=today]',
   ['footer a[href*="instagram.com"]','instagram'],['#fNav a,#fNav button','atalhos-do-rodape'],['#topBtn,footer a[href="#"]','voltar-ao-topo'],['#fPriv,#syPriv','privacidade'],['a[href^="mailto:"]','e-mail']];
 const CAMPOS={q:'busca',when:'data',from:'data',to:'data',area:'regiao',venue:'local',price:'preco',sort:'ordem',ver:'situacao',showNo:'filtros'};
 const botao=b=>{if(b)conta(matchMedia('(pointer:coarse)').matches?'celular':'computador',b)};
+/* o que as pessoas procuram: tipo, estilo, região e preço escolhidos. Só o nome da opção, uma vez por abertura da página */
+const PRECO={free:'Gratuitos',paid:'Pagos'},escolhe=(g,v)=>{if(v&&v!=='*')conta('escolheu',g+':'+v)};
+/* busca ou filtro que não mostra nada: conta depois de 2,5 s, para não contar quem ainda está escrevendo. Nunca vai o que foi escrito */
+let vzT;function vazio(n){clearTimeout(vzT);if(n||F.onlyFollow||F.onlyNew||F.meus||F.dec)return;const o=F.q.trim()?'busca':'filtros';vzT=setTimeout(()=>conta('vazio',o),2500)}
+/* links marcados com ?de=: story, destaque, reel ou post do Instagram (com o nome da peça, se quiser), evento enviado (amigo) e convite. A marca sai do endereço em seguida */
+{const u=new URLSearchParams(location.search),d=u.get('de');if(d!==null){u.delete('de');history.replaceState(null,'',location.pathname+(String(u)?'?'+u:'')+location.hash);
+  let adm=false;try{adm=!!JSON.parse(le('radar-perfil')||'null')?.dono}catch{}
+  if(!adm&&/^((story|destaque|reel|post)(-[a-z0-9-]{1,40})?|amigo|convite)$/.test(d))conta('origem',d)}}
 document.addEventListener('click',ev=>{
   const x=ev.isTrusted&&ev.target.closest?.('button,a');
-  if(x&&x.getAttribute('aria-pressed')!=='true')botao(BOTOES.find(([s])=>x.matches(s))?.[1]);
+  if(!x||x.getAttribute('aria-pressed')==='true')return;
+  botao(BOTOES.find(([s])=>x.matches(s))?.[1]);escolhe('tipo',x.dataset.cat);escolhe('estilo',x.dataset.tag);if(x.dataset.q==='free')escolhe('preco',PRECO.free);
 },true);
-for(const t of ['input','change'])document.addEventListener(t,ev=>botao(CAMPOS[ev.target.id]),true);
+for(const t of ['input','change'])document.addEventListener(t,ev=>{const c=ev.target;botao(CAMPOS[c.id]);if(c.id==='area')escolhe('regiao',c.value);if(c.id==='price')escolhe('preco',PRECO[c.value])},true);
 async function api(rota,k,corpo){
   const r=await fetch(API+rota,{method:'POST',headers:{Authorization:'Bearer '+k,'Content-Type':'application/json'},body:JSON.stringify(corpo||{}),signal:AbortSignal.timeout(15000)});
   const d=await r.json().catch(()=>({}));
@@ -2061,7 +2070,7 @@ function lerConvite(){
   if(le('radar-chave'))toast('Você já entrou neste aparelho.');else if(API)syAbrir('criar');
 }
 const cvEnvia=()=>!!navigator.share&&mqCoarse.matches;
-function cvAbrir(){$('cvLink').value=location.origin+location.pathname;$('cvOk').textContent=cvEnvia()?'Enviar link':'Copiar link';$('cvDlg').showModal()}
+function cvAbrir(){$('cvLink').value=location.origin+location.pathname+'?de=convite';$('cvOk').textContent=cvEnvia()?'Enviar link':'Copiar link';$('cvDlg').showModal()}
 $('cvClose').addEventListener('click',()=>$('cvDlg').close());
 $('cvOk').addEventListener('click',async()=>{
   const b=$('cvOk'),url=$('cvLink').value;
@@ -2258,7 +2267,7 @@ async function start(hot){
   $('count').innerHTML='<b>0</b> eventos';renderQuick();renderAtal();renderDias();cascaSub();
   const pAd=COM_AD?fetch('anuncios.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null):null;
   if(COM_AD)$('pvAd').textContent='O Ilha em Cartaz é gratuito e não vende seus dados. A agenda pode ter anúncios, sempre com a etiqueta Publicidade, Apoio ou Promovido. Eles não usam cookies e não acompanham você.';
-  try{const r=await (window.pedeEV||fetch('events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){casca.remove('carr');$('out').innerHTML='<div class="empty"><p>A agenda não carregou.</p><p class="hint2">Confira a internet e tente de novo.</p><button type="button" class="btn pri" onclick="location.reload()">Tentar de novo</button></div>';return}
+  try{const r=await (window.pedeEV||fetch('events.json',{cache:'no-store'}));/* sem data, local ou horário confirmado, o evento não aparece; a marcação de quem o salvou fica guardada */EV=(await r.json()).filter(e=>e.ver!=='confirmar')}catch(err){conta('falha','agenda');casca.remove('carr');$('out').innerHTML='<div class="empty"><p>A agenda não carregou.</p><p class="hint2">Confira a internet e tente de novo.</p><button type="button" class="btn pri" onclick="location.reload()">Tentar de novo</button></div>';return}
   const dAd=await Promise.race([pAd,new Promise(r=>setTimeout(r,1500))]);if(dAd)AD={anuncios:dAd.anuncios||[],promovidos:dAd.promovidos||[]};
   fetch('status.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
     const m=/^(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)$/.exec(d.atualizado);if(!m)return;
