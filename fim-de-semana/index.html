@@ -1041,7 +1041,7 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
  <p>Para saber quantas visitas o site recebe, usamos o Web Analytics, da Cloudflare. Ele registra a página aberta, o site de onde você veio, o país, o tipo de aparelho e de navegador e a velocidade da página. Não usa cookies e, segundo a Cloudflare, não coleta dados pessoais. Suas marcações e buscas não entram nessa contagem.</p>
  <h3>Como o site é usado</h3>
  <p>Para melhorar o site, usamos também o Clarity, da Microsoft. Ele registra os cliques, a rolagem e os movimentos na tela, o tipo de aparelho e de navegador e o país. Está configurado para não usar cookies e para esconder os textos da página e tudo o que você digita, inclusive nome e senha. As gravações ficam disponíveis por até 30 dias, e os mapas de cliques, por até 9 meses.</p>
- <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Guardamos só o evento, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
+ <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Contamos ainda quantas visitas usaram os botões principais, como busca, filtros e salvar, no celular ou no computador, sem registrar o que foi buscado, filtrado ou salvo. Guardamos só o evento ou o botão, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <p>Uma vez por dia, seu navegador avisa se é a primeira visita dele ao site ou se ele já esteve aqui. Vai só “primeira” ou “voltou”, sem a data e sem nada que identifique você. Guardamos só o total de cada dia.</p>
  <h3>Sem perfil</h3>
  <p>Você vê a agenda inteira, sem se identificar. Seu navegador guarda só o dia e a hora das suas últimas visitas, para mostrar os eventos novos. Essas datas não saem do seu aparelho. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
@@ -1058,7 +1058,7 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
  <h3>Responsável e contato</h3>
  <p>Responsável: Heber Alvares. Para ver, corrigir ou excluir seus dados, ou falar sobre alguma informação da agenda, escreva para <a href="mailto:heber.alvares@gmail.com">heber.alvares@gmail.com</a>.</p>
  <p>Se você escrever ou comentar no nosso Instagram, a mensagem fica no Instagram e segue as regras de privacidade de lá. Usamos só para responder e corrigir a agenda. Para assuntos sobre seus dados, prefira o e-mail.</p>
- <p class="syd">Atualizado em 28/12/2026.</p>
+ <p class="syd">Atualizado em 30/12/2026.</p>
 </div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1808,6 +1808,19 @@ async function derivar(nome,cod){
 const contados=new Set();
 function conta(acao,evento){const k=acao+' '+evento;if(!evento||perfil?.dono||contados.has(k))return;contados.add(k);contaEnvia(JSON.stringify({acao,evento}))}
 function contaEnvia(t){if(location.hostname==='ilhaemcartaz.com.br'&&!navigator.webdriver&&!/Headless/.test(navigator.userAgent))try{navigator.sendBeacon(API+'/clique',t)}catch{}}
+/* botões principais: quantas visitas usaram cada um, no celular ou no computador. Vai só o nome do botão; nunca o evento, o filtro escolhido ou o que foi escrito.
+   Uma vez por abertura da página. Desligar um botão que já estava ligado não conta. Botão novo entra aqui, em BOTOES do serviço e em BOTOES do painel */
+const BOTOES=[['#dias [data-dia]','calendario'],['[data-q=hoje],[data-q=today]','hoje'],['[data-q=fds],[data-q=weekend],[data-q=wk]','fim-de-semana'],['[data-q=free]','gratuitos'],['[data-q=new]','novidades'],['[data-q=fol],[data-q=vou],[data-q=went],#pfMeus','meus-eventos'],
+  ['[data-cat]','categoria'],['[data-tag]','estilo'],['#moreBtn','filtros'],['#clear,[data-rm]','limpar-filtros'],['#vGrid','ver-em-grade'],['#vList','ver-em-agenda'],['[data-vmais],[data-irec]','ver-mais'],
+  ['[data-a=follow]','salvar'],['[data-a=dec]','vou-talvez-fui'],['[data-a=envia]','enviar-evento'],['#pfEntrar','entrar'],['#pfCriar','criar-perfil'],['#syOk','confirmar-perfil'],['#cvOk','convidar'],
+  ['footer a[href*="instagram.com"]','instagram'],['#fNav a,#fNav button','atalhos-do-rodape'],['#topBtn,footer a[href="#"]','voltar-ao-topo'],['#fPriv,#syPriv','privacidade'],['a[href^="mailto:"]','e-mail']];
+const CAMPOS={q:'busca',when:'data',from:'data',to:'data',area:'regiao',venue:'local',price:'preco',sort:'ordem',ver:'situacao',showNo:'filtros'};
+const botao=b=>{if(b)conta(matchMedia('(pointer:coarse)').matches?'celular':'computador',b)};
+document.addEventListener('click',ev=>{
+  const x=ev.isTrusted&&ev.target.closest?.('button,a');
+  if(x&&x.getAttribute('aria-pressed')!=='true')botao(BOTOES.find(([s])=>x.matches(s))?.[1]);
+},true);
+for(const t of ['input','change'])document.addEventListener(t,ev=>botao(CAMPOS[ev.target.id]),true);
 async function api(rota,k,corpo){
   const r=await fetch(API+rota,{method:'POST',headers:{Authorization:'Bearer '+k,'Content-Type':'application/json'},body:JSON.stringify(corpo||{}),signal:AbortSignal.timeout(15000)});
   const d=await r.json().catch(()=>({}));
