@@ -6,7 +6,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-31",
-    "nota": "Abriu no navegador em 25/12/2026, depois de falhar em 23 e 24/12. São 5 eventos por página, em ordem de data: foi lida só a primeira, com exposições já cadastradas. Para teatro, usar os calendários do CIC e do TAC."
+    "nota": "Abriu no navegador em 25/12/2026, depois de falhar em 23 e 24/12. São 5 eventos por página, em ordem de data: foi lida só a primeira, com exposições já cadastradas. Para teatro, usar os calendários do CIC e do TAC. A lista por páginas esconde mostras longas: abrir também os calendários do CIC e do TAC e comparar uma a uma."
   },
   {
     "nome": "Fundação Cultural Badesc",
@@ -32,8 +32,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": ""
+    "visita": "2026-12-31",
+    "nota": "A agenda (sesc-sc.com.br/agenda/) reúne o estado todo e não diz a cidade na lista: abrir cada exposição e ver a cidade. Em 31/12/2026 rendeu Elos de Olhal, no Museu de Florianópolis."
   },
   {
     "nome": "Maratona Cultural",
@@ -69,7 +69,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-31",
-    "nota": "Abre no navegador. Lista a data de fim de cada mostra. Mistura eventos de shopping e de outras cidades. Em 31/12/2026 trazia a ação com arte do Passeio Sapiens, na Cachoeira do Bom Jesus (até 31/05/2027): falta abrir a página."
+    "nota": "Abre no navegador. Lista a data de fim de cada mostra. Mistura eventos de shopping e de outras cidades. Lida inteira em 31/12/2026."
   },
   {
     "nome": "Pensa no Evento (Franz Cabaret e outros)",
