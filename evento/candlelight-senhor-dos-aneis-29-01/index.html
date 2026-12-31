@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="264" cy="192" r="86"/><circle cx="264" cy="192" r="66"/><circle cx="264" cy="192" r="46"/></g><path class="w1" d="M0 196C80 214 150 224 230 206S350 182 400 200V300H0Z"/><path class="w2" d="M0 240C100 252 170 254 250 240S350 224 400 236V300H0Z"/></svg><span class="tv">Teatro Dionísio</span></div><img src="/img/l/dionisio.svg" alt=""></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span></p><h1>Candlelight: O Senhor dos Anéis</h1></div>
-<p class="evpas" data-fim="2027-01-29" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-01-29" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Sexta, 29 de janeiro de 2027</b><span>19h. 60 min. 8+</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Teatro Dionísio</b><span>Ingleses</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Inteira R$ 107,00</b><span>Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 53,50 e entrada social R$ 74,90. Sem taxa de reserva. Visto em 31/12/2026.</span></dd></div></dl>
 <p class="why">Trilha da trilogia O Senhor dos Anéis pelo quarteto de cordas Monte Cristo, à luz de velas.</p>
 <p class="credit">Fonte: Fever (venda de ingressos). Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz, inspirada no local.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"candlelight-senhor-dos-aneis-29-01"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

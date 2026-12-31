@@ -38,7 +38,7 @@
 <div class="dph k-expo"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="352" cy="174" r="86"/><circle cx="352" cy="174" r="66"/><circle cx="352" cy="174" r="46"/></g><path class="w1" d="M0 196C80 214 150 224 230 206S350 182 400 200V300H0Z"/><path class="w2" d="M0 240C100 252 170 254 250 240S350 224 400 236V300H0Z"/></svg><span class="tv">Centro Cultural Veras</span></div></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-expo">Exposição</span></p><h1>Transmutar, Transfigurar, Transparecer, Transbordar</h1></div>
-<p class="evpas" data-fim="2027-04-10" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-04-10" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>17 de outubro de 2026 a 10 de abril de 2027</b><span>Ter a sex, 14h às 21h; sáb, 13h às 19h. O site não informa o funcionamento nos feriados</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Centro Cultural Veras</b><span>Córrego Grande</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Preço não encontrado</b><span>O site do Veras não informa o valor da entrada. Visto em 30/12/2026.</span></dd></div></dl>
 <p class="why">Coletiva nascida de uma residência conduzida por Efe Godoy: bandeiras e estandartes impressos em tecido, na Sala Mira. A página não informa o valor da entrada.</p>
 <p class="credit">Fonte: Centro Cultural Veras (site oficial). Fonte oficial.<br>Ilustração do Ilha em Cartaz.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"transmutar-transfigurar-veras"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

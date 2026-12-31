@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="296" cy="162" r="86"/><circle cx="296" cy="162" r="66"/><circle cx="296" cy="162" r="46"/></g><path class="w1" d="M0 208C60 190 120 188 200 204S320 226 400 206V300H0Z"/><path class="w2" d="M0 250C90 232 150 230 230 244S340 256 400 240V300H0Z"/></svg><span class="tv">P12 Jurerê</span></div></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span></p><h1>Natanzinho Lima</h1></div>
-<p class="evpas" data-fim="2027-01-01" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-01-01" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Sexta, 1 de janeiro de 2027</b><span>A partir das 13h. A página não informa a hora do show</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>P12 Jurerê</b><span>Jurerê</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>A partir de R$ 280,00</b><span>Pista, inteira. Taxa de R$ 33,60 à parte. Há áreas VIP e premium mais caras. Os lotes mudam. Valor visto em 30/12/2026. Em 31/12/2026 a venda seguia aberta, mas a página de compra não mostrou o valor na leitura.</span></dd></div></dl>
 <p class="why">Show nacional do cantor no primeiro dia do ano, à beira-mar, na temporada de verão do P12.</p>
 <p class="credit">Fonte: Ingresse (venda oficial do P12). Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"natanzinho-lima-p12-01-01"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

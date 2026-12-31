@@ -38,7 +38,7 @@
 <div class="dph k-expo"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="328" cy="162" r="86"/><circle cx="328" cy="162" r="66"/><circle cx="328" cy="162" r="46"/></g><path class="w1" d="M0 196C80 214 150 224 230 206S350 182 400 200V300H0Z"/><path class="w2" d="M0 240C100 252 170 254 250 240S350 224 400 236V300H0Z"/></svg><span class="tv">Biblioteca Pública de SC</span></div><img src="/img/e/livrolapis.svg" alt=""></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-expo">Exposição</span></p><h1>Traços e páginas: a arte catarinense no livro</h1></div>
-<p class="evpas" data-fim="2027-02-27" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-02-27" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>27 de novembro de 2026 a 27 de fevereiro de 2027</b><span>Seg a sáb. Biblioteca fechada de 19/12 a 03/01</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Biblioteca Pública de SC</b><span>Centro</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Preço não encontrado</b><span>A página não informa o valor da entrada. Visto em 30/12/2026.</span></dd></div></dl>
 <p class="why">Arte catarinense vista pelos livros do acervo da Biblioteca, no 1º andar da Biblioteca de Artes. Em cartaz até 27/02/2027, mas a Biblioteca está em recesso de 19/12 a 03/01.</p>
 <p class="credit">Fonte: Fundação Catarinense de Cultura. Fonte oficial.<br>Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"tracos-paginas-bpsc"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

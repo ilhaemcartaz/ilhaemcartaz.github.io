@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="296" cy="174" r="86"/><circle cx="296" cy="174" r="66"/><circle cx="296" cy="174" r="46"/></g><path class="w1" d="M0 196C80 214 150 224 230 206S350 182 400 200V300H0Z"/><path class="w2" d="M0 240C100 252 170 254 250 240S350 224 400 236V300H0Z"/></svg><span class="tv">Parque Náutico Walter Lange</span></div></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span><span class="tg fl-esg">Esgotado</span></p><h1>Léo Foguete, no Na Ilha Réveillon</h1></div>
-<p class="evpas" data-fim="2027-01-02" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-01-02" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Sábado, 2 de janeiro de 2027</b><span>A partir das 17h. 18+</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Parque Náutico Walter Lange</b><span>Centro</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Preço não encontrado</b><span>Ingressos esgotados na página de venda, que não mostra mais o valor. Visto em 31/12/2026.</span></dd></div></dl>
 <p class="why">Forró de Léo Foguete em fim de tarde de frente para a Ponte Hercílio Luz, com Vit e DJ Tutu.</p>
 <p class="credit">Fonte: Ingresse (venda de ingressos) e Guia Floripa. Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"leo-foguete-na-ilha-02-01"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="296" cy="210" r="86"/><circle cx="296" cy="210" r="66"/><circle cx="296" cy="210" r="46"/></g><path class="w1" d="M0 196C80 214 150 224 230 206S350 182 400 200V300H0Z"/><path class="w2" d="M0 240C100 252 170 254 250 240S350 224 400 236V300H0Z"/></svg><span class="tv">Amo Floripa Café e Bar</span></div></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span></p><h1>Réveillon AMO Floripa, com Meu Prazer</h1></div>
-<p class="evpas" data-fim="2026-12-31" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2026-12-31" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Quinta, 31 de dezembro de 2026</b><span>Abre às 19h, pagode da meia-noite às 3h. 18+</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Amo Floripa Café e Bar</b><span>Centro</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>A partir de R$ 79,90</b><span>Pista, 1º lote, sem comida nem bebida. Mesa reservada, com tábua de frios e espumante, R$ 570,00 por pessoa. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.</span></dd></div></dl>
 <p class="why">Virada na cabeceira da Ponte Hercílio Luz, com pagode do grupo Meu Prazer depois da meia-noite e DJ Monrá antes.</p>
 <p class="credit">Fonte: Pensa no Evento (plataforma de venda). Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"reveillon-amo-floripa-meu-prazer-31-12"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

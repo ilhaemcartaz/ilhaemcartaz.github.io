@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="352" cy="192" r="86"/><circle cx="352" cy="192" r="66"/><circle cx="352" cy="192" r="46"/></g><path class="w1" d="M0 214C90 186 170 190 250 208S360 214 400 196V300H0Z"/><path class="w2" d="M0 246C80 226 180 232 260 248S360 250 400 236V300H0Z"/></svg><span class="tv">Garden Family &amp; Friends</span></div><img src="/img/l/garden.svg" alt=""></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span></p><h1>Samba Madalena</h1></div>
-<p class="evpas" data-fim="2027-01-02" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-01-02" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Sábado, 2 de janeiro de 2027</b><span>16h às 22h. 18+</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Garden Family &amp; Friends</b><span>Campeche</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Inteira R$ 60,00</b><span>Ingresso do 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.</span></dd></div></dl>
 <p class="why">Primeira edição do ano da roda Samba Madalena, com cantores convidados.</p>
 <p class="credit">Fonte: Pensa no Evento (plataforma de venda). Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz, inspirada no local.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"samba-madalena-garden-02-01"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

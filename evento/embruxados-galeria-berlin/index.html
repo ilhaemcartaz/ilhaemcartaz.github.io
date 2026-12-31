@@ -38,7 +38,7 @@
 <div class="dph k-expo"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="264" cy="174" r="86"/><circle cx="264" cy="174" r="66"/><circle cx="264" cy="174" r="46"/></g><path class="w1" d="M0 214C90 186 170 190 250 208S360 214 400 196V300H0Z"/><path class="w2" d="M0 246C80 226 180 232 260 248S360 250 400 236V300H0Z"/></svg><span class="tv">Galeria Berlin</span></div><img src="/img/e/vassoura.svg" alt=""></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-expo">Exposição</span></p><h1>Embruxados e desterrados, de Susano Correia</h1></div>
-<p class="evpas" data-fim="" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Em cartaz desde 2 de dezembro de 2026</b><span>Abertura 02/12 às 19h. Visitação ter a sáb, 13h30 às 23h</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Galeria Berlin</b><span>Centro</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Preço não encontrado</b><span>A página não informa se a entrada é paga. Visto em 30/12/2026.</span></dd></div></dl>
 <p class="why">Exposição de Susano Correia na Galeria Berlin (Rua Vitor Konder, 409, Centro), aberta ao público a partir de 02/12/2026. A página não informa a data de encerramento nem se a entrada é gratuita. O evento de rua que aparecia no link anterior era a Feira de Cascaes, na Praça XV, e não tem relação com esta mostra.</p>
 <p class="credit">Fonte: De Olho na Ilha (página aberta); Berlin Floripa lista a mostra em cartaz. Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"embruxados-galeria-berlin"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

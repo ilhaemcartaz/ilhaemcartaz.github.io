@@ -38,7 +38,7 @@
 <div class="dph k-show"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="264" cy="210" r="86"/><circle cx="264" cy="210" r="66"/><circle cx="264" cy="210" r="46"/></g><path class="w1" d="M0 214C90 186 170 190 250 208S360 214 400 196V300H0Z"/><path class="w2" d="M0 246C80 226 180 232 260 248S360 250 400 236V300H0Z"/></svg><span class="tv">Espaço Pedra Saraiva de Cultura</span></div></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-show">Show</span></p><h1>Virada no Refúgio do Cacupé, com Machete d&#x27;Ilha e Léo Marelua</h1></div>
-<p class="evpas" data-fim="2026-12-31" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2026-12-31" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>Quinta, 31 de dezembro de 2026</b><span>Abre às 19h30, shows às 22h30 e 0h30, até 2h</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Espaço Pedra Saraiva de Cultura</b><span>Cacupé</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Ingresso</span></dt><dd><b>Inteira R$ 600,00</b><span>3º lote, com ceia e bebida. A venda de adulto no Sympla fechou em 30/12: pergunte à casa se ainda há vaga, o contato está na página. De 6 a 12 anos R$ 300,00, até 5 anos cortesia. Taxa de 10% à parte. Visto em 31/12/2026.</span></dd></div></dl>
 <p class="why">Brasilidades ao vivo com Chico Saraiva e Carolina Moya, do Machete d&#x27;Ilha, e Léo Marelua, Alexandre Vicente e Tiago Mecatti. Tem ceia e vista para os fogos da Beira-Mar.</p>
 <p class="credit">Fonte: Sympla (plataforma de venda). Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"virada-refugio-do-cacupe-31-12"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});

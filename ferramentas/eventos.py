@@ -191,7 +191,7 @@ def gera(base, eventos, status, lug, existentes):
 <div class="dph k-{cls}">{_capa(e)}{f'<img src="{src}" alt="">' if src else ''}</div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-{cls}">{E(e["cat"])}</span>{'<span class="tg fl-esg">Esgotado</span>' if e.get('esgotado') and not past else ''}</p><h1>{E(e["name"])}</h1></div>
-<p class="evpas" data-fim="{e.get('end') or ''}"{'' if past else ' hidden'}>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="{e.get('end') or ''}"{'>Este evento já passou. <a href="/">Veja o que vem por aí</a>' if past else ' hidden>'}</p>
 <dl class="dinfo">{fato('cal', 'Quando', E(dia), E(hora))}{fato('pin', 'Onde', E(e['venue']), E(e['area']))}{fato('tag', 'Entrada' if e.get('free') else 'Ingresso', nb(preco_txt(e)), nb(nota(e)), ' class="wide"')}</dl>
 <p class="why">{E(e["why"])}</p>
 <p class="credit">Fonte: {E(e["src"])}. {'Fonte oficial' if e['ver'] == 'oficial' else 'Imprensa ou venda de ingressos'}.<br>{cred}</p>
@@ -204,7 +204,7 @@ def gera(base, eventos, status, lug, existentes):
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}}
+{{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){{p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}}}
 {conta}</script>
 </body>
 </html>

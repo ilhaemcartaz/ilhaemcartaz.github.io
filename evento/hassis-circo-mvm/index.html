@@ -38,7 +38,7 @@
 <div class="dph k-expo"><div class="tcv" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="sn"><circle cx="328" cy="174" r="86"/><circle cx="328" cy="174" r="66"/><circle cx="328" cy="174" r="46"/></g><path class="w1" d="M0 214C90 186 170 190 250 208S360 214 400 196V300H0Z"/><path class="w2" d="M0 246C80 226 180 232 260 248S360 250 400 236V300H0Z"/></svg><span class="tv">Museu Victor Meirelles</span></div><img src="/img/e/circo.svg" alt=""></div>
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-expo">Exposição</span></p><h1>Hassis: do circo à celebração centenária</h1></div>
-<p class="evpas" data-fim="2027-02-26" hidden>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
+<p class="evpas" data-fim="2027-02-26" hidden></p>
 <dl class="dinfo"><div><dt><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span class="sr">Quando</span></dt><dd><b>2 de dezembro de 2026 a 26 de fevereiro de 2027</b><span>Abertura 02/12 às 18h30. Ter a sex, 10h às 18h; sáb, 10h às 15h</span></dd></div><div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Onde</span></dt><dd><b>Museu Victor Meirelles</b><span>Centro</span></dd></div><div class="wide"><dt><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span class="sr">Entrada</span></dt><dd><b>Entrada gratuita</b><span>O museu tem entrada gratuita, segundo o site oficial. Fecha nos feriados. Visto em 30/12/2026.</span></dd></div></dl>
 <p class="why">Artistas da ACAP reinterpretam o universo circense de Hassis no ano do centenário do artista. São 30 obras, entre pinturas, instalações, esculturas e bordados.</p>
 <p class="credit">Fonte: Correio da Manhã (datas e horários); a página do museu não lista a mostra. Imprensa ou venda de ingressos.<br>Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.</p>
@@ -51,7 +51,7 @@
 <div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
-{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}
+{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.hidden&&p.dataset.fim&&p.dataset.fim<t){p.innerHTML='Este evento já '+'passou. <a href="/">Veja o que vem por aí</a>';p.hidden=false}}
 (()=>{let o=false;try{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}catch{}
 if(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={},c=a=>{if(!feito[a]){feito[a]=1;try{navigator.sendBeacon('https://radar-cultural-api.heber-alvares.workers.dev/clique',JSON.stringify({acao:a,evento:"hassis-circo-mvm"}))}catch{}}};c('abriu');
 for(const t of ['click','auxclick'])document.addEventListener(t,v=>{if(v.button<2&&v.target.closest('[data-fonte]'))c('fonte')});
