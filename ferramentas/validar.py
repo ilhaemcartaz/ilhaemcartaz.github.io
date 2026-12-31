@@ -89,7 +89,15 @@ if lug:
     fb = sorted({e['area'] for e in ev if (e.get('end') or '9999') >= hoje[:10] and e.get('ver') != 'confirmar' and e['venue'] not in lug['casas'] and e['area'] not in lug['bairros'] and e['area'] not in ('Florianópolis', 'Vários bairros')})
     if fb: print('AVISO locais.json: bairro sem ponto no mapa, os eventos dele ficam fora do Perto de mim:', fb)
 mud = [l[3:] for l in git('status', '--porcelain', '-uall').splitlines()] + git('diff', '--name-only', 'origin/main', 'HEAD').split()
-fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json', 'sitemap.xml', 'locais.json', 'agenda-completa/index.html') and not m.startswith('img/')})
+# nas páginas, só o trecho gerado com os eventos escritos pode mudar numa atualização da agenda
+sys.path.insert(0, str(R / 'ferramentas')); import paginas
+PAGS = ['index.html', *(f'{s}/index.html' for s in paginas.PAGINAS)]
+if '--manutencao' not in sys.argv:
+    for p_ in PAGS:
+        try: igual = paginas.sem_lista((R / p_).read_text('utf-8')) == paginas.sem_lista(git('show', f'origin/main:{p_}'))
+        except Exception: igual = False
+        if not igual: err.append(f'{p_}: mudou fora da lista de eventos, e isso não pode mudar numa atualização')
+fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json', 'sitemap.xml', 'locais.json', 'agenda-completa/index.html', *PAGS) and not m.startswith('img/')})
 if fora and '--manutencao' not in sys.argv: err.append(f'arquivos que não podem mudar: {fora}')
 try:
     fo = json.loads((R / 'fontes.json').read_text('utf-8')); vu = set()
@@ -111,8 +119,9 @@ except Exception as e:
     err.append(f'fontes.json inválido: {e}')
 # a lista em texto (lida por buscadores e ferramentas de IA) tem de mostrar a mesma agenda
 try:
-    sys.path.insert(0, str(R / 'ferramentas')); import paginas
-    if (R / paginas.LISTA / 'index.html').read_text('utf-8') != paginas.completa((R / 'index.html').read_text('utf-8')) or (R / 'sitemap.xml').read_text('utf-8') != paginas.mapa(st): err.append('agenda-completa/ ou sitemap.xml desatualizado: rode python3 ferramentas/paginas.py e envie os dois')
+    base = (R / 'index.html').read_text('utf-8'); certo = {'index.html': paginas.home(base), 'agenda-completa/index.html': paginas.completa(base), 'sitemap.xml': paginas.mapa(st), **{f'{s}/index.html': paginas.gera(base, s) for s in paginas.PAGINAS}}
+    velha = [k for k, x in certo.items() if (R / k).read_text('utf-8') != x]
+    if velha: err.append(f'desatualizado: {velha}. Rode python3 ferramentas/paginas.py e envie todos')
 except Exception as e: err.append(f'agenda-completa/: {e!r}')
 if err: print('REPROVADO'); print('\n'.join('- ' + m for m in err)); sys.exit(1)
 nov = [i for i in ids if i not in old]; alt = [e['id'] for e in ev if e['id'] in old and e != old[e['id']]]

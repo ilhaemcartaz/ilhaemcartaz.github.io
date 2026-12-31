@@ -1,5 +1,7 @@
 """Páginas por assunto (gratis/, hoje/, fim-de-semana/), geradas a partir do index.html.
 São a mesma página, com título, endereço e filtro próprios; os eventos vêm sempre do mesmo events.json.
+Todas levam a agenda escrita no código, inclusive o index.html (só o trecho entre <div class="lt"> e <!--/lista-->): quem não roda a página,
+como as ferramentas de IA, lê os eventos ali. Para as pessoas nada muda: a agenda de verdade entra no lugar assim que a página abre.
 Gera ainda agenda-completa/ (igual à home, com os eventos escritos no código) e o sitemap.xml.
 Rode depois de mudar o index.html, o events.json ou o status.json: python3 ferramentas/paginas.py   (com --conferir, só avisa se estão desatualizadas)"""
 import html, json, pathlib, re, sys
@@ -14,7 +16,7 @@ PAGINAS = {
                           desc='Shows, teatro e exposições deste fim de semana em Florianópolis, de sexta a domingo, com horário, local e preço.'),
 }
 # igual à home para quem abre (mesmo título, topo e agenda; o canonical aponta para a home), mas com os eventos já escritos no código,
-# para as ferramentas de IA e os buscadores que não rodam a agenda. Fica fora do sitemap; a home aponta para ela num <noscript>.
+# para as ferramentas de IA e os buscadores que não rodam a agenda. Fica fora do sitemap; a lista curta da home aponta para ela.
 LISTA = 'agenda-completa'
 
 def gera(t, slug):
@@ -34,7 +36,17 @@ def gera(t, slug):
     troca(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script>')
     troca(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{p["h1"]}</h1>', 1)
     troca(r'const PG=null;', 'const PG=' + json.dumps({**{k: p[k] for k in ('h1', 'sub', 'f')}, 'url': f'/{slug}/'}, ensure_ascii=False, separators=(',', ':')) + ';', 1)
-    return raiz(t)
+    return raiz(poe(t, curta(*dados(), slug)))
+
+# o trecho com os eventos escritos: entre a abertura de #out e a marca <!--/lista-->
+TRECHO = re.compile(r'(?<=<div id="out" class="grid" tabindex="-1">).*?(?=</div><!--/lista-->)', re.S)
+def poe(t, txt):
+    t, n = TRECHO.subn(lambda m: txt, t); assert n == 1, n
+    return t
+sem_lista = lambda t: poe(t, '')
+def dados():
+    ler = lambda n: json.loads((R / n).read_text('utf-8')); return ler('events.json'), ler('status.json')
+def home(t): return poe(t, curta(*dados()))
 
 def raiz(t):
     # a página fica numa pasta: os caminhos passam a partir da raiz
@@ -42,16 +54,23 @@ def raiz(t):
     t = re.sub(r"fetch\('(events|status|anuncios|locais)\.json'", r"fetch('/\1.json'", t)
     return t
 
-def completa(t):
-    ler = lambda n: json.loads((R / n).read_text('utf-8')); txt = lista(ler('events.json'), ler('status.json'))
-    t, n = re.subn(r'(?<=<div id="out" class="grid" tabindex="-1">)<noscript>.*?</noscript>', lambda m: txt, t, flags=re.S); assert n == 1, n
-    return raiz(t)
+def completa(t): return raiz(poe(t, lista(*dados())))
 
 MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 SEM = 'segunda terça quarta quinta sexta sábado domingo'.split()
 
 # a lista em texto: a agenda de verdade entra no lugar dela assim que a página abre
-def lista(eventos, status):
+# slug: só os eventos daquela página, com as mesmas regras de datas do site; curto: uma linha por evento, para a página abrir leve
+def curta(eventos, status, slug=None):
+    import datetime as D
+    hoje = D.date.fromisoformat(status['conferido']); a, b = '0000', '9999'
+    if slug == 'hoje': a = b = str(hoje)
+    if slug == 'fim-de-semana':
+        w = hoje.weekday(); sex = hoje + D.timedelta(4 - w); a, b = str(max(hoje, sex)), str(sex + D.timedelta(2))
+    ev = [e for e in eventos if (e.get('end') or '9999') >= a and (e.get('start') or '0000') <= b and (slug != 'gratis' or e.get('free'))]
+    return lista(ev, status, True, a if slug == 'fim-de-semana' else None)
+
+def lista(eventos, status, curto_=False, desde=None):
     import datetime as D
     E = lambda s: html.escape(str(s), quote=True); hoje = status['conferido']
     d = lambda s: D.date.fromisoformat(s)
@@ -73,22 +92,29 @@ def lista(eventos, status):
     def item(e):
         return (f'<li><h4><a href="/#evento={E(e["id"])}">{E(e["name"])}</a></h4><p class="d">{E(quando(e))}. {E(e["time"])}</p>'
                 f'<p>{E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</p><p>{E(e["why"])}</p><p class="f">Fonte: <a href="{E(e["url"])}" rel="noopener">{E(e["src"])}</a></p></li>')
+    if curto_:
+        def item(e):
+            q = '' if marcado(e) and e['start'] == e.get('end') else quando(e) + '. '
+            return f'<li><a href="/#evento={E(e["id"])}">{E(e["name"])}</a>. {E(q)}{E(e["time"])}. {E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</li>'
     corpo = ''; mes = dia = None
+    datas.sort(key=lambda e: (max(e['start'], desde or hoje), e['name']))
     for e in datas:
-        s = max(e['start'], hoje)
+        s = max(e['start'], desde or hoje)
         if s[:7] != mes: corpo += ('</ul>' if dia else '') + f'<h2>{MES[int(s[5:7]) - 1].capitalize()} de {s[:4]}</h2>'; mes = s[:7]; dia = None
         if s != dia: corpo += ('</ul>' if dia else '') + f'<h3>{SEM[d(s).weekday()].capitalize()}, {curto(s)}</h3><ul>'; dia = s
         corpo += item(e)
     corpo += '</ul>' if dia else ''
-    return (f'<div class="lt"><p>{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.</p>{corpo}<h2>Em cartaz</h2><ul>{"".join(map(item, cartaz))}</ul></div>')
+    abre = f'Atualizado em {curto(hoje)} de {hoje[:4]}. '
+    abre += 'Veja os detalhes e a fonte de cada evento na <a href="/agenda-completa/">lista completa de eventos</a>.' if curto_ else f'{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.'
+    return f'<div class="lt"><p>{abre}</p>{corpo}' + (f'<h2>Em cartaz</h2><ul>{"".join(map(item, cartaz))}</ul>' if cartaz else '') + '</div>'
 
 def mapa(status):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f' <url><loc>{SITE}{s}</loc><lastmod>{status["atualizado"]}:00-03:00</lastmod></url>\n' for s in ['', *(f'{k}/' for k in PAGINAS)]) + '</urlset>\n'
 
 if __name__ == '__main__':
-    base = (R / 'index.html').read_text('utf-8'); velhas = []
+    base = home((R / 'index.html').read_text('utf-8')); velhas = []
     st = json.loads((R / 'status.json').read_text('utf-8'))
-    for arq, novo in [(R / s / 'index.html', gera(base, s)) for s in PAGINAS] + [(R / LISTA / 'index.html', completa(base)), (R / 'sitemap.xml', mapa(st))]:
+    for arq, novo in [(R / 'index.html', base)] + [(R / s / 'index.html', gera(base, s)) for s in PAGINAS] + [(R / LISTA / 'index.html', completa(base)), (R / 'sitemap.xml', mapa(st))]:
         if not arq.exists() or arq.read_text('utf-8') != novo:
             velhas.append(str(arq.relative_to(R)))
             if '--conferir' not in sys.argv: arq.parent.mkdir(exist_ok=True); arq.write_text(novo, 'utf-8')
