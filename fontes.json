@@ -14,8 +14,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
-    "nota": "Abre no navegador. É uma lista de notícias, sem ordem de data. Em 24/12/2026 só trazia o edital de 2027 e mostras já encerradas."
+    "visita": "2026-12-31",
+    "nota": "Abre no navegador. É uma lista de notícias, sem ordem de data. Em 24/12/2026 só trazia o edital de 2027 e mostras já encerradas. Em 31/12/2026 abriu: nada novo."
   },
   {
     "nome": "SeCArte / UFSC",
@@ -95,8 +95,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
-    "nota": "As páginas bileto.sympla.com.br só carregam em navegador. Categoria teatro lida em 23/12/2026: só humor e stand-up."
+    "visita": "2026-12-31",
+    "nota": "As páginas bileto.sympla.com.br só carregam em navegador. Categoria teatro lida em 23/12/2026: só humor e stand-up. Em 31/12/2026 a categoria Música e balada foi lida inteira, com 48 eventos: entrou Rebobina. O resto é festa com DJ."
   },
   {
     "nome": "Blueticket",
@@ -104,26 +104,26 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
-    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos. Em 24/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo. A página dos eventos mostra \"Evento não encontrado\" para o navegador automático, porque a consulta é recusada: não quer dizer que o evento saiu do ar."
+    "visita": "2026-12-31",
+    "nota": "A lista e os preços só aparecem no navegador. O preço está na página do evento ou em Comprar Ingressos. Em 24/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo. A página dos eventos mostra \"Evento não encontrado\" para o navegador automático, porque a consulta é recusada: não quer dizer que o evento saiu do ar. Em 31/12/2026 abriu com 63 eventos: os de Florianópolis já estavam na agenda."
   },
   {
     "nome": "Articket",
-    "url": "https://articket.com.br/",
+    "url": "https://articket.com.br/busca?q=florianopolis",
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": ""
+    "visita": "2026-12-31",
+    "nota": "Em 31/12/2026 a busca por florianopolis mostrou 6 shows, no Célula Showcase e no John Bull: entraram 5. Ler esta busca, e não a página inicial."
   },
   {
     "nome": "Shotgun",
-    "url": "https://shotgun.live/",
+    "url": "https://shotgun.live/pt-br/cities/florianopolis",
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026. Em 29/12/2026 recusou de novo. Em 31/12/2026 recusou o navegador de novo."
+    "visita": "2026-12-31",
+    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026. Em 29/12/2026 recusou de novo. Em 31/12/2026 recusou o navegador de novo. Em 31/12/2026 a página da cidade abriu no navegador, com 19 eventos: entraram 4 shows. O Tawai Summer Session (23/1 no Ribeirão da Ilha e 24/1 na Praia Mole) ficou fora porque ainda não informa o local: conferir em toda rodada."
   },
   {
     "nome": "De Olho na Ilha",
@@ -158,8 +158,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": null,
-    "nota": "Só shows; ignorar festas."
+    "visita": "2026-12-31",
+    "nota": "Só shows; ignorar festas. Em 31/12/2026 abriu e foi lida: os shows citados já estavam na agenda."
   },
   {
     "nome": "TocaOnde",
@@ -167,8 +167,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
-    "nota": "No fim da página reproduz o post da casa ou do artista. Em 24/12 e em 25/12/2026 pediu verificação humana no navegador; não insistir."
+    "visita": "2026-12-31",
+    "nota": "No fim da página reproduz o post da casa ou do artista. Em 24/12 e em 25/12/2026 pediu verificação humana no navegador; não insistir. Em 31/12/2026 abriu sem pedir verificação. A agenda completa, em /search, foi lida até março."
   },
   {
     "nome": "Songkick",
@@ -176,17 +176,17 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-23",
-    "nota": "Página da cidade: songkick.com/metro-areas/27059-brazil-florianopolis. Mistura festas do P12: filtrar."
+    "visita": "2026-12-31",
+    "nota": "Página da cidade: songkick.com/metro-areas/27059-brazil-florianopolis. Mistura festas do P12: filtrar. Em 31/12/2026 abriu com 14 datas. Madame Frankenstein, em 16/1, aparece sem local: conferir em toda rodada."
   },
   {
     "nome": "Bandsintown",
     "url": "https://www.bandsintown.com/",
     "tipo": "agregador",
-    "situacao": "ativa",
+    "situacao": "pausada",
     "desde": "2026-12-22",
     "visita": null,
-    "nota": "Recusa acesso direto."
+    "nota": "Pausada em 31/12/2026: recusa a leitura desde 22/12 e não chegou a ser lida. Testar uma vez por mês."
   },
   {
     "nome": "DiskIngressos",
@@ -194,8 +194,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-22",
-    "nota": "Vende peças do Teatro Pedro Ivo e do Teatro Ademir Rosa. O conteúdo só carrega em navegador: na página inicial, buscar por Florianópolis."
+    "visita": "2026-12-31",
+    "nota": "Vende peças do Teatro Pedro Ivo e do Teatro Ademir Rosa. O conteúdo só carrega em navegador: na página inicial, buscar por Florianópolis. Em 31/12/2026 abriu e a busca por Florianópolis foi lida: tudo já estava na agenda."
   },
   {
     "nome": "Fever, Florianópolis",
@@ -222,7 +222,7 @@
     "situacao": "ativa",
     "desde": "2026-12-23",
     "visita": "2026-12-24",
-    "nota": "Agenda completa da casa em São José, com link do vendedor de cada show. Só atração de destaque."
+    "nota": "Agenda completa da casa em São José, com link do vendedor de cada show. Só atração de destaque. Em 31/12/2026 o endereço não respondeu. A agenda da casa foi vista pela Uhuu."
   },
   {
     "nome": "Jazzinn Gastrobar",
@@ -239,8 +239,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Vende parte dos shows da Arena Opus. Abre em navegador."
+    "visita": "2026-12-31",
+    "nota": "Vende parte dos shows da Arena Opus. Abre em navegador. Em 31/12/2026 abriu: só A Bela e a Fera Symphonic, já na agenda."
   },
   {
     "nome": "Pensa no Evento, busca por Florianópolis",
@@ -248,8 +248,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Lista por data de todas as casas. Mistura restaurantes: filtrar. Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo."
+    "visita": "2026-12-31",
+    "nota": "Lista por data de todas as casas. Mistura restaurantes: filtrar. Em 23/12/2026 a leitura automática não foi liberada para este endereço; tentar de novo. Em 31/12/2026 abriu e a primeira página foi lida."
   },
   {
     "nome": "Rifferama, agenda de shows de SC",
@@ -257,8 +257,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
-    "nota": "Agenda estadual de shows por data, com link de venda. Não traz horário nem preço. Ignorar festas do P12."
+    "visita": "2026-12-31",
+    "nota": "Agenda estadual de shows por data, com link de venda. Não traz horário nem preço. Ignorar festas do P12. Em 31/12/2026 abriu: os shows de Florianópolis já estavam na agenda."
   },
   {
     "nome": "Garden Family & Friends",
@@ -275,8 +275,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos. Em 24/12 e em 26/12/2026 abriu sem conteúdo. Em 29/12/2026, sem conteúdo de novo. Em 30/12/2026, sem conteúdo."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Seção separada da de shows. A lista só aparece em navegador e mistura cidades: filtrar por Florianópolis. Preço no botão \"?\" do mapa de assentos. Em 24/12 e em 26/12/2026 abriu sem conteúdo. Em 29/12/2026, sem conteúdo de novo. Em 30/12/2026, sem conteúdo. Em 31/12/2026 abriu com 10 eventos: os três de Florianópolis já estavam na agenda."
   },
   {
     "nome": "C5 Produções",
@@ -329,8 +329,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
-    "nota": "Teatro. Em 24/12/2026 a página só mostrava botões por cidade e a programação de Florianópolis não foi aberta. Ler o trecho do Teatro Sesc Prainha, com entrada gratuita."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Em 24/12/2026 a página só mostrava botões por cidade e a programação de Florianópolis não foi aberta. Ler o trecho do Teatro Sesc Prainha, com entrada gratuita. Em 31/12/2026 abriu: nada à frente."
   },
   {
     "nome": "Floripa.com, eventos",
@@ -500,8 +500,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Vende shows da Arena Opus. A página do evento abre em leitura simples e mostra data e abertura, mas não os valores."
+    "visita": "2026-12-31",
+    "nota": "Vende shows da Arena Opus. A página do evento abre em leitura simples e mostra data e abertura, mas não os valores. Em 31/12/2026 abriu: nada em Florianópolis nos próximos 30 dias."
   },
   {
     "nome": "101 Tickets",
@@ -509,8 +509,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. De 24 a 27/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo."
+    "visita": "2026-12-31",
+    "nota": "Vende shows de punk, rock e metal do Desgosto e do John Bull. Só mostra o conteúdo no navegador, depois de alguns segundos. De 24 a 27/12/2026 abriu sem conteúdo. Em 30/12/2026 abriu sem conteúdo. Em 31/12/2026 abriu e foi lida rolando a tela até o fim de janeiro: entrou Fruto Sensual. O texto só aparece em imagem da tela, não no texto da página."
   },
   {
     "nome": "Centro Cultural Veras, programação atual",
@@ -518,17 +518,17 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-25",
-    "visita": "2026-12-25",
-    "nota": "Exposições, residências e instalações no Córrego Grande, com horário de visitação no rodapé. Há página de programações futuras. Falta abrir e avaliar as individuais de Wagner Kuroiwa (Tudo é sagrado) e de Efe Godoy (Polinizadores), as duas até 10/04/2027."
+    "visita": "2026-12-31",
+    "nota": "Exposições, residências e instalações no Córrego Grande, com horário de visitação no rodapé. Há página de programações futuras. Falta abrir e avaliar as individuais de Wagner Kuroiwa (Tudo é sagrado) e de Efe Godoy (Polinizadores), as duas até 10/04/2027. Em 31/12/2026 abriu: as mostras em cartaz já estavam na agenda."
   },
   {
     "nome": "Rolebom, agenda de Florianópolis",
-    "url": "https://rolebom.com/pt-br/florianopolis/calendar/fim-de-semana",
+    "url": "https://rolebom.com/pt-br/florianopolis/calendar/2027/01",
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-26",
-    "visita": "2026-12-26",
-    "nota": "Reúne eventos de bilheterias e produtoras por data, casa e bairro. A página do evento traz data, hora, endereço, preço e o texto da produção. Útil para eventos da Shotgun, que recusa o navegador. Mistura festas, trilhas e yoga: filtrar."
+    "visita": "2026-12-31",
+    "nota": "Reúne eventos de bilheterias e produtoras por data, casa e bairro. A página do evento traz data, hora, endereço, preço e o texto da produção. Útil para eventos da Shotgun, que recusa o navegador. Mistura festas, trilhas e yoga: filtrar. Em 31/12/2026 janeiro foi lido dia a dia em /calendar/2027/01/DD: entraram 3 shows. Muito bom para os dias fracos."
   },
   {
     "nome": "Teatro Pedro Ivo, agenda",
@@ -662,8 +662,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
-    "nota": "Sul da ilha: Campeche, Armação, Pântano do Sul, Ribeirão, Rio Tavares. Várias notícias de shows por semana."
+    "visita": "2026-12-31",
+    "nota": "Sul da ilha: Campeche, Armação, Pântano do Sul, Ribeirão, Rio Tavares. Várias notícias de shows por semana. Em 31/12/2026 as duas primeiras páginas foram lidas: entrou o Réveillon na Tapera."
   },
   {
     "nome": "Correio SC, programação do Carnaval 2027",
