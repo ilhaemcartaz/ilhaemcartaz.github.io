@@ -601,5 +601,86 @@
     "desde": "2026-12-30",
     "visita": "2026-12-30",
     "nota": "Notícias de shows, festivais, exposições e carnaval da Grande Florianópolis, com várias por semana. Em 30/12/2026 foi lida a lista de títulos. Faltou abrir: Nando Reis no Pregoeiros Summit 2027, INFNTY Festival no Music Park, Folianópolis 2027 e a matéria das exposições gratuitas."
+  },
+  {
+    "nome": "P12 Jurerê, temporada 2027 (Ingresse)",
+    "url": "https://p12.ingresse.com/",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Jurerê. Programação oficial da casa até março. Entram os shows com cantor ou banda; os dias só com DJ ficam de fora. Em cada show, o botão de compra mostra data, hora e valor por setor."
+  },
+  {
+    "nome": "Barzin (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/1482/barzin-floripa",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Centro. Pagode e sertanejo ao vivo no verão, com valor por lote."
+  },
+  {
+    "nome": "Bocaiúva Rooftop & Bar (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/2738/bocaiuva-roftoop-e-bar",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Centro. Música ao vivo a partir das 23h. Só nome na lista, sem valor."
+  },
+  {
+    "nome": "Céu de Floripa (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/873/ceu-de-floripa",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Lagoa da Conceição. Pagode com banda e noites de DJ; só entram as que têm banda."
+  },
+  {
+    "nome": "Seu Fulano (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/132/seu-fulano",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Estreito, no continente. Grupos ao vivo às 22h. Só nome na lista, sem valor."
+  },
+  {
+    "nome": "Alameda do Samba (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/1301/alameda-do-samba",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Coqueiros, no continente. Samba ao vivo."
+  },
+  {
+    "nome": "Sul de Floripa, agenda",
+    "url": "https://suldefloripa.com.br/agenda/",
+    "tipo": "imprensa",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Sul da ilha: Campeche, Armação, Pântano do Sul, Ribeirão, Rio Tavares. Várias notícias de shows por semana."
+  },
+  {
+    "nome": "Correio SC, programação do Carnaval 2027",
+    "url": "https://www.correiosc.com.br/carnaval-2027-florianopolis-shows-gratuitos-nove-arenas/",
+    "tipo": "imprensa",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Carnaval: Volta à Praça, Berbigão, arenas. Voltar para ver os horários dos shows, ainda não divulgados em 30/12/2026."
+  },
+  {
+    "nome": "Jornal Trindade",
+    "url": "https://jornaltrindade.com.br/florianopolis-lanca-carnaval-2027/",
+    "tipo": "imprensa",
+    "situacao": "ativa",
+    "desde": "2026-12-30",
+    "visita": "2026-12-30",
+    "nota": "Centro e Trindade. Traz a ordem dos desfiles do Carnaval 2027."
   }
 ]

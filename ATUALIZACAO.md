@@ -6,7 +6,8 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `ag
 
 ## O que entra
 - Eventos presenciais em Florianópolis de **teatro, shows e exposições**. Vizinhas (São José, Palhoça) só para atração de destaque.
-- Ficam de fora: festas de clube, baladas em Jurerê, música eletrônica de festa, programação de shopping, stand-up de bar, cursos, palestras, feiras e eventos infantis genéricos.
+- Entram shows com cantor, banda, dupla ou grupo ao vivo em qualquer casa, inclusive bares, beach clubs de Jurerê e viradas de ano com banda anunciada.
+- Ficam de fora: festas só com DJ, música eletrônica de festa, programação de shopping, stand-up de bar, cursos, palestras, feiras e eventos infantis genéricos.
 - Exceção: evento que o dono enviou por link entra e fica, mesmo fora do critério (ex.: Trip to Deep, Réveillon Bosque, Museu das Ilusões). A exceção vale só para o evento enviado, não para o gênero.
 - Teatro é a categoria mais vazia: procure sempre (CIC/Teatro Ademir Rosa, TAC, Teatro Pedro Ivo, Teatro da UFSC, Sesc Prainha, Casa Vermelha, grupos locais).
 - Em toda rodada, comece pelas fontes de `fontes.json` cuja nota começa com "Teatro.". No CIC e no TAC, leia o mês atual e os seis seguintes com `?iccaldate=AAAA-M-1`.
@@ -16,6 +17,11 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `ag
 1. **Fontes de partida:** cultura.sc.gov.br/programacao (todas as páginas), fundacaoculturalbadesc.com/agenda, guiafloripa.com.br/agenda (teatro e espetáculos, shows, exposições), secarte.ufsc.br.
 2. **Casas e venda:** Pensa no Evento (Franz Cabaret, John Bull), Sympla, Blueticket, Meaple, Articket, Shotgun, Livepass, Ticketmaster, Célula Showcase, Bugio, Sesc SC, Arena Opus, Stage Music Park, Museu Victor Meirelles, Fundação Hassis, Biblioteca Pública de SC, Museu de Florianópolis.
 3. **Imprensa e agregadores:** De Olho na Ilha, NSC Total, TocaOnde, Songkick, Bandsintown.
+
+## Todas as regiões, uma por uma (obrigatório em toda rodada)
+- Passe por todas, buscando casas e eventos em cada uma: Jurerê e Daniela; Canasvieiras, Cachoeira e Ponta das Canas; Ingleses e Santinho; Santo Antônio, Sambaqui, Cacupé e Ratones; Barra da Lagoa, Praia Mole e Joaquina; Lagoa da Conceição; Rio Tavares e Campeche; Armação, Pântano do Sul e Ribeirão; Centro, Agronômica, Trindade e Itacorubi; João Paulo e Saco Grande; Estreito, Coqueiros e o resto do continente.
+- Conte os eventos de cada um dos próximos 14 dias. Dia com menos de cinco, ou sexta e sábado com menos de oito, pede nova busca por aquela data antes de publicar. Se mesmo assim não houver mais nada confirmado, publique e diga isso no aviso.
+- No aviso final, diga quais regiões ficaram sem evento.
 
 ## Fontes novas
 `fontes.json` é o cadastro de fontes e cresce com o tempo. As listas acima são o ponto de partida.
