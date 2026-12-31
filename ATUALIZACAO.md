@@ -53,12 +53,14 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `ag
      - `inteira` é o valor sem a taxa. Se a página só mostra o valor com a taxa, use esse e diga em `pnote`.
      - Leia também data, horário e local na página de compra. Se ela discordar da notícia, vale a página de compra.
      - Aponte `url` para a página de compra, para a pessoa chegar direto aos ingressos. Se ela recusa leitura automática, mantenha o link que abre e diga em `pnote` onde comprar.
+     - Se o link do evento é uma notícia, ela não encerra a busca: procure a venda oficial pelo nome do evento nas bilheterias (Blueticket, Ingresse, Q2, Pensa no Evento, Sympla).
+     - Ao reler, abra todos os setores de novo. O lote vira, e setor que tinha saído da venda pode voltar mais barato.
      - Exposição e museu sem venda: procure a página de visitação do próprio espaço.
      - `inteira: null` só depois de tudo isso. Grave em `compra` a data (`AAAA-MM-DD`) dessa busca e explique em `pnote` o que a página mostrou. Refaça a busca a cada 7 dias. O validador reprova sem isso.
      - Exemplo de 28/12/2026: a notícia dizia que o show do Dazaranha era pago. No Sympla o ingresso era gratuito, com 1 kg de alimento, e estava esgotado.
   4. **Prazos:** evento de hoje até depois de amanhã, todo dia. Os demais, a cada 7 dias. Os "a confirmar", todo dia.
   5. Grave em `checado` a data (`AAAA-MM-DD`) em que as duas conferências foram feitas de verdade. Nunca grave sem ter lido. O validador reprova a rodada quando algum prazo vence.
-  6. **Fontes que discordam:** vale a casa ou a página de venda oficial. Se não der para decidir, use `ver: "confirmar"` e explique em `why`.
+  6. **Fontes que discordam:** vale a casa ou a página de venda oficial. Entre duas páginas de venda, vale a que está com a venda aberta, não a que já encerrou. Se não der para decidir, use `ver: "confirmar"` e explique em `why`.
   7. **Página que saiu do ar, ou evento que sumiu da agenda da casa:** mude para `ver: "confirmar"` (sai da vista) e anote o motivo em `why`. Só escreva "Cancelado: " com aviso da casa, do artista ou da produção.
   8. **Site que recusa a leitura:** não insista. Procure outra fonte. Se nenhuma confirmar até o prazo, mude para `ver: "confirmar"`.
 - Abra a página de cada evento novo antes de incluir. Resultado de busca não basta.
@@ -67,12 +69,20 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `ag
 - Agregador que reproduz o post da própria casa, do artista ou da produção com a data e o local, e informa o horário, vale como `imprensa`.
 - **Checagem diária dos "a confirmar" (obrigatória).** Em toda rodada, qualquer que seja o dia da semana e antes de procurar eventos novos, cheque um por um todos os eventos que ainda não passaram, inclusive os que estão fora da vista, e que têm `ver: "confirmar"` ou "A confirmar" no horário:
   1. Abra a página do evento. Depois procure pelo nome do artista ou da turnê, cidade e data: site da casa, bilheteria (101 Tickets, Minha Entrada, Pensa no Evento, Articket) e imprensa. Os agregadores costumam guardar local e preço antigos.
-  2. Achou o que faltava: preencha horário, local, preço e link, mude `ver` para `oficial` ou `imprensa` e atualize `updated`. Mudou de local ou de data: diga no começo de `why`. Foi cancelado: siga a regra de cancelamento.
-  3. Não achou: deixe como está, sem mudar `updated`.
-  4. Nos dois casos, grave `checado` com a data de hoje. O validador reprova a rodada se faltar algum.
-  5. No resumo, diga quais foram confirmados, quais mudaram e quais continuam fora da vista.
+  2. Antes de desistir, passe por estes quatro lugares: a agenda no site da própria casa (a página de agenda, não só a notícia da temporada), a bilheteria para onde o botão da casa leva, os links "Informações" ou "Ingressos" da agenda que citou o evento, e o cartaz publicado por quem organiza. Leia a imagem do cartaz: horário e valor muitas vezes só estão nela. Post de rede social serve para confirmar um evento, não para entrar em `fontes.json`. Se pedir login, não insista.
+  3. Achou o que faltava: preencha horário, local, preço e link, mude `ver` para `oficial` ou `imprensa` e atualize `updated`. Mudou de local ou de data: diga no começo de `why`. Foi cancelado: siga a regra de cancelamento.
+  4. Não achou: deixe como está, sem mudar `updated`.
+  5. Nos dois casos, grave `checado` com a data de hoje. O validador reprova a rodada se faltar algum.
+  6. No resumo, diga quais foram confirmados, quais mudaram e quais continuam fora da vista.
 - Reconfira os eventos futuros que já estão na lista, começando pelos próximos 30 dias e pelos `confirmar`: data, horário, local, preço, cancelamento e prorrogação.
 - Complete o que estiver faltando (horário, preço), troque link quebrado e prefira a página de venda ou oficial à imprensa.
+
+## Pendência se resolve na mesma rodada (obrigatória)
+- Antes de escrever o aviso final, faça três listas: eventos no ar que não foram relidos na rodada, eventos fora da vista e eventos sem valor. Tente resolver cada item das três antes de encerrar.
+- Só pode ir para o aviso como pendente o que foi procurado nesta rodada e não apareceu. Diga, para cada um, o que falta e por quê.
+- Museu, galeria e centro cultural: abra a lista do que está em cartaz e compare com a agenda. Exposição que está lá e não está aqui entra na mesma rodada.
+- Depois de publicar, confira a lista no ar com um endereço novo (`events.json?t=` e a hora), para não ler uma cópia antiga.
+- Exemplo de 30/12/2026: uma rodada terminou com 29 eventos sem reler, 10 fora da vista e vários sem valor. Na segunda busca, três foram confirmados, os desfiles ganharam valor, dois preços tinham mudado e duas exposições novas entraram. Tudo isso já estava publicado nas fontes.
 
 ## Regras dos dados
 - **Nunca apague um evento e nunca mude um `id`.** As marcações do dono dependem deles, e os eventos passados formam o histórico.
