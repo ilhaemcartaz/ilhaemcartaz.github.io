@@ -2,7 +2,7 @@
 São a mesma página, com título, endereço e filtro próprios; os eventos vêm sempre do mesmo events.json.
 Todas levam a agenda escrita no código, inclusive o index.html (só o trecho entre <div class="lt"> e <!--/lista-->): quem não roda a página,
 como as ferramentas de IA, lê os eventos ali. Para as pessoas nada muda: a agenda de verdade entra no lugar assim que a página abre.
-Gera ainda agenda-completa/ (igual à home, com os eventos escritos no código) e o sitemap.xml.
+Gera ainda uma página para cada evento (evento/ID/, em eventos.py), agenda-completa/ (igual à home, com os eventos escritos no código) e o sitemap.xml.
 Rode depois de mudar o index.html, o events.json ou o status.json: python3 ferramentas/paginas.py   (com --conferir, só avisa se estão desatualizadas)"""
 import html, json, pathlib, re, sys
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -14,6 +14,12 @@ PAGINAS = {
                  desc='Shows, teatro e exposições de hoje em Florianópolis, com horário, local e preço. Agenda gratuita, atualizada todos os dias.'),
     'fim-de-semana': dict(titulo='O que fazer no fim de semana em Florianópolis', h1='Fim de semana <br>em Florianópolis', sub='Programação cultural de sexta a domingo', f={'when': 'weekend'},
                           desc='Shows, teatro e exposições deste fim de semana em Florianópolis, de sexta a domingo, com horário, local e preço.'),
+    'shows': dict(titulo='Shows em Florianópolis', h1='Shows <br>em Florianópolis', sub='Música ao vivo na ilha e região', f={'cat': ['Show']},
+                  desc='Shows em Florianópolis e região, com data, horário, local e preço. Agenda de música ao vivo atualizada todos os dias.'),
+    'teatro': dict(titulo='Teatro em Florianópolis', h1='Teatro <br>em Florianópolis', sub='Peças em cartaz na ilha e região', f={'cat': ['Teatro']},
+                   desc='Peças de teatro em Florianópolis e região, com data, horário, local e preço. Agenda atualizada todos os dias.'),
+    'exposicoes': dict(titulo='Exposições em Florianópolis', h1='Exposições <br>em Florianópolis', sub='Arte para ver na ilha e região', f={'cat': ['Exposição']},
+                       desc='Exposições em cartaz em Florianópolis e região, com datas, horário de visita, local e preço. Agenda atualizada todos os dias.'),
 }
 # igual à home para quem abre (mesmo título, topo e agenda; o canonical aponta para a home), mas com os eventos já escritos no código,
 # para as ferramentas de IA e os buscadores que não rodam a agenda. Fica fora do sitemap; a lista curta da home aponta para ela.
@@ -63,11 +69,12 @@ SEM = 'segunda terça quarta quinta sexta sábado domingo'.split()
 # slug: só os eventos daquela página, com as mesmas regras de datas do site; curto: uma linha por evento, para a página abrir leve
 def curta(eventos, status, slug=None):
     import datetime as D
+    F = PAGINAS[slug]['f'] if slug else {}
     hoje = D.date.fromisoformat(status['conferido']); a, b = '0000', '9999'
     if slug == 'hoje': a = b = str(hoje)
     if slug == 'fim-de-semana':
         w = hoje.weekday(); sex = hoje + D.timedelta(4 - w); a, b = str(max(hoje, sex)), str(sex + D.timedelta(2))
-    ev = [e for e in eventos if (e.get('end') or '9999') >= a and (e.get('start') or '0000') <= b and (slug != 'gratis' or e.get('free'))]
+    ev = [e for e in eventos if (e.get('end') or '9999') >= a and (e.get('start') or '0000') <= b and (slug != 'gratis' or e.get('free')) and ('cat' not in F or e['cat'] in F['cat'])]
     return lista(ev, status, True, a if slug == 'fim-de-semana' else None)
 
 def lista(eventos, status, curto_=False, desde=None):
@@ -90,12 +97,12 @@ def lista(eventos, status, curto_=False, desde=None):
         p = 'Gratuito' if e.get('free') else e.get('inteira') or 'Valor não encontrado'
         return p[0].upper() + p[1:] + ('. Esgotado' if e.get('esgotado') else '')
     def item(e):
-        return (f'<li><h4><a href="/#evento={E(e["id"])}">{E(e["name"])}</a></h4><p class="d">{E(quando(e))}. {E(e["time"])}</p>'
+        return (f'<li><h4><a href="/evento/{E(e["id"])}/">{E(e["name"])}</a></h4><p class="d">{E(quando(e))}. {E(e["time"])}</p>'
                 f'<p>{E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</p><p>{E(e["why"])}</p><p class="f">Fonte: <a href="{E(e["url"])}" rel="noopener">{E(e["src"])}</a></p></li>')
     if curto_:
         def item(e):
             q = '' if marcado(e) and e['start'] == e.get('end') else quando(e) + '. '
-            return f'<li><a href="/#evento={E(e["id"])}">{E(e["name"])}</a>. {E(q)}{E(e["time"])}. {E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</li>'
+            return f'<li><a href="/evento/{E(e["id"])}/">{E(e["name"])}</a>. {E(q)}{E(e["time"])}. {E(e["cat"])}. {E(e["venue"])}, {E(e["area"])}. {E(preco(e))}.</li>'
     corpo = ''; mes = dia = None
     datas.sort(key=lambda e: (max(e['start'], desde or hoje), e['name']))
     for e in datas:
@@ -105,11 +112,16 @@ def lista(eventos, status, curto_=False, desde=None):
         corpo += item(e)
     corpo += '</ul>' if dia else ''
     abre = f'Atualizado em {curto(hoje)} de {hoje[:4]}. '
-    abre += 'Veja os detalhes e a fonte de cada evento na <a href="/agenda-completa/">lista completa de eventos</a>. Veja também: <a href="/hoje/">o que fazer hoje</a>, <a href="/fim-de-semana/">fim de semana</a> e <a href="/gratis/">eventos gratuitos</a>.' if curto_ else f'{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.'
+    abre += 'Veja os detalhes e a fonte de cada evento na <a href="/agenda-completa/">lista completa de eventos</a>. Veja também: <a href="/hoje/">o que fazer hoje</a>, <a href="/fim-de-semana/">fim de semana</a>, <a href="/gratis/">eventos gratuitos</a>, <a href="/shows/">shows</a>, <a href="/teatro/">teatro</a> e <a href="/exposicoes/">exposições</a>.' if curto_ else f'{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.'
     return f'<div class="lt"><p>{abre}</p>{corpo}' + (f'<h2>Em cartaz</h2><ul>{"".join(map(item, cartaz))}</ul>' if cartaz else '') + '</div>'
 
+def lugares(): return json.loads((R / 'locais.json').read_text('utf-8'))['casas']
+
 def mapa(status):
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f' <url><loc>{SITE}{s}</loc><lastmod>{status["atualizado"]}:00-03:00</lastmod></url>\n' for s in ['', *(f'{k}/' for k in PAGINAS)]) + '</urlset>\n'
+    # os eventos no ar; a data de cada um é a da última mudança nele
+    ev = [e for e in dados()[0] if e['ver'] != 'confirmar' and (e.get('end') or '9999') >= status['conferido']]
+    fim = ''.join(f' <url><loc>{SITE}evento/{e["id"]}/</loc><lastmod>{(e.get("updated") or e["added"])[:10]}</lastmod></url>\n' for e in ev)
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f' <url><loc>{SITE}{s}</loc><lastmod>{status["atualizado"]}:00-03:00</lastmod></url>\n' for s in ['', *(f'{k}/' for k in PAGINAS)]) + fim + '</urlset>\n'
 
 if __name__ == '__main__':
     base = home((R / 'index.html').read_text('utf-8')); velhas = []
@@ -118,5 +130,8 @@ if __name__ == '__main__':
         if not arq.exists() or arq.read_text('utf-8') != novo:
             velhas.append(str(arq.relative_to(R)))
             if '--conferir' not in sys.argv: arq.parent.mkdir(exist_ok=True); arq.write_text(novo, 'utf-8')
+    import eventos
+    ve = eventos.aplica(R, base, dados()[0], st, lugares(), '--conferir' in sys.argv)
+    if ve: velhas.append(f'evento/ ({len(ve)} arquivos)')
     if '--conferir' in sys.argv and velhas: sys.exit(f'desatualizado: {velhas}. Rode python3 ferramentas/paginas.py')
     print('páginas em dia' if not velhas else f'gravado: {velhas}')

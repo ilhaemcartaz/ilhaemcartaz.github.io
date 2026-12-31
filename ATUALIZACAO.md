@@ -2,7 +2,7 @@
 
 Endereço do site: **https://ilhaemcartaz.com.br/** (dados em https://ilhaemcartaz.com.br/events.json). O endereço antigo, ilhaemcartaz.github.io, só redireciona: confira a publicação sempre no novo.
 
-Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, as páginas e o `sitemap.xml` refeitos por `ferramentas/paginas.py` (`index.html`, `hoje/`, `gratis/`, `fim-de-semana/` e `agenda-completa/`) e, se necessário, `img/`. Essas páginas levam os eventos escritos no código, para o Google e as ferramentas de IA: só esse trecho muda, e só pelo `paginas.py`. Nunca edite à mão `index.html` nem as outras páginas, e nunca altere `servico/` ou `ferramentas/`.
+Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, as páginas e o `sitemap.xml` refeitos por `ferramentas/paginas.py` (`index.html`, `hoje/`, `gratis/`, `fim-de-semana/`, `shows/`, `teatro/`, `exposicoes/`, `agenda-completa/` e a página de cada evento em `evento/`) e, se necessário, `img/`. Essas páginas levam os eventos escritos no código, para o Google e as ferramentas de IA: só esse trecho muda, e só pelo `paginas.py`. Nunca edite à mão `index.html` nem as outras páginas, e nunca altere `servico/` ou `ferramentas/`.
 
 ## O que entra
 - Eventos presenciais em Florianópolis de **teatro, shows e exposições**. Vizinhas (São José, Palhoça) só para atração de destaque.
@@ -108,7 +108,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, as 
 - `curadoria`: registro interno sobre a programação dos teatros (não aparece mais na página). Atualize quando deixar de ser verdade.
 
 ## Antes de enviar
-Depois da última mudança em `events.json` ou `status.json`, rode `python3 ferramentas/paginas.py`. Ele refaz a lista em texto que os buscadores e as ferramentas de IA leem em `index.html`, `hoje/`, `gratis/`, `fim-de-semana/` e `agenda-completa/`, e o `sitemap.xml`. Envie todos junto com a agenda (`git add -A` depois de conferir `git status`).
+Depois da última mudança em `events.json` ou `status.json`, rode `python3 ferramentas/paginas.py`. Ele refaz a lista em texto que os buscadores e as ferramentas de IA leem em `index.html`, `hoje/`, `gratis/`, `fim-de-semana/`, `shows/`, `teatro/`, `exposicoes/` e `agenda-completa/`, a página de cada evento em `evento/ID/` e o `sitemap.xml`. Evento novo ganha página, evento que passou fica com o aviso "Este evento já passou" e evento `confirmar` perde a página: tudo sozinho. Envie todos junto com a agenda (`git add -A` depois de conferir `git status`).
 
 Rode `python3 ferramentas/validar.py`. Se falhar, corrija os dados, não o validador. Se não der para corrigir, não envie nada e avise.
 
