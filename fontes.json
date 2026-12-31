@@ -473,7 +473,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Só shows; festas de funk ficam de fora. Abrir em navegador."
   },
   {
@@ -581,7 +581,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Bar no Campeche com bandas de rock nos fins de semana. Entram os shows; karaokê e palco aberto ficam de fora. Abrir em navegador."
   },
   {
@@ -590,7 +590,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Shows nacionais e internacionais em Jurerê. Mostra data, abertura e horários, e leva à bilheteria oficial, sem valores. Lista só parte da agenda: em 30/12/2026, Dino Fonseca e Jack Johnson. Abrir em navegador."
   },
   {
@@ -626,7 +626,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Centro. Música ao vivo a partir das 23h. Só nome na lista, sem valor."
   },
   {
@@ -635,7 +635,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Lagoa da Conceição. Pagode com banda e noites de DJ; só entram as que têm banda."
   },
   {
@@ -644,7 +644,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Estreito, no continente. Grupos ao vivo às 22h. Só nome na lista, sem valor."
   },
   {
@@ -653,7 +653,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Coqueiros, no continente. Samba ao vivo."
   },
   {
@@ -691,5 +691,32 @@
     "desde": "2026-12-30",
     "visita": "2026-12-30",
     "nota": "Agenda da própria casa, com link para a venda na Q2 Ingressos. Trouxe Jorge & Mateus em 08/01."
+  },
+  {
+    "nome": "Guia Floripa, pré-carnaval",
+    "url": "https://guiafloripa.com.br/agenda/pre-carnaval",
+    "tipo": "imprensa",
+    "situacao": "ativa",
+    "desde": "2026-12-31",
+    "visita": "2026-12-31",
+    "nota": "Ensaios de bloco, esquentas e festas de rua antes do carnaval, com data, horário e valor. Rendeu os ensaios das Filhas de Eva em 31/12/2026."
+  },
+  {
+    "nome": "VibeIndex Florianópolis",
+    "url": "https://www.vibeindex.com.br/events/florianopolis-sc",
+    "tipo": "agregador",
+    "situacao": "ativa",
+    "desde": "2026-12-31",
+    "visita": "2026-12-31",
+    "nota": "Quatro páginas, com link para a venda. O horário aparece adiantado em três horas e a data pode virar o dia: use só para achar o evento e confira na venda."
+  },
+  {
+    "nome": "Live Hoje Florianópolis",
+    "url": "https://livehoje.com.br/agenda-de-shows/florianopolis",
+    "tipo": "agregador",
+    "situacao": "ativa",
+    "desde": "2026-12-31",
+    "visita": "2026-12-31",
+    "nota": "Cerca de 60 shows por data. Muitos sem horário: use só para achar o evento e confira na venda."
   }
 ]

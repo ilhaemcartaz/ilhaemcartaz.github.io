@@ -39,7 +39,12 @@
   "Teatro Dionísio": [-27.4362, -48.398],
   "Teatro Governador Pedro Ivo": [-27.5413, -48.5042],
   "The Search House": [-27.5731, -48.4271],
-  "Vila dos Araçás": [-27.6007, -48.4722]
+  "Vila dos Araçás": [-27.6007, -48.4722],
+  "Praça Bento Silvério": [-27.604, -48.4643],
+  "Lira Tênis Clube": [-27.5942, -48.5549],
+  "Santo Lua Restobar": [-27.4255, -48.4465],
+  "Brava Del Mar": [-27.4151, -48.4264],
+  "Espaço Pedra Saraiva de Cultura": [-27.5384, -48.5285]
  },
  "bairros": {
   "Agronômica": [-27.5781, -48.5357],
@@ -65,6 +70,8 @@
   "Santo Antônio de Lisboa": [-27.5049, -48.512],
   "São José": [-27.6158, -48.6276],
   "Trindade": [-27.5894, -48.5224],
-  "Vargem Pequena": [-27.4745, -48.4617]
+  "Vargem Pequena": [-27.4745, -48.4617],
+  "Cachoeira do Bom Jesus": [-27.4265, -48.4237],
+  "Cacupé": [-27.5372, -48.5246]
  }
 }
