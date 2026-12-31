@@ -105,7 +105,7 @@ def lista(eventos, status, curto_=False, desde=None):
         corpo += item(e)
     corpo += '</ul>' if dia else ''
     abre = f'Atualizado em {curto(hoje)} de {hoje[:4]}. '
-    abre += 'Veja os detalhes e a fonte de cada evento na <a href="/agenda-completa/">lista completa de eventos</a>.' if curto_ else f'{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.'
+    abre += 'Veja os detalhes e a fonte de cada evento na <a href="/agenda-completa/">lista completa de eventos</a>. Veja também: <a href="/hoje/">o que fazer hoje</a>, <a href="/fim-de-semana/">fim de semana</a> e <a href="/gratis/">eventos gratuitos</a>.' if curto_ else f'{len(ev)} eventos de teatro, shows e exposições em Florianópolis e região.'
     return f'<div class="lt"><p>{abre}</p>{corpo}' + (f'<h2>Em cartaz</h2><ul>{"".join(map(item, cartaz))}</ul>' if cartaz else '') + '</div>'
 
 def mapa(status):
