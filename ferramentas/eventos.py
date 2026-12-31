@@ -19,14 +19,16 @@ CSS = """
 /* página do evento: a janela do site, aberta numa página */
 main.w.evp{outline:none;padding-top:20px;padding-bottom:96px}main.evp::before{display:none}
 .evp .trilha{max-width:720px;margin:0 auto 14px;display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;font-weight:600;color:var(--mute)}.evp .trilha a{color:var(--act);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}.evp .trilha a:hover{text-decoration:underline;text-underline-offset:4px}.evp .trilha i{font-style:normal;display:inline-flex;align-items:center}
-.evc{max-width:720px;margin:0 auto;border-radius:24px;overflow:clip;background:var(--sheet);box-shadow:inset 0 0 0 1px var(--hair)}
+.evc{max-width:720px;margin:0 auto;border-radius:24px;overflow:clip;background:var(--sheet);position:relative}.evc::after{content:'';position:absolute;inset:0;z-index:6;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--hair);pointer-events:none}
+.evc .dbd>p{margin:0}
+@media(min-width:761px){footer .evb{grid-template-columns:1fr auto}}footer .evf{grid-template-columns:repeat(2,minmax(0,1fr))}footer .evf>:last-child{grid-column:auto}footer .evf>:last-child ul{display:block}
 .evc .dbd h1{margin:10px 0 0;font:800 clamp(25px,4.4vw,36px)/1.1 var(--head);letter-spacing:-.04em;text-wrap:balance}
 .evc .dph{border-radius:24px 24px 0 0}.evc .foot{display:flex;gap:10px;flex-wrap:wrap;border-radius:0 0 24px 24px}.evc .foot a.btn,.evv{text-decoration:none}
 .evpas{margin:0;padding:12px 16px;border-radius:12px;background:var(--actbg);font-weight:600}.evpas[hidden]{display:none}.evpas a{color:var(--act)}
 .evr{max-width:720px;margin:48px auto 0}.evr h2{margin:0 0 6px;font:800 clamp(22px,3vw,28px)/1.15 var(--head);letter-spacing:-.03em}.evr ul{list-style:none;margin:0 0 24px;padding:0}
 .evr li a{display:block;padding:14px 0;border-bottom:1px solid var(--hair);color:inherit;text-decoration:none}.evr li b{display:block;font:700 16px/1.3 var(--head)}.evr li a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.evr li span{display:block;margin-top:3px;color:var(--soft);font-size:14px}
 .cab .evv{white-space:nowrap}
-@media(min-width:700px){.evc .foot{position:static}}@media(max-width:699px){main.w.evp{padding-top:12px}.evr{margin-top:36px}}
+@media(min-width:700px){.evc .foot{position:static}}@media(max-width:699px){main.w.evp{padding-top:12px}.evr{margin-top:36px}}@media(max-width:640px){.cab .bar:has(.evv) .logo{height:42px}}
 """
 
 def _hash(s):
@@ -48,6 +50,12 @@ def data_txt(e, curta=False):
     if b: return f'Em cartaz até {dia(b)} de {b[:4]}'
     return f'Em cartaz desde {dia(a)} de {a[:4]}' if a else 'Em cartaz'
 def preco_txt(e): return 'Entrada gratuita' if e.get('free') else (cap(e['inteira']) if str(e['inteira']).lower().startswith('a partir') else 'Inteira ' + e['inteira']) if e.get('inteira') else 'Preço não encontrado'
+
+def nota(e):
+    # igual ao notaP() do site: não repete "Entrada gratuita" embaixo de "Entrada gratuita"
+    n = e.get('pnote') or ''
+    if e.get('free'): n = re.sub(r'^Entrada gratuita(?:[.,]\s*|$)', '', n)
+    return n[:1].upper() + n[1:]
 
 def _data_curta(e):
     c = lambda s, ano=True: f'{d(s).day}/{d(s).month}' + (f'/{s[:4]}' if ano else '')
@@ -122,7 +130,7 @@ def gera(base, eventos, status, lug, existentes):
     css = css.replace('\n', '\n'); v = hashlib.sha256(css.encode()).hexdigest()[:10]
     temas, locais = (json.loads(re.sub(r"'", '"', um(r'const %s=(\{.*?\});' % n)[1])) for n in ('TEMAS', 'LOCAIS'))
     bilh = re.compile(um(r'const BILH=/(.*?)/;\n')[1].replace('\\/', '/'))
-    simb = ''.join(um(r'<symbol id="i-%s".*?</symbol>' % n)[0] for n in ('cal', 'pin', 'tag', 'ext', 'bm', 'arrow', 'insta', 'chev'))
+    simb = ''.join(um(r'<symbol id="i-%s".*?</symbol>' % n)[0] for n in ('cal', 'pin', 'tag', 'ext', 'bm', 'arrow', 'insta', 'chev', 'music', 'frame', 'masks', 'sun', 'calw', 'calm'))
     icones = '\n'.join(re.findall(r'<meta name="theme-color"[^>]*>|<link rel="(?:icon|apple-touch-icon|preconnect|preload)"[^>]*>|<noscript><link rel="stylesheet".*?</noscript>', base.split('<style>')[0])).replace('href="img/', 'href="/img/')
     marca = um(r'<a class="brand".*?</a>')[0]; onda = um(r'<div class="fmar".*?</div>')[0]; logo = um(r'<a class="fbrand".*?</a>')[0].replace('href="#"', 'href="/"').replace('voltar ao topo', 'página inicial')
     insta = um(r'<a class="fk fig".*?</a>')[0]
@@ -134,14 +142,14 @@ def gera(base, eventos, status, lug, existentes):
     vivos = [e for e in vis if not passou(e)]; marcado = lambda e: bool(e.get('start') and e.get('end')) and (d(e['end']) - d(e['start'])).days <= 7
     chave = lambda e: (max(e.get('start') or hoje, hoje), e['name'])
     liga = lambda e, aqui=None: f'<li><a href="/evento/{E(e["id"])}/"><b>{E(e["name"])}</b><span>{E(data_txt(e))}. {"" if e["venue"] == aqui else E(e["venue"]) + ". "}{nb(preco_txt(e))}.</span></a></li>'
-    pe = ''.join(f'<div><h2>{h}</h2><ul>' + ''.join(f'<li><a href="{u}" class="fk"><span>{t}</span></a></li>' for t, u in l) + '</ul></div>' for h, l in (('O que ver', (('Shows', '/shows/'), ('Exposições', '/exposicoes/'), ('Teatro', '/teatro/'), ('Gratuitos', '/gratis/'))), ('Quando', (('Hoje', '/hoje/'), ('Fim de semana', '/fim-de-semana/'), ('Agenda inteira', '/')))))
+    pe = ''.join(f'<div><h2>{h}</h2><ul>' + ''.join(f'<li><a href="{u}" class="fk">{ic(i)}<span>{t}</span></a></li>' for t, u, i in l) + '</ul></div>' for h, l in (('O que ver', (('Shows', '/shows/', 'music'), ('Exposições', '/exposicoes/', 'frame'), ('Teatro', '/teatro/', 'masks'), ('Gratuitos', '/gratis/', 'tag'))), ('Quando', (('Hoje', '/hoje/', 'sun'), ('Fim de semana', '/fim-de-semana/', 'calw'), ('Agenda inteira', '/', 'calm')))))
     sai = {'evento/estilo.css': css}; TIT = titulos(sorted(vis, key=lambda e: e['id']))
     for e in vis:
         past = passou(e)
         if past and e['id'] not in existentes: continue
         url = f'{SITE}evento/{e["id"]}/'; cls, slug, plural, _ = TIPO[e['cat']]
         te, il = temas.get(e['id']), locais.get(e['venue']); src = f'/img/e/{te}.svg' if te else f'/img/l/{il}.svg' if il else ''
-        cred = 'Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.' if te else 'Ilustração do Ilha em Cartaz, inspirada no local.' if il else 'A capa é um desenho do site com o nome do local.'
+        cred = 'Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.' if te else 'Ilustração do Ilha em Cartaz, inspirada no local.' if il else 'Ilustração do Ilha em Cartaz.'
         dia = data_txt(e); hora = e['time'] if e.get('time') and e['time'].lower() != 'a confirmar' else 'Horário a confirmar'
         tit = E(TIT[e['id']]); desc = E(descricao(e))
         fato = lambda i, r, b, s, c='': f'<div{c}><dt>{ic(i)}<span class="sr">{r}</span></dt><dd><b>{b}</b>' + (f'<span>{s}</span>' if s else '') + '</dd></div>'
@@ -184,7 +192,7 @@ def gera(base, eventos, status, lug, existentes):
 <div class="dbd">
 <div class="dtop"><p class="tags"><span class="tg t-{cls}">{E(e["cat"])}</span>{'<span class="tg fl-esg">Esgotado</span>' if e.get('esgotado') and not past else ''}</p><h1>{E(e["name"])}</h1></div>
 <p class="evpas" data-fim="{e.get('end') or ''}"{'' if past else ' hidden'}>Este evento já passou. <a href="/">Veja o que vem por aí</a></p>
-<dl class="dinfo">{fato('cal', 'Quando', E(dia), E(hora))}{fato('pin', 'Onde', E(e['venue']), E(e['area']))}{fato('tag', 'Entrada' if e.get('free') else 'Ingresso', nb(preco_txt(e)), nb(e.get('pnote') or ''), ' class="wide"')}</dl>
+<dl class="dinfo">{fato('cal', 'Quando', E(dia), E(hora))}{fato('pin', 'Onde', E(e['venue']), E(e['area']))}{fato('tag', 'Entrada' if e.get('free') else 'Ingresso', nb(preco_txt(e)), nb(nota(e)), ' class="wide"')}</dl>
 <p class="why">{E(e["why"])}</p>
 <p class="credit">Fonte: {E(e["src"])}. {'Fonte oficial' if e['ver'] == 'oficial' else 'Imprensa ou venda de ingressos'}.<br>{cred}</p>
 </div>
@@ -192,8 +200,8 @@ def gera(base, eventos, status, lug, existentes):
 </article>
 <section class="evr" aria-label="Outros eventos">{rel}</section>
 </main>
-<footer>{onda}<div class="w fr"><div class="fb">{logo}<p>Teatro, shows e exposições em Florianópolis e região.</p>{insta}</div><nav class="fcols" aria-label="Atalhos da agenda">{pe}</nav></div>
-<div class="w fbase"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
+<footer>{onda}<div class="w fr"><div class="fb">{logo}<p>Teatro, shows e exposições em Florianópolis e região.</p>{insta}</div><nav class="fcols evf" aria-label="Atalhos da agenda">{pe}</nav></div>
+<div class="w fbase evb"><div class="fx"><p>Agenda atualizada diariamente.</p></div><div class="fl"><a href="/#privacidade" rel="nofollow">Privacidade</a></div></div></footer>
 </div>
 <script>
 {{const p=document.querySelector('.evpas'),h=new Date(),t=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-');if(p.dataset.fim&&p.dataset.fim<t)p.hidden=false}}

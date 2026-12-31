@@ -477,14 +477,14 @@ body{padding:0;background:var(--sheet)}
 .rot b{font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-.03em}
 .dia:hover .rot{background:light-dark(#fffaf7,#2f6a75)}
 .dia[aria-pressed=true] .rot{background:light-dark(#1c3946,#fffaf7);color:light-dark(#fffaf7,#1c3946)}
-.dia:focus-visible{outline:none}.dia:focus-visible .rot{outline:2px solid var(--ink);outline-offset:1px}
+.dia:focus-visible{outline:none}.dia:focus-visible .rot{outline:2px solid var(--ink);outline-offset:-2px}
 .mar{position:absolute;left:0;bottom:0;width:100%;pointer-events:none}
 .m1{z-index:0;height:142px;fill:var(--sea1)}.m2{z-index:2;height:124px;fill:var(--sea2)}
 /* filtros */
 nav.w{padding-top:20px;padding-bottom:20px}
 .fbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
 .fbar .quick{margin:0}
-.fgrid{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(164px,1fr) minmax(124px,.8fr) auto auto;gap:8px;flex:1 1 680px;max-width:880px}#pertoBtn[aria-pressed=true]{background:var(--act);color:var(--onact);border-color:var(--act)}
+.fgrid{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(164px,1fr) minmax(124px,.8fr) auto auto;gap:8px;flex:1 1 680px}#pertoBtn[aria-pressed=true]{background:var(--act);color:var(--onact);border-color:var(--act)}
 .fgrid .fld:first-child{grid-column:auto}
 .face,.fld input,.fld select,.fld.more button{border-radius:12px;border-color:var(--brd)}
 #quick .qg{gap:4px}
@@ -589,7 +589,7 @@ dialog#evDlg{width:min(720px,calc(100% - 20px));border-radius:24px}
 .vai .dec button[aria-pressed=true]{background:light-dark(#1c3946,#fffaf7);color:light-dark(#fffaf7,#1c3946)}
 /* rodapé */
 footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
-@media(max-width:1000px){#morePanel{grid-template-columns:1fr 1fr}.fgrid{max-width:none}}
+@media(max-width:1000px){#morePanel{grid-template-columns:1fr 1fr}}@media(max-width:860px) and (min-width:741px){.fgrid{grid-template-columns:minmax(108px,1fr) 164px minmax(104px,.8fr) auto auto}.fgrid .fld.more button{padding:0 13px;gap:8px}}
 @media(max-width:640px){
 .w{padding-left:18px;padding-right:18px}.dscroll{margin:0 -18px;padding:0 18px}
 .topo .bar{flex-wrap:wrap}.topo .brand{flex:1 1 100%}.topo .tools{flex:1 1 100%;justify-content:space-between}.topo .sub{flex:1 1 150px}.tit{padding-top:28px}.dias{height:310px}
@@ -610,7 +610,7 @@ footer{margin:0;padding:40px 0 20px;background:var(--sea2);color:var(--ink)}
 .topo .tools{flex-wrap:wrap}.topo .btn.pri{white-space:nowrap;flex:none}
 }
 .fbar~*{scroll-margin-top:12px}
-@media(max-width:700px) and (min-width:641px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .fld:first-child{grid-column:1/-1}.fgrid .more{grid-column:1/-1}}
+@media(max-width:740px) and (min-width:641px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .fld:first-child{grid-column:1/-1}.fgrid .more{grid-column:1/-1}}
 @media(max-width:374px){.sortsel{flex:1 1 100%}.rside .vt{flex:1 1 100%}.rside .vt button{flex:1;justify-content:center}.topo .sub{flex-basis:100%}.depois h2{font-size:29px}.fgrid{gap:8px 6px}.fgrid .face{padding:0 24px 0 12px}.fgrid .face .fv{font-size:13px}.fgrid .trail{right:9px}}
 @media(pointer:coarse){.q,.q.zero,footer .src a{min-height:44px}.ap{min-height:44px}.clear{min-height:44px}.vt button,.vt button:first-child{height:44px}.bmk{width:44px;height:44px}footer .fbrand{min-height:44px}}
 /* ---------- tags: fundo suave, cantos de 8 px, mesma cor para o mesmo sentido em toda a página ---------- */
@@ -712,7 +712,7 @@ dialog#syDlg{margin:auto;width:min(720px,calc(100% - 20px));max-height:calc(100d
 .syph .xbtn{position:absolute;z-index:2;right:16px;top:16px;width:44px;height:44px;background:var(--sheet);color:var(--ink);box-shadow:none}
 .sybd{padding:26px 40px 28px;display:grid;gap:18px}.sybd>[hidden],.syac [hidden]{display:none}
 .syf .sybd h2{font:800 clamp(25px,4.4vw,34px)/1.1 var(--head);letter-spacing:-.04em}.syf .sybd p{margin:0}.syf #syTxt{margin-top:8px;font-size:16px;color:var(--ink)}
-.syben{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;padding-top:18px;border-top:1px solid var(--ink)}.syben dt{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3}.syben dd{margin:2px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
+.syben{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;padding-top:18px;border-top:1px solid var(--hair)}.syben dt{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3}.syben dd{margin:2px 0 0;font-size:14px;line-height:1.45;color:var(--soft)}
 .sycp{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 20px}.sycp input:not([type=checkbox]){margin:0!important}.syf label .syd{margin:0 0 0 4px;font-weight:500;font-size:13px;color:var(--soft)}
 .sycx{position:relative}.sycx input{padding-right:92px!important}.syolho{position:absolute;right:4px;top:4px;height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--act);font:700 14px/1 var(--head);cursor:pointer}
 .syf .sybd .sye{min-height:0}.sybd .sye:empty{display:none}
@@ -1110,6 +1110,8 @@ dialog#foiDlg,dialog#ptDlg{margin:auto;padding:0;border:0;width:min(520px,calc(1
 <script>
 {
 const CATS=['Teatro','Show','Exposição'];
+/* não repete "Entrada gratuita" embaixo de "Entrada gratuita" */
+const notaP=e=>{const n=e.free?e.pnote.replace(/^Entrada gratuita(?:[.,]\s*|$)/,''):e.pnote;return n&&n[0].toUpperCase()+n.slice(1)};
 const SLUG={Teatro:'teatro',Show:'show','Exposição':'expo'};
 const CICON={Teatro:'ticket',Show:'music','Exposição':'frame'};
 const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
@@ -1509,7 +1511,7 @@ function photoFor(e){
   const te=TEMAS[e.id],il=LOCAIS[e.venue];
   if(te)return {src:'img/e/'+te+'.svg',ill:false,credit:'Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.'};
   if(il)return {src:'img/l/'+il+'.svg',ill:false,credit:'Ilustração do Ilha em Cartaz, inspirada no local.'};
-  return {src:null,ill:false,credit:'Sem foto: a capa é um desenho do site com o nome do local.'};
+  return {src:null,ill:false,credit:'Ilustração do Ilha em Cartaz.'};
 }
 function detail(e){
   const it=items[e.id]||{};
@@ -1525,7 +1527,7 @@ function detail(e){
   return `<div class="dph k-${SLUG[e.cat]}">${typeCover(e)}${ph.src?`<img src="${esc(ph.src)}" alt=""${ph.pos?` style="object-position:${esc(ph.pos)}"`:''}>`:''}${ph.ill?`<span class="falta">${esc(ph.ill)}</span>`:''}<button type="button" class="xbtn" data-a="close" aria-label="Fechar">${ic('x')}</button></div>
   <div class="dbd">
   <div class="dtop"><p class="tags">${tagsHtml(e,it)}</p><h2>${esc(e.name)}</h2></div>
-  <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
+  <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(notaP(e)):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
   <div class="vai"><div class="vl2"><h3>${isPast(e)?'Você foi?':'Você vai?'}</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   <div class="dmais"><button type="button" data-a="envia">${ic('envia')}<span>${cvEnvia()?'Enviar para alguém':'Copiar link do evento'}</span></button></div>
@@ -1811,7 +1813,9 @@ function renderVenues(){
   $('area').innerHTML='<option value="">Todas</option>'+col(e=>e.area).map(v=>`<option value="${esc(v)}"${v===F.area?' selected':''}>${esc(areaName(v))}</option>`).join('');
   $('when').innerHTML='<option value="up">A partir de hoje</option>'+DATE_OPTS.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')+'<option value="custom">Escolher datas</option><option value="all">Todas as datas</option>';
   const tc={};for(const e of EV)for(const t of e.tags||[])tc[t]=(tc[t]||0)+1;
-  TAGS=Object.keys(tc).filter(t=>tc[t]>=3&&t!=='gratuito').sort((a,b)=>tc[b]-tc[a]||a.localeCompare(b,'pt'));
+  /* ordem pelo mesmo número que aparece no botão */
+  const tv={};for(const e of EV)if(match(e,F,'tags'))for(const t of e.tags||[])tv[t]=(tv[t]||0)+1;
+  TAGS=Object.keys(tc).filter(t=>tc[t]>=3&&t!=='gratuito').sort((a,b)=>(tv[b]||0)-(tv[a]||0)||a.localeCompare(b,'pt'));
 }
 const SK=[];
 function skin(sel,inline){
@@ -1886,7 +1890,9 @@ function skMode(){for(const o of SK){const c=mqCoarse.matches;
   o.sel.tabIndex=c?0:-1;if(c)o.sel.removeAttribute('aria-hidden');else o.sel.setAttribute('aria-hidden','true')}}
 mqCoarse.addEventListener('change',skMode);
 /* no celular bem estreito, a frase da busca não cabe */
-const mqMini=matchMedia('(max-width:359px)'),qFrase=()=>{$('q').placeholder=mqMini.matches?'Buscar':'Artista, evento ou local'};mqMini.addEventListener('change',qFrase);qFrase();
+/* a frase mais longa que cabe inteira no campo de busca */
+const qLapis=document.createElement('canvas').getContext('2d'),qFrase=()=>{const q=$('q'),s=getComputedStyle(q),l=q.getBoundingClientRect().width-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)-17;qLapis.font=s.fontWeight+' '+s.fontSize+' '+s.fontFamily;const f=['Artista, evento ou local','Artista ou local','Buscar'].find(x=>qLapis.measureText(x).width<=l)||'Buscar';if(q.placeholder!==f)q.placeholder=f};
+new ResizeObserver(qFrase).observe($('q'));document.fonts?.ready.then(qFrase);
 function initSk(){for(const [id,inl] of [['when',1],['area',1],['venue',0],['sort',1],['ver',0],['price',0]])skin($(id),inl);skMode()}
 function syncControls(){
   {const w=$('when');w.querySelector('[data-dia]')?.remove();if(F.when.startsWith('d:')){const o=new Option(cap(wdOf(F.when.slice(2)))+', '+dmy(F.when.slice(2)),F.when);o.dataset.dia='1';w.add(o)}}
