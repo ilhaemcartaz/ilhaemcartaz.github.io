@@ -1907,12 +1907,13 @@ function saveItem(id){
   lsSet();
 }
 function saveMeta(){
+  if(outraAba())return;
   if(mode==='sync'){lsSet();return syncJa()}
   if(mode==='db')return queued('meta',()=>db.doc(`data/users/${uid}/meta`).set(meta));
   lsSet();
 }
 /* REGRA (Heber, 24/12/2026): ninguém salva nada sem perfil. Sem perfil, só dá para tirar uma marcação antiga */
-function patchItem(id,p){if(semPerfil()&&(p.follow||p.decision))return pedePerfil(p.follow?'follow':'dec',p.decision||'',id);items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
+function patchItem(id,p){outraAba();if(semPerfil()&&(p.follow||p.decision))return pedePerfil(p.follow?'follow':'dec',p.decision||'',id);items[id]={...(items[id]||{}),...p,updatedAt:new Date().toISOString()};saveItem(id);render()}
 
 /* ---------- sincronização entre aparelhos ---------- */
 const API='https://radar-cultural-api.heber-alvares.workers.dev';
@@ -1976,14 +1977,14 @@ function syUI(){
 function setPerfil(p){if(!p)return;if(perfil&&perfil.id===p.id)p={...perfil,...p};const t=JSON.stringify(p),mudou=t!==JSON.stringify(perfil);perfil=p;guarda('radar-perfil',t);if(mudou)syUI()}
 function syncJa(ms=500){clearTimeout(syT);syT=setTimeout(sincronizar,ms)}
 async function sincronizar(){
-  if(mode!=='sync'||!chave)return;
+  if(mode!=='sync'||!chave||outraAba())return;
   const k=chave;
   if(syOn){syDe=true;return}
   syOn=true;
   const env={};for(const id of pend)if(items[id]?.updatedAt){const {note,noteAt,...x}=items[id];env[id]=x}
   try{
     const d=await api('/sync',k,{items:env,meta});
-    if(mode!=='sync'||chave!==k)return;
+    if(outraAba()||mode!=='sync'||chave!==k)return;
     setPerfil(d.perfil);
     for(const id in env)if(items[id]?.updatedAt===env[id].updatedAt)pend.delete(id);
     let mudou=false;
@@ -1995,17 +1996,33 @@ async function sincronizar(){
     if(syncMsg!=='marcações sincronizadas')setSync('marcações sincronizadas');
     if(mudou)render();
   }catch(err){
-    if(chave!==k)return;
-    if(err.cod==='codigo'){desconectar();toast('Sua senha foi trocada em outro aparelho. Entre com a senha nova.')}
+    if(outraAba()||chave!==k)return;
+    if(err.cod==='codigo'){desconectar();limparLocal();render();toast('Sua senha foi trocada em outro aparelho. Entre com a senha nova.')}
     else{console.error(err);setSync('sem conexão. Suas mudanças serão salvas quando a internet voltar');syncJa(30000)}
   }finally{syOn=false;if(syDe){syDe=false;syncJa()}}
 }
 function ligar(k,tudo){
-  chave=k;mode='sync';
+  chave=k;mode='sync';fixa=le('radar-chave')===k;
   if(tudo){pend=new Set(Object.keys(items));pendSet()}
   else{try{pend=new Set(JSON.parse(localStorage.getItem('radar-pend')||'[]'))}catch{pend=new Set()}}
   syUI();return sincronizar();
 }
+/* o site pode estar aberto em mais de uma aba. Quem sai, entra ou troca a senha em uma muda as outras também;
+   sem isso, a aba esquecida gravava de volta as marcações de quem já tinha saído. "fixa": o navegador aceitou guardar a chave */
+let fixa=false;
+function outraAba(){
+  const k=le('radar-chave');
+  if(mode==='sync'?!fixa||k===chave:mode!=='local'||!k)return false;
+  if(mode==='local'&&$('syDlg').open)return false;
+  clearTimeout(syT);chave=null;perfil=null;pend=new Set();lote=null;
+  if(/^[0-9a-f]{64}$/.test(k||'')){
+    const s=lsGet()||{};items=s.items||{};meta={...DEFAULT_META,...(s.meta||{})};
+    try{perfil=JSON.parse(le('radar-perfil')||'null')}catch{}
+    ligar(k);
+  }else{items={};meta=structuredClone(DEFAULT_META);fixa=false;mode='local';setSync(NADA);syUI();toast('Você saiu do seu perfil em outra aba.')}
+  render();return true;
+}
+addEventListener('storage',e=>{if(e.key==='radar-chave'||e.key===null)outraAba()});
 function desconectar(){
   chave=null;mode='local';pend.clear();clearTimeout(syT);
   guarda('radar-chave',null);guarda('radar-pend',null);perfil=null;
@@ -2282,6 +2299,8 @@ function useLocal(msg){
   if(mk)history.replaceState(null,'',location.pathname);
   syncMsg=msg;
   const k=le('radar-chave');
+  /* sobras de um perfil que já saiu deste aparelho: não aparecem nem passam ao próximo */
+  if(API&&!k&&le('radar-perfil'))limparLocal();
   if(k)try{perfil=JSON.parse(le('radar-perfil')||'null')}catch{}
   if(API&&/^[0-9a-f]{64}$/.test(k||''))ligar(k,!!mk).then(perguntaFoi);
   syUI();render();lerConvite();
