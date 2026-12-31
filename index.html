@@ -1509,7 +1509,9 @@ function renderDlg(){
 function render(){
   verNovidades();
   const list=sorted(visible());
-  $('count').innerHTML=`<b>${list.length}</b> ${list.length===1?'evento':'eventos'}${dirty()?` <span>de ${EV.length}</span>`:''}`;
+  /* o total é o mesmo que a home mostra em "Tudo"; some quando a lista traz eventos de fora dele (já passaram ou "Não vou") */
+  const todos=dirty()?new Set(visible(FDEF)):null,tot=todos&&list.every(e=>todos.has(e))?todos.size:0;
+  $('count').innerHTML=`<b>${list.length}</b> ${list.length===1?'evento':'eventos'}${tot?` <span>de ${tot}</span>`:''}`;
   $('clear').hidden=!dirty();
   $('listBtn').hidden=!EV.some(e=>items[e.id]?.decision==='fui');
   const out=$('out'),ag=view==='agenda'&&F.sort==='date'&&list.length>0;
