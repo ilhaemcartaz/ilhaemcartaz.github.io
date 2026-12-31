@@ -148,7 +148,7 @@ def gera(base, eventos, status, lug, existentes):
         past = passou(e)
         if past and e['id'] not in existentes: continue
         url = f'{SITE}evento/{e["id"]}/'; cls, slug, plural, _ = TIPO[e['cat']]
-        te, il = temas.get(e['id']), locais.get(e['venue']); src = f'/img/e/{te}.svg' if te else f'/img/l/{il}.svg' if il else ''
+        te, il = temas.get(e['id']), locais.get(e['venue']) or e.get('ilu'); src = f'/img/e/{te}.svg' if te else f'/img/l/{il}.svg' if il else ''
         cred = 'Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.' if te else 'Ilustração do Ilha em Cartaz, inspirada no local.' if il else 'Ilustração do Ilha em Cartaz.'
         dia = data_txt(e); hora = e['time'] if e.get('time') and e['time'].lower() != 'a confirmar' else 'Horário a confirmar'
         tit = E(TIT[e['id']]); desc = E(descricao(e))

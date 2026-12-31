@@ -12,7 +12,7 @@ def data(v):
     try: return isinstance(v, str) and len(v) == 10 and bool(D.date.fromisoformat(v))
     except ValueError: return False
 OB = 'id name cat start end time venue area why url src ver base tags added updated free inteira pnote'.split()
-OP = 'photo imgSrc imgUrl photoKind photoPos checado esgotado compra'.split()
+OP = 'photo imgSrc imgUrl photoKind photoPos checado esgotado compra ilu'.split()
 ids, chave = set(), {}
 for e in ev:
     i = e.get('id', '?'); novo = i not in old
@@ -83,6 +83,13 @@ if data(st.get('conferido')):
             if not data(b) or b > hoje[:10] or b < mais(-7): err.append(f"{e.get('id')}: sem valor; siga o botão de compra até a página dos ingressos e grave a data em compra")
             if not (e.get('pnote') or '').strip(): err.append(f"{e.get('id')}: sem valor; diga em pnote o que a página de compra mostrou")
 if not isinstance(st.get('curadoria'), str) or not 20 < len(st['curadoria']) < 400 or '\u2014' in st['curadoria']: err.append('status.json: curadoria inválida')
+# regra de Heber (31/12/2026): nenhum evento aparece sem ilustração
+pg = (R / 'index.html').read_text('utf-8')
+TEM, LOC = (json.loads(re.search(r'const %s=(\{.*?\});' % n_, pg, re.S)[1].replace("'", '"')) for n_ in ('TEMAS', 'LOCAIS'))
+for e in ev:
+    if (e.get('end') or '9999') < hoje[:10]: continue
+    il = f"img/e/{TEM[e['id']]}.svg" if e['id'] in TEM else f"img/l/{LOC.get(e['venue']) or e.get('ilu')}.svg"
+    if not (R / il).exists(): err.append(f"{e['id']}: sem ilustração ({e['venue']}); ponha em ilu o nome de um desenho de img/l, como manda a seção Ilustração de ATUALIZACAO.md")
 # perto de mim: bairro novo precisa de um ponto em locais.json (aviso, não impede a publicação)
 lug = json.loads((R / 'locais.json').read_text('utf-8')) if (R / 'locais.json').exists() else None
 if lug:
