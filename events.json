@@ -72,11 +72,10 @@
     ],
     "added": "2026-12-21",
     "free": false,
-    "inteira": "a partir de R$ 320,00",
-    "updated": "2026-12-28T14:31",
-    "pnote": "Menor inteira à venda, no terraço central; meia R$ 160,00 e solidário R$ 224,00, com 1 kg de alimento. Premium open bar R$ 430,00. A pista, a VIP e o camarote premium saíram da lista de venda. Taxa de 20% à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "inteira": "a partir de R$ 220,00",
+    "updated": "2026-12-30T22:10",
+    "pnote": "Pista, 4º lote. Meia R$ 110,00 e solidário R$ 154,00, com 1 kg de alimento. Terraço central R$ 320,00, VIP frente palco R$ 400,00. Taxa de 20% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "supercombo-john-bull",
@@ -178,9 +177,9 @@
     "free": true,
     "inteira": null,
     "updated": "2026-12-28T14:31",
-    "checado": "2026-12-28",
-    "pnote": "O museu tem entrada gratuita, segundo o site oficial. Fecha nos feriados. Visto em 28/12/2026.",
-    "compra": "2026-12-28"
+    "checado": "2026-12-30",
+    "pnote": "O museu tem entrada gratuita, segundo o site oficial. Fecha nos feriados. Visto em 30/12/2026.",
+    "compra": "2026-12-30"
   },
   {
     "id": "hassis-instante-mhsc",
@@ -229,7 +228,7 @@
     "inteira": null,
     "updated": "2026-12-21T12:00",
     "pnote": null,
-    "checado": "2026-12-28"
+    "checado": "2026-12-30"
   },
   {
     "id": "yara-guasque-badesc",
@@ -253,7 +252,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "juarez-machado-mis",
@@ -322,7 +321,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "mulheres-acervo-masc",
@@ -347,7 +346,7 @@
     "free": true,
     "inteira": null,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "damiana-bregalda-mis",
@@ -371,7 +370,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "raizes-reflexos-cic",
@@ -417,7 +416,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "tchello-casa-literatura",
@@ -441,7 +440,8 @@
     "free": true,
     "inteira": null,
     "updated": "2026-12-23T07:21",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30",
+    "pnote": null
   },
   {
     "id": "bruna-foss-celula",
@@ -491,9 +491,9 @@
     "free": false,
     "inteira": "R$ 50,00",
     "updated": "2026-12-28T14:31",
-    "checado": "2026-12-28",
-    "pnote": "2º lote. O primeiro, de R$ 30,00, esgotou. Taxa de R$ 6,10 à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "compra": "2026-12-28"
+    "checado": "2026-12-30",
+    "pnote": "2º lote. O primeiro, de R$ 30,00, esgotou. Taxa de R$ 6,10 à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "compra": "2026-12-30"
   },
   {
     "id": "embruxados-galeria-berlin",
@@ -517,10 +517,10 @@
     "added": "2026-12-21T12:00",
     "free": false,
     "inteira": null,
-    "pnote": "A página não informa se a entrada é paga. Visto em 28/12/2026.",
+    "pnote": "A página não informa se a entrada é paga. Visto em 30/12/2026.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "tracos-paginas-bpsc",
@@ -545,9 +545,9 @@
     "free": false,
     "inteira": null,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-28",
-    "pnote": "A página não informa o valor da entrada. Visto em 28/12/2026.",
-    "compra": "2026-12-28"
+    "checado": "2026-12-30",
+    "pnote": "A página não informa o valor da entrada. Visto em 30/12/2026.",
+    "compra": "2026-12-30"
   },
   {
     "id": "cinco-seculos-bpsc",
@@ -570,7 +570,7 @@
     "added": "2026-12-21T12:00",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "presepios-cic",
@@ -593,7 +593,7 @@
     "added": "2026-12-21T12:00",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "museu-florianopolis",
@@ -616,9 +616,9 @@
     "added": "2026-12-21T12:00",
     "free": false,
     "inteira": "R$ 12,00",
-    "pnote": "Valor da inteira; meia R$ 6,00 (Sesc). A página informa \"de 1º de dezembro a 28 de fevereiro\" sem dizer o ano. Visto em 29/12/2026.",
+    "pnote": "Valor da inteira; meia R$ 6,00 (Sesc). A página informa \"de 1º de dezembro a 28 de fevereiro\" sem dizer o ano. Visto em 30/12/2026.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "maratona-cultural-2027",
@@ -668,7 +668,7 @@
     "added": "2026-12-21",
     "free": true,
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "tradicoes-natalinas-ufsc",
@@ -693,7 +693,7 @@
     "free": true,
     "pnote": "Gratuita, segundo a página da SeCArte/UFSC.",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "wailers-pato-banton-john-bull",
@@ -1646,8 +1646,8 @@
     "updated": "2026-12-22T23:59",
     "free": false,
     "inteira": "a partir de R$ 100,00",
-    "pnote": "Menor inteira, na plateia alta. Plateia baixa R$ 140,00 (filas K a S) e R$ 180,00 (filas A a J). Meia pela metade. Taxa de 12% à parte. Preços vistos na sessão de sábado. Visto em 28/12/2026.",
-    "checado": "2026-12-28"
+    "pnote": "Menor inteira, na plateia alta. Plateia baixa R$ 140,00 (filas K a S) e R$ 180,00 (filas A a J). Meia pela metade. Taxa de 12% à parte. Preços vistos na sessão de sábado. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "ballet-kiev-lago-cisnes",
@@ -1696,8 +1696,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 131,00",
-    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 65,50 e entrada social R$ 91,70. A página anuncia ingressos a partir de R$ 53,50. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 65,50 e entrada social R$ 91,70. A página anuncia ingressos a partir de R$ 53,50. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "trip-to-deep-mahamudra-26-12",
@@ -1899,8 +1899,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 150,00",
-    "pnote": "Meia R$ 74,00 e entrada social R$ 83,00. Sem taxa de reserva. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Meia R$ 74,00 e entrada social R$ 83,00. Sem taxa de reserva. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "raca-negra-arena-opus-20-02",
@@ -1920,12 +1920,11 @@
       "pagode"
     ],
     "added": "2026-12-23T00:11",
-    "updated": "2026-12-28T14:31",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": "a partir de R$ 250,00",
-    "pnote": "Menor inteira à venda, na cadeira bronze. Terraço central R$ 300,00, cadeiras de R$ 350,00 a R$ 950,00. A pista, de R$ 130,00, esgotou no 1º lote. Meia e solidário em todos os setores. Taxa de 15% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "inteira": "a partir de R$ 150,00",
+    "pnote": "Pista, 2º lote. Meia R$ 75,00 e solidário R$ 90,00. Terraço central R$ 300,00, cadeiras de R$ 250,00 a R$ 950,00. Taxa de 15% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "kid-abelha-arena-opus-06-03",
@@ -1949,9 +1948,9 @@
     "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "a partir de R$ 260,00",
-    "pnote": "Pista, inteira. Meia R$ 130,00. Pista premium com meia a partir de R$ 245,00, terraço individual a partir de R$ 170,00. Taxa de 20% à parte. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "pnote": "Pista, inteira. Meia R$ 130,00. Pista premium com meia a partir de R$ 245,00, terraço individual a partir de R$ 170,00. Taxa de 20% à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "slash-myles-kennedy-arena-opus-10-04",
@@ -1975,9 +1974,9 @@
     "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "a partir de R$ 380,00",
-    "pnote": "Pista, 2º lote. Entrada social R$ 228,00. Terraço central R$ 500,00. Pista Premium a partir de R$ 420,00, na social. Taxa de 20% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "pnote": "Pista, 2º lote. Entrada social R$ 228,00. Terraço central R$ 500,00. Pista Premium a partir de R$ 420,00, na social. Taxa de 20% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "bela-fera-symphonic-arena-opus-11-04",
@@ -2001,8 +2000,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "a partir de R$ 50,00",
-    "pnote": "Inteira popular nos setores Bronze, Prata, Prata Lateral e Camarote Ouro. Meia popular R$ 25,00. A página não abriu o valor dos outros setores. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Inteira popular nos setores Bronze, Prata, Prata Lateral e Camarote Ouro. Meia popular R$ 25,00. A página não abriu o valor dos outros setores. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "bruno-marrone-arena-opus-20-11",
@@ -2332,7 +2331,7 @@
     "free": true,
     "inteira": null,
     "pnote": null,
-    "checado": "2026-12-29"
+    "checado": "2026-12-30"
   },
   {
     "id": "dino-fonseca-stage-15-01",
@@ -4613,8 +4612,8 @@
     "updated": "2026-12-23T13:15",
     "free": true,
     "inteira": null,
-    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 23/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "samba-diz-o-tom-calixto-o-araca-03-01",
@@ -5451,9 +5450,9 @@
     "updated": "2026-12-28T14:31",
     "free": false,
     "inteira": "R$ 180,00",
-    "pnote": "Pista premium, 3º lote. Solidário e meia R$ 110,00. Taxa de 20% à parte. Os lotes mudam. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "pnote": "Pista premium, 3º lote. Solidário e meia R$ 110,00. Taxa de 20% à parte. Os lotes mudam. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "melhores-do-ano-rifferama-celula-16-01",
@@ -5461,23 +5460,23 @@
     "cat": "Show",
     "start": "2027-01-16",
     "end": "2027-01-16",
-    "time": "A confirmar",
+    "time": "Das 17h às 22h",
     "venue": "Célula Showcase",
     "area": "João Paulo",
-    "why": "O Rifferama lista a data, a casa e as bandas. Falta o horário.",
-    "url": "https://rifferama.com/agenda-de-shows-e-eventos-em-santa-catarina/",
-    "src": "Rifferama (agenda)",
-    "ver": "confirmar",
+    "why": "O portal apresenta os melhores álbuns, EPs, singles e videoclipes catarinenses de 2026, com shows de Lupino e Cereja Bloom.",
+    "url": "https://www.instagram.com/p/DhGyzQViD0_/",
+    "src": "Portal Rifferama (organização), no Instagram",
+    "ver": "oficial",
     "base": 3,
     "tags": [
       "banda local",
       "música autoral"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": null,
-    "pnote": null,
+    "inteira": "R$ 20,00",
+    "pnote": "Valor informado no cartaz do evento. Visto em 30/12/2026.",
     "checado": "2026-12-30"
   },
   {
@@ -5654,9 +5653,9 @@
     "updated": "2026-12-25T07:00",
     "free": false,
     "inteira": null,
-    "pnote": "O site do Veras não informa o valor da entrada. Visto em 28/12/2026.",
-    "checado": "2026-12-28",
-    "compra": "2026-12-28"
+    "pnote": "O site do Veras não informa o valor da entrada. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   },
   {
     "id": "vava-marcio-amo-floripa-sunset-03-01",
@@ -6192,8 +6191,8 @@
     "updated": "2026-12-29T07:05",
     "free": false,
     "inteira": "R$ 107,00",
-    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 53,50 e entrada social R$ 74,90. A página anuncia ingressos a partir de R$ 41,50. Visto em 29/12/2026.",
-    "checado": "2026-12-29"
+    "pnote": "Inteira do setor que a página abre primeiro, sem dizer qual. Meia R$ 53,50 e entrada social R$ 74,90. A página anuncia ingressos a partir de R$ 41,50. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "synthetica-taberna-garten-30-12",
@@ -6923,22 +6922,22 @@
     "cat": "Show",
     "start": "2027-01-08",
     "end": "2027-01-08",
-    "time": "A partir das 12h",
+    "time": "Das 12h às 22h. A casa ainda não divulgou a hora do show. 18+, 16 e 17 anos na pista com pai ou mãe",
     "venue": "P12 Jurerê",
     "area": "Jurerê",
-    "why": "Data em dúvida: o Pensa no Evento lista o show, mas a programação oficial da temporada do P12 não traz nada em 08/01 e a página de venda não existe.",
-    "url": "https://www.pensanoevento.com.br/eventos/111513",
-    "src": "Pensa no Evento (plataforma de venda)",
-    "ver": "confirmar",
+    "why": "Show da dupla sertaneja no P12, em Jurerê Internacional, com o evento durante a tarde e a noite.",
+    "url": "https://q2ingressos.com.br/events/jorge-mateus-em-florianopolis",
+    "src": "P12 (site oficial) e Q2 Ingressos (venda de ingressos)",
+    "ver": "oficial",
     "base": 3,
     "tags": [
       "sertanejo"
     ],
     "added": "2026-12-30T21:51",
-    "updated": "2026-12-30T21:51",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": null,
-    "pnote": null,
+    "inteira": "a partir de R$ 340,00",
+    "pnote": "Pista, inteira. Meia R$ 300,00. Área VIP R$ 700,00, open bar R$ 950,00. Taxas à parte. Visto em 30/12/2026.",
     "checado": "2026-12-30"
   },
   {
@@ -7509,23 +7508,23 @@
     "cat": "Show",
     "start": "2026-12-31",
     "end": "2026-12-31",
-    "time": "A confirmar",
+    "time": "A partir das 22h. 18+",
     "venue": "Parque Náutico Walter Lange",
     "area": "Centro",
-    "why": "Horário em dúvida: a página de venda diz 20h e outras páginas dizem 22h.",
-    "url": "https://www.pensanoevento.com.br/eventos/108761",
-    "src": "Pensa no Evento (plataforma de venda)",
-    "ver": "confirmar",
+    "why": "Virada com show de Bruno Diegues, de frente para a Ponte Hercílio Luz. Todos os ingressos incluem open bar.",
+    "url": "https://www.ingresse.com/na-ilha-reveillon-2027-dia-31-12/",
+    "src": "Ingresse (venda de ingressos) e De Olho na Ilha",
+    "ver": "imprensa",
     "base": 2,
     "tags": [
       "réveillon",
       "pagode"
     ],
     "added": "2026-12-30T21:51",
-    "updated": "2026-12-30T21:51",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": null,
-    "pnote": null,
+    "inteira": "a partir de R$ 560,00",
+    "pnote": "Open bar, 4º lote. All inclusive R$ 920,00. Taxa de 12% à parte. Os lotes mudam. Visto em 30/12/2026.",
     "checado": "2026-12-30"
   },
   {
@@ -7720,8 +7719,8 @@
     "venue": "Passarela Nego Quirido",
     "area": "Centro",
     "why": "Nação Guarani 21h10, União da Ilha da Magia 22h30, Império Vermelho e Branco 23h50, Jardim das Palmeiras 1h10 e Embaixada Copa Lord 2h30.",
-    "url": "https://jornaltrindade.com.br/florianopolis-lanca-carnaval-2027/",
-    "src": "Jornal Trindade, com a ordem oficial dos desfiles",
+    "url": "https://www.blueticket.com.br/evento/42088/arquibancadas-das-escolas-de-samba-carnaval-floripa-2027",
+    "src": "Blueticket (venda oficial) e Jornal Trindade, com a ordem dos desfiles",
     "ver": "imprensa",
     "base": 4,
     "tags": [
@@ -7729,12 +7728,11 @@
       "carnaval"
     ],
     "added": "2026-12-30T21:51",
-    "updated": "2026-12-30T21:51",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": null,
-    "pnote": "As matérias que trazem a ordem dos desfiles não informam o valor da arquibancada. Consulte a organização do carnaval. Visto em 30/12/2026.",
-    "checado": "2026-12-30",
-    "compra": "2026-12-30"
+    "inteira": "R$ 40,00",
+    "pnote": "Arquibancada, 1º lote, por noite. Meia R$ 20,00. A arquibancada verde esgotou. Taxa de 10% à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "desfile-escolas-de-samba-06-02",
@@ -7746,8 +7744,8 @@
     "venue": "Passarela Nego Quirido",
     "area": "Centro",
     "why": "Unidos da Coloninha 21h10, Dascuia 22h30, Consulado 23h50, Acadêmicos do Sul da Ilha 1h10 e Os Protegidos da Princesa 2h30.",
-    "url": "https://jornaltrindade.com.br/florianopolis-lanca-carnaval-2027/",
-    "src": "Jornal Trindade, com a ordem oficial dos desfiles",
+    "url": "https://www.blueticket.com.br/evento/42088/arquibancadas-das-escolas-de-samba-carnaval-floripa-2027",
+    "src": "Blueticket (venda oficial) e Jornal Trindade, com a ordem dos desfiles",
     "ver": "imprensa",
     "base": 4,
     "tags": [
@@ -7755,12 +7753,11 @@
       "carnaval"
     ],
     "added": "2026-12-30T21:51",
-    "updated": "2026-12-30T21:51",
+    "updated": "2026-12-30T22:10",
     "free": false,
-    "inteira": null,
-    "pnote": "As matérias que trazem a ordem dos desfiles não informam o valor da arquibancada. Consulte a organização do carnaval. Visto em 30/12/2026.",
-    "checado": "2026-12-30",
-    "compra": "2026-12-30"
+    "inteira": "R$ 40,00",
+    "pnote": "Arquibancada, 1º lote, por noite. Meia R$ 20,00. As arquibancadas verde e azul esgotaram. Taxa de 10% à parte. Visto em 30/12/2026.",
+    "checado": "2026-12-30"
   },
   {
     "id": "bloco-dos-sujos-dazaranha-06-02",
@@ -7836,5 +7833,58 @@
     "inteira": null,
     "pnote": "Entrada gratuita.",
     "checado": "2026-12-30"
+  },
+  {
+    "id": "wagner-kuroiwa-tudo-e-sagrado-veras",
+    "name": "Wagner Kuroiwa: Tudo é Sagrado",
+    "cat": "Exposição",
+    "start": "2026-10-17",
+    "end": "2027-04-10",
+    "time": "Ter a sex, 14h às 21h; sáb, 13h às 19h. O site não informa o funcionamento nos feriados",
+    "venue": "Centro Cultural Veras",
+    "area": "Córrego Grande",
+    "why": "Trabalhos do ateliê aberto de pintura e bordado do artista: giz pastel sobre radiografia, acrílica sobre madeira e bordado.",
+    "url": "https://centroculturalveras.org/wagner-kuroiwa-tudo-e-sagrado/",
+    "src": "Centro Cultural Veras (site oficial)",
+    "ver": "oficial",
+    "base": 3,
+    "tags": [
+      "arte contemporânea",
+      "individual",
+      "bordado"
+    ],
+    "added": "2026-12-30T22:10",
+    "updated": "2026-12-30T22:10",
+    "free": false,
+    "inteira": null,
+    "pnote": "O site do Veras não informa o valor da entrada desta exposição. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
+  },
+  {
+    "id": "efe-godoy-polinizadores-veras",
+    "name": "Efe Godoy: Polinizadores",
+    "cat": "Exposição",
+    "start": "2026-10-17",
+    "end": "2027-04-10",
+    "time": "Ter a sex, 14h às 21h; sáb, 13h às 19h. O site não informa o funcionamento nos feriados",
+    "venue": "Centro Cultural Veras",
+    "area": "Córrego Grande",
+    "why": "Primeira individual de Efe Godoy na ilha, com aquarelas, colagens fotográficas, acrílicas e sublimação em tecido.",
+    "url": "https://centroculturalveras.org/efe-godoy-polinizadores/",
+    "src": "Centro Cultural Veras (site oficial)",
+    "ver": "oficial",
+    "base": 3,
+    "tags": [
+      "arte contemporânea",
+      "individual"
+    ],
+    "added": "2026-12-30T22:10",
+    "updated": "2026-12-30T22:10",
+    "free": false,
+    "inteira": null,
+    "pnote": "O site do Veras não informa o valor da entrada desta exposição. Visto em 30/12/2026.",
+    "checado": "2026-12-30",
+    "compra": "2026-12-30"
   }
 ]
