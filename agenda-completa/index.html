@@ -482,7 +482,7 @@ body{padding:0;background:var(--sheet)}
 nav.w{padding-top:20px;padding-bottom:20px}
 .fbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
 .fbar .quick{margin:0}
-.fgrid{display:grid;grid-template-columns:minmax(170px,1.3fr) minmax(150px,1fr) minmax(150px,1fr) auto;gap:8px;flex:1 1 560px;max-width:760px}
+.fgrid{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(164px,1fr) minmax(124px,.8fr) auto auto;gap:8px;flex:1 1 680px;max-width:880px}#pertoBtn[aria-pressed=true]{background:var(--act);color:var(--onact);border-color:var(--act)}
 .fgrid .fld:first-child{grid-column:auto}
 .face,.fld input,.fld select,.fld.more button{border-radius:12px;border-color:var(--brd)}
 #quick .qg{gap:4px}
@@ -875,6 +875,19 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
 .vli>span{flex:1;min-width:0}.vli b{font-weight:700}
 .vli .vbt{flex:none;display:flex;gap:6px}.vli .vbt button{min-height:44px;padding:0 14px;border:0;border-radius:12px;background:var(--sheet);color:var(--act);font:700 14px/1 var(--sans);cursor:pointer}
 @media(max-width:480px){.volta{margin-bottom:24px}.vli.per{flex-wrap:wrap}.vli.per .vbt{flex:1 1 100%;padding-left:32px}}
+/* perto de mim: distância de cada evento e a faixa que escolhe até onde ir */
+.km{display:inline-flex;align-items:center;gap:4px;color:var(--act);font-weight:700}.km .ic{width:14px;height:14px;flex:none}
+.rd .km{color:#8ecbc9}
+.at .ic,#pertoBtn .ic{width:16px;height:16px;flex:none}
+.perto{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:20px 0 -4px;font-size:14px;color:var(--soft)}.perto[hidden]{display:none}
+.perto>b{color:var(--ink)}.perto .pkm{display:flex;gap:6px}.perto .q{border-radius:12px}.perto>span{flex:1 1 260px}
+dialog#foiDlg,dialog#ptDlg{margin:auto;padding:0;border:0;width:min(520px,calc(100% - 20px));max-height:calc(100dvh - 20px);border-radius:24px;overflow:auto;background:var(--sheet);color:var(--ink);box-shadow:0 30px 80px -20px rgba(28,57,70,.35)}
+#foiDlg::backdrop,#ptDlg::backdrop{background:rgba(28,57,70,.4);backdrop-filter:blur(3px)}
+#foiDlg .dph{height:170px}#foiDlg h2:focus,#ptDlg h2:focus{outline:none}.fev{margin:0;padding-top:18px;border-top:1px solid var(--hair)}.fev b{display:block;font:800 18px/1.3 var(--head);letter-spacing:-.02em}.fev span{display:block;margin-top:4px;color:var(--soft);font-size:16px;line-height:1.45}
+#ptDlg .syph svg.pino{position:absolute;z-index:1;left:50%;top:50%;width:64px;height:64px;margin:-40px 0 0 -32px}
+#foiDlg .syf p,#ptDlg .sybd p{margin:8px 0 0}#ptDlg .sybd #ptTx{margin:-10px 0 0;color:var(--ink)}#ptDlg .sybd .syn{margin:0}#ptDlg .syn[hidden]{display:none}
+@media(max-width:699px){#foiDlg .dph{height:132px}}
+@media(max-width:640px){.fgrid .fld.pt{display:none}.atal{overflow-x:auto;scrollbar-width:none;margin-right:0}.atal::-webkit-scrollbar{display:none}.at{flex-shrink:0;padding:0 12px}.perto{margin:14px 0 4px}}
 .dmais{display:flex;flex-wrap:wrap;gap:0 24px;margin:-8px 0}
 .dmais button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:var(--act);font:700 14px/1.2 var(--sans);cursor:pointer}.dmais button:hover{text-decoration:underline;text-underline-offset:4px}.dmais .ic{width:18px;height:18px}
 @media(max-width:359px){.dfixo .btn{flex:1 1 auto;padding:0 12px;gap:6px}}
@@ -946,6 +959,7 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
    <select id="when"><option value="up">A partir de hoje</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
   <div class="fld" id="fArea"><label class="sr" for="area">Região</label>
    <select id="area"><option value="">Todas</option></select><svg class="ic trail"><use href="#i-chev"/></svg></div>
+  <div class="fld more pt"><button type="button" id="pertoBtn" data-q="perto" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Perto de mim</button></div>
   <div class="fld more"><button type="button" id="moreBtn" aria-expanded="false" aria-controls="morePanel"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span class="so-pc">Mais filtros</span><span class="so-cel">Filtros</span></button></div>
  </div>
  </div>
@@ -963,6 +977,7 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
 
 <main class="w">
  <div class="applied" id="applied" role="group" aria-label="Filtros ativos" hidden></div>
+ <div class="perto" id="perto" role="group" aria-label="Distância" hidden></div>
  <div class="bar2">
   <div class="quick" id="radar"></div>
   <div class="rside">
@@ -992,6 +1007,13 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
  <p class="hint" id="listHint">Nas exposições, aparece o dia em que você marcou “Fui”. Nos outros eventos, o dia em que aconteceram.</p>
  <label class="sr" for="listTxt">Lista</label><textarea id="listTxt" readonly></textarea>
  <div class="foot"><button type="button" class="btn pri" id="copyList">Copiar lista</button></div>
+</div></dialog>
+<dialog id="foiDlg" aria-labelledby="foiT"><div id="foiBody"></div></dialog>
+<dialog id="ptDlg" aria-labelledby="ptT"><div class="syf">
+ <div class="syph"><i aria-hidden="true"></i><img src="/img/hero/ilha.svg" alt="" loading="lazy"><svg class="pino" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" fill="#ee6c33"/><circle cx="12" cy="10" r="3.2" fill="#fffaf3"/></svg><button type="button" class="xbtn" data-pt="x" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+ <div class="sybd"><div><h2 id="ptT" tabindex="-1"></h2></div><p id="ptTx"></p>
+ <div class="syac"><button type="button" class="btn pri" id="ptOk" data-pt="ok"></button><button type="button" class="btn" id="ptNao" data-pt="nao"></button></div>
+ <p class="syn" id="ptNota"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>Sua localização é usada só neste aparelho. Não enviamos nem guardamos.</span></p></div>
 </div></dialog>
 <dialog id="syDlg" aria-labelledby="syTitle"><form class="syf" id="syForm" novalidate>
  <div class="syph"><i aria-hidden="true"></i><img src="/img/hero/ilha.svg" alt="" loading="lazy"><button type="button" class="xbtn" id="syClose" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -1044,15 +1066,16 @@ button.vli{cursor:pointer}button.vli:hover{background:light-dark(#d4ebf3,#235562
  <p>Também contamos quantas visitas abriram cada evento e quantas seguiram para o site da fonte. Contamos ainda quantas visitas usaram os botões principais, como busca, filtros e salvar, no celular ou no computador, e quais tipos, estilos, regiões e preços foram escolhidos. O que você escreve na busca e o que você salva não entram nessa conta. Também contamos quando uma busca ou um filtro não mostra nenhum evento, quando a agenda não carrega e quando a visita chega por um link nosso no Instagram, por um evento enviado ou por um convite. Guardamos só o nome do que foi contado, o dia e o total. Não guardamos quem clicou, nem ligamos essa contagem ao seu perfil.</p>
  <p>Uma vez por dia, seu navegador avisa se é a primeira visita dele ao site ou se ele já esteve aqui. Vai só “primeira” ou “voltou”, sem a data e sem nada que identifique você. Guardamos só o total de cada dia.</p>
  <h3>Sem perfil</h3>
- <p>Você vê a agenda inteira, sem se identificar. Seu navegador guarda só o dia e a hora das suas últimas visitas, para mostrar os eventos novos. Essas datas não saem do seu aparelho. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
+ <p>Você vê a agenda inteira, sem se identificar. Seu navegador guarda só o dia e a hora das suas últimas visitas, para mostrar os eventos novos. Essas datas não saem do seu aparelho. Se você usar “Perto de mim”, o navegador pede sua permissão e o cálculo da distância é feito no próprio aparelho: sua localização não é enviada nem guardada por nós, e some quando você fecha a página. Para salvar eventos e marcar se vai, é preciso criar um perfil. Se você marcou algo antes de 24/12/2026 sem perfil, isso continua só no seu navegador e passa para o perfil que você criar ou usar nele. Para apagar, limpe os dados do site.</p>
  <h3>Com perfil</h3>
  <p>Também contamos quantas pessoas marcaram cada evento, sem mostrar nomes, para saber quais despertam mais interesse.</p>
- <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações e até quando você viu as novidades. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
+ <p>Para funcionar em mais de um aparelho, guardamos seu nome, a data em que você criou o perfil, suas marcações e até quando você viu as novidades. Se você marcou “Vou”, perguntamos depois se você foi, para atualizar seu histórico. A resposta é opcional e fica no seu perfil. A senha e a chave reserva ficam embaralhadas: não dá para ler nenhuma das duas.</p>
  <p>Se alguém erra a senha, guardamos por cerca de um dia um registro embaralhado do endereço de internet, para barrar tentativas repetidas.</p>
  <p>Quando alguém cria um perfil, guardamos o mesmo tipo de registro por cerca de um dia, para limitar cadastros em massa. Nessa hora, a Cloudflare também confere se é uma pessoa, com uma ferramenta chamada Turnstile, que analisa dados do navegador e do aparelho. Quem não cria perfil não passa por essa verificação.</p>
  <h3>Quem tem acesso</h3>
  <p>Outros perfis não veem o seu. Quem cuida da agenda tem acesso ao banco de dados.</p>
  <p>Os dados dos perfis ficam na Cloudflare, e a página, no GitHub. As letras vêm do Google, e os registros de uso ficam na Microsoft. Essas empresas recebem seu endereço de internet quando você abre o site e podem guardar dados fora do Brasil. O Claude, da Anthropic, ajuda a cuidar da agenda e lê o nome e o horário dos cadastros novos.</p>
+ <p>A posição das casas no mapa vem do OpenStreetMap, © colaboradores do <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, e de endereços públicos.</p>
  <h3>Como excluir</h3>
  <p>Clique no seu nome, no topo, e em “Excluir meu perfil”. O perfil some na hora. Cópias de segurança automáticas podem durar até 30 dias. Em outros aparelhos seus, limpe também os dados do site. Só o perfil que administra o site não pode ser excluído por ali.</p>
  <h3>Responsável e contato</h3>
@@ -1101,7 +1124,7 @@ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 
 let entered=false,EV=[],items={},meta=structuredClone(DEFAULT_META),mode='local',db=null,uid=null,syncMsg='',view='agenda';
-const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,meus:false,showNo:false,dec:'',price:''};
+const FDEF={q:'',cat:[],when:'up',sort:'date',from:'',to:'',venue:'',area:'',tags:[],ver:'',onlyFollow:false,onlyNew:false,meus:false,showNo:false,dec:'',price:'',perto:0};
 const cloneS=S=>({...S,cat:[...S.cat],tags:[...S.tags]});
 const F=cloneS(FDEF);
 /* páginas por assunto (gratis/, hoje/, fim-de-semana/): ferramentas/paginas.py troca o null pelo título e pelo filtro de cada uma */
@@ -1135,7 +1158,7 @@ function verNovidades(){
 const isNew=e=>{if(lote)return lote.ids.has(e.id);const r=meta.lastReview;if(!r)return true;return (e.updated||e.added)>r};
 const isPast=e=>(e.end||'9999')<todayStr();
 const started=e=>!e.start||e.start<=todayStr();
-const decOpts=e=>[['vou','Vou'],['talvez','Talvez'],['nao','Não vou'],...(started(e)||items[e.id]?.decision==='fui'?[['fui','Fui']]:[])];
+const decOpts=e=>isPast(e)?[['fui','Fui']]:[['vou','Vou'],['talvez','Talvez'],['nao','Não vou'],...(started(e)||items[e.id]?.decision==='fui'?[['fui','Fui']]:[])];
 
 /* ---------- filtro ---------- */
 const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -1147,7 +1170,7 @@ function weekendOf(t,next){
   const w=dowOf(t),fri=w===5?t:w===6?addDays(t,-1):w===0?addDays(t,-2):addDays(t,5-w);
   return next?[addDays(fri,7),addDays(fri,9)]:[t>fri?t:fri,addDays(fri,2)];
 }
-const DATE_OPTS=[['today','Hoje'],['tomorrow','Amanhã'],['weekend','Fim de semana'],['nextweekend','Próx. fim de semana'],['7','Próximos 7 dias'],['month','Este mês'],['nextmonth','Próximo mês'],['30','Próximos 30 dias'],['90','Próximos 90 dias']];
+const DATE_OPTS=[['today','Hoje'],['tomorrow','Amanhã'],['weekend','Fim de semana'],['nextweekend','Próx. fim de semana'],['7','Próximos 7 dias'],['month','Este mês'],['nextmonth','Próximo mês'],['30','Próximos 30 dias'],['90','Próximos 90 dias'],['ontem','Ontem']];
 const DATE_NAME=Object.fromEntries(DATE_OPTS);
 function range(S=F){
   const t=todayStr(),w=S.when;
@@ -1157,6 +1180,7 @@ function range(S=F){
   if(w==='custom')return [S.from||'0000',S.to||'9999-12-31'];
   if(w==='today')return [t,t];
   if(w==='tomorrow'){const x=addDays(t,1);return [x,x]}
+  if(w==='ontem'){const x=addDays(t,-1);return [x,x]}
   if(w==='weekend')return weekendOf(t,false);
   if(w==='nextweekend')return weekendOf(t,true);
   if(w==='month')return [t,monthEnd(t,0)];
@@ -1174,6 +1198,7 @@ function match(e,S=F,skip=''){
   if(skip!=='area'&&S.area&&e.area!==S.area)return false;
   if(skip!=='tags'&&S.tags.length&&!S.tags.some(t=>(e.tags||[]).includes(t)))return false;
   if(skip!=='ver'&&S.ver&&e.ver!==S.ver)return false;
+  if(skip!=='perto'&&S.perto){const d=dist(e);if(d===null||d>S.perto)return false}
   if(skip!=='price'){if(S.price==='free'&&!e.free)return false;if(S.price==='paid'&&e.free)return false}
   const it=items[e.id]||{};
   if(S.onlyFollow&&!it.follow)return false;
@@ -1224,6 +1249,7 @@ function activeFilters(S=F){
   const implied=S.when==='all'&&(S.dec==='fui'||S.dec==='nao');
   if(S.when!=='up'&&!implied){const lb=whenLabel(S);if(lb)add('when',lb,'row',T=>{T.when='up';T.from='';T.to=''})}
   if(S.area)add('area','Região: '+areaName(S.area),'row',T=>{T.area=''});
+  if(S.perto)add('perto','Perto de mim: até '+S.perto+' km','quick',T=>{T.perto=0});
   if(S.venue)add('venue','Local: '+S.venue,'row',T=>{T.venue=''});
   S.tags.forEach(g=>add('tag:'+g,'Estilo: '+cap(g),'row',T=>{T.tags=T.tags.filter(x=>x!==g)}));
   if(S.ver)add('ver','Verificação: '+(VER_LABEL[S.ver]||S.ver),'row',T=>{T.ver=''});
@@ -1371,14 +1397,14 @@ const nome=e=>`<h3 id="t-${esc(e.id)}"><button type="button" class="nm" data-a="
 const noC=e=>(items[e.id]?.decision==='nao'?' no':'')+(prom(e)?' prom':'');
 function row(e){
   const h=hourOf(e),p=priceTxt(e);
-  return `<article class="rw${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="hr" title="${esc(e.time||'')}">${h?h.h+(h.door?'<small>portões</small>':''):''}</div><div class="bd">${nome(e)}<p class="mt">${sessoes(e)?`<span>${sessoes(e)}</span>`:''}<span>${esc(placeOf(e))}</span>${p?`<b>${nb(p)}</b>`:''}${flags(e)}</p></div>${bmk(e,'bk')}</article>`;
+  return `<article class="rw${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="hr" title="${esc(e.time||'')}">${h?h.h+(h.door?'<small>portões</small>':''):''}</div><div class="bd">${nome(e)}<p class="mt">${sessoes(e)?`<span>${sessoes(e)}</span>`:''}<span>${esc(placeOf(e))}</span>${km(e)}${p?`<b>${nb(p)}</b>`:''}${flags(e)}</p></div>${bmk(e,'bk')}</article>`;
 }
 const until=e=>e.start&&e.start>todayStr()?'A partir de '+dmy(e.start):e.end?'Até '+dmy(e.end):'Sem data de término';
 /* foto leve para a lista; se não houver versão leve, usa a original */
 function thumb(e){const ph=photoFor(e);return `${typeCover(e)}${ph.src?`<img src="${esc(ph.src)}" alt="" loading="lazy"${ph.pos?` style="object-position:${esc(ph.pos)}"`:''}>`:''}`}
 function cartaz(e){
   const l=e.end&&started(e)?daysBetween(todayStr(),e.end):99;
-  return `<article class="cz k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}${l<=21?`<span class="falta">${l===0?'Termina hoje':l===1?'Falta 1 dia':`Faltam ${l} dias`}</span>`:''}</div>${bmk(e,'bmk')}${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span></p><p class="mt"><b>${until(e)}</b>${flags(e)}</p></article>`;
+  return `<article class="cz k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}${l<=21?`<span class="falta">${l===0?'Termina hoje':l===1?'Falta 1 dia':`Faltam ${l} dias`}</span>`:''}</div>${bmk(e,'bmk')}${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span>${km(e)}</p><p class="mt"><b>${until(e)}</b>${flags(e)}</p></article>`;
 }
 /* grade: mesma linguagem dos cartazes da agenda, com a data sobre a capa */
 function ficha(e){
@@ -1387,7 +1413,7 @@ function ficha(e){
   const data=ref?`<div class="gd"><small>${topo}</small><b>${ref.slice(8)}</b><small>${MES[+ref.slice(5,7)-1]}</small></div>`:'<div class="gd sem"><small>sem<br>prazo</small></div>';
   const quando=d?(ss?cap(ss):hr?(hr.door?'Portões '+hr.h:hr.h):'Horário a confirmar'):l>=0&&l<=21?(l===0?'Termina hoje':l===1?'Falta 1 dia':`Faltam ${l} dias`):'';
   const f=flags(e).replace('<span class="fl-free">Gratuito</span>','').replace('<span class="fl-warn">Horário a confirmar</span>',''),preco=e.free?'Gratuito':p||'';
-  return `<article class="gz k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}<span class="tg t-${SLUG[e.cat]}">${esc(e.cat)}</span></div>${bmk(e,'bmk')}<div class="gb">${data}<div class="gi">${nome(e)}<p>${esc(placeOf(e))}</p>${quando?`<p class="gq">${quando}</p>`:''}</div></div><div class="gf">${preco?`<b>${nb(preco)}</b>`:'<span class="sp">Preço não informado</span>'}${f}</div></article>`;
+  return `<article class="gz k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}<span class="tg t-${SLUG[e.cat]}">${esc(e.cat)}</span></div>${bmk(e,'bmk')}<div class="gb">${data}<div class="gi">${nome(e)}<p>${esc(placeOf(e))}</p>${F.perto?`<p>${km(e)}</p>`:''}${quando?`<p class="gq">${quando}</p>`:''}</div></div><div class="gf">${preco?`<b>${nb(preco)}</b>`:'<span class="sp">Preço não informado</span>'}${f}</div></article>`;
 }
 function grade(list){
   /* anúncios entram depois de 12 ou 24 eventos, para fechar a linha com 1, 2, 3 ou 4 colunas. r: retângulos; m: posição da meia página */
@@ -1403,13 +1429,14 @@ function grade(list){
   const mx=S.findIndex(([h,l])=>h==='Em cartaz'&&l.length>15),mi=mx<0?S.findIndex(([,l])=>l.length>39):mx,ri=S.findIndex(([,l],i)=>i!==mx&&l.length>15);
   return S.map(([h,l],i)=>`<section class="gs" aria-labelledby="gs${i}"><div class="sh"><h2 id="gs${i}">${h}</h2><span>${l.length} ${l.length===1?'evento':'eventos'}</span></div>${bloco(l,i===ri,i===mi?(mx<0?36:12):0)}</section>${S.length>2&&i===1?caixa(adUm('faixa1'),'adgs'):S.length>3&&i===2?caixa(adUm('faixa2'),'adgs'):''}`).join('');
 }
-function linha(e){return `<article class="ln k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}</div><div class="bd">${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span><b>${until(e)}</b>${flags(e)}</p></div>${bmk(e,'bk')}</article>`}
+function linha(e){return `<article class="ln k-${SLUG[e.cat]}${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="ph">${thumb(e)}</div><div class="bd">${nome(e)}<p class="mt"><span>${esc(placeOf(e))}</span>${km(e)}<b>${until(e)}</b>${flags(e)}</p></div>${bmk(e,'bk')}</article>`}
 let verDias=false,verHz=false,verEc=false;
 /* dias que a pessoa abriu por inteiro */
 const verDia=new Set();
 function agenda(list){
-  const t=todayStr(),lo=range()[0],w=F.when,past=list.filter(isPast),cur=list.filter(e=>!isPast(e));
-  const dayKey=e=>[e.start,t,lo].reduce((a,b)=>b>a?b:a);
+  const t=todayStr(),lo=range()[0],w=F.when,ontem=w==='ontem',past=ontem?[]:list.filter(isPast),cur=ontem?list:list.filter(e=>!isPast(e));
+  /* Ontem: mostra o dia inteiro, para quem quer marcar o que viu (link das peças "Você foi?") */
+  const dayKey=e=>ontem?lo:[e.start,t,lo].reduce((a,b)=>b>a?b:a);
   const ev=cur.filter(dated).sort((a,b)=>dayKey(a).localeCompare(dayKey(b))||hourKey(a)-hourKey(b)||a.name.localeCompare(b.name,'pt'));
   const ex=cur.filter(e=>!dated(e)).sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999')||a.name.localeCompare(b.name,'pt'));
   /* o corte é o fim do mês; na última semana, o fim do mês seguinte */
@@ -1419,14 +1446,14 @@ function agenda(list){
   let title=w.startsWith('d:')?'Dia '+dayLong(w.slice(2)):split?(fim.slice(5)==='12-31'?'Até o Réveillon':'Até '+dayLong(fim)):DATE_NAME[w]||'Agenda';
   /* abre com os próximos 7 dias; o resto vem no botão. Com busca ou filtro fino, ou se já são poucos, mostra tudo */
   const d7=addDays(t,6),prox=near.filter(e=>dayKey(e)<=d7),falta=near.length-prox.length;
-  const curta=!verDias&&w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&prox.length>0&&falta>5;
+  const curta=!verDias&&w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&!F.perto&&prox.length>0&&falta>5;
   if(curta){near=prox;title='Próximos 7 dias'}
   /* na agenda sem busca nem filtro fino, cada dia mostra os primeiros eventos e um botão abre o resto; nunca esconde um só */
-  const enxuta=w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&!F.price,porDia=mqCel.matches?4:6;
+  const enxuta=w==='up'&&!F.q.trim()&&!F.venue&&!F.tags.length&&!F.ver&&!F.price&&!F.perto,porDia=mqCel.matches?4:6;
   const cabe=(k,l)=>enxuta&&!verDia.has(k)&&l.length>porDia+1?porDia:l.length;
   const G=new Map();for(const e of near){const k=dayKey(e);G.has(k)?G.get(k).push(e):G.set(k,[e])}
   let html='';
-  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2>${near.length&&ex.length?`<button type="button" class="irec" data-irec>Em cartaz<b>${ex.length}</b>${ic('chev')}</button>`:''}</div>${near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.slice(0,cabe(k,l)).map(row).join('')}${cabe(k,l)<l.length?`<button type="button" class="mdia" data-vmais="d:${k}">Mais ${l.length-cabe(k,l)} eventos neste dia${ic('chev')}</button>`:''}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos</small></button>`:''}</section>`;
+  if(near.length||w.startsWith('d:'))html+=`<section class="sa" aria-labelledby="agT"><div class="sh"><h2 id="agT">${title}</h2>${near.length&&ex.length?`<button type="button" class="irec" data-irec>Em cartaz<b>${ex.length}</b>${ic('chev')}</button>`:''}</div>${ontem?'<p class="nada">Foi em algum? Abra o evento e marque “Fui”.</p>':near.length?'':'<p class="nada">Nenhum evento com data marcada neste dia.</p>'}${[...G].map(([k,l],i)=>`<div class="dg"><div class="dh2${k===t?' hj':''}"><b>${k.slice(8)}</b><span>${k===t?'Hoje, '+wdOf(k):k===addDays(t,1)?'Amanhã, '+wdOf(k):wdOf(k)+', '+MES[+k.slice(5,7)-1]}</span></div><div class="dl">${l.slice(0,cabe(k,l)).map(row).join('')}${cabe(k,l)<l.length?`<button type="button" class="mdia" data-vmais="d:${k}">Mais ${l.length-cabe(k,l)} eventos neste dia${ic('chev')}</button>`:''}</div></div>${i===0&&mqCel.matches?caixa(adUm('topo'),'adt1'):''}${adDias(i,G.size)}`).join('')}${curta?`<button type="button" class="btn vmais" data-vmais="dias">Ver mais dias<small>${falta} eventos</small></button>`:''}</section>`;
   if(ex.length){
     /* cartazes suficientes para as duas colunas terminarem juntas */
     const vis=[...G].reduce((a,[k,l])=>a+cabe(k,l)+(cabe(k,l)<l.length?.7:0),0),ecCurto=!!html&&enxuta&&mqCel.matches&&ex.length>8;
@@ -1441,19 +1468,23 @@ function agenda(list){
     const /* o primeiro mês aparece inteiro; os seguintes abrem no botão */ mes1=later.filter(e=>e.start.slice(0,7)===later[0].start.slice(0,7)),corta=!verDias&&!verHz&&w==='up'&&!F.q.trim()&&later.length>9&&later.length-mes1.length>3,hz=corta?mes1:later;
     for(const e of hz){const k=e.start.slice(0,7);M.has(k)?M.get(k).push(e):M.set(k,[e])}
     const item=e=>{const hr=hourOf(e),p=priceTxt(e),f=flags(e);
-      return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span></p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
+      return `<article class="rd${noC(e)}" data-id="${esc(e.id)}" aria-labelledby="t-${esc(e.id)}"><div class="dn">${e.start.slice(8)}</div><div class="bd">${nome(e)}<p class="mt"><span>${e.end>e.start?'De '+sd(e.start)+' a '+sd(e.end):cap(wdOf(e.start))}${sessoes(e)?', '+sessoes(e):hr?', '+(hr.door?'portões '+hr.h:hr.h):''}</span></p><p class="mt"><span>${esc(placeOf(e))}</span>${km(e)}</p>${p||f?`<p class="mt">${p?`<b>${nb(p)}</b>`:''}${f}</p>`:''}</div>${bmk(e,'bk')}</article>`};
     dep=`<div class="w"><h2 id="dpT">${um?'No horizonte de '+y:'No horizonte'}</h2>${[...M].map(([k,l],i)=>`<section class="hm" aria-labelledby="hm-${k}"><div class="hmt"><h3 id="hm-${k}">${cap(MESL[+k.slice(5)-1])}</h3><span>${um||k.slice(0,4)===curYear()?'':k.slice(0,4)+', '}${(n=>n+(n===1?' evento':' eventos'))(later.filter(e=>e.start.slice(0,7)===k).length)}</span></div><div class="hl">${l.map(item).join('')}</div></section>${i===0&&M.size>1?caixa(adUm('faixa2'),'adhz'):''}`).join('')}${corta?`<button type="button" class="btn vmais" data-vmais="hz">Ver todos<small>${later.length} eventos</small></button>`:''}</div>`;
   }
   return [html,dep];
 }
-/* atalhos no alto, no celular: os três caminhos mais pedidos. Tocar de novo desfaz */
-const ATAL=[['hoje','Hoje',S=>S.when==='d:'+todayStr()||S.when==='today',(S,on)=>{S.when=on?'d:'+todayStr():'up'}],['fds','Fim de semana',S=>S.when==='weekend',(S,on)=>{S.when=on?'weekend':'up'}],['free','Gratuitos',S=>S.price==='free',(S,on)=>{S.price=on?'free':''}]];
+/* atalhos no alto, no celular: perto de mim e os três caminhos mais pedidos. Tocar de novo desfaz */
+const ATAL=[['hoje','Hoje',S=>S.when==='d:'+todayStr()||S.when==='today',(S,on)=>{S.when=on?'d:'+todayStr():'up'}],['fds','Fim de semana',S=>S.when==='weekend',(S,on)=>{S.when=on?'weekend':'up'}],['free','Gratuitos',S=>S.price==='free',(S,on)=>{S.price=on?'free':''}]];ATAL.unshift(['perto','Perto de mim']);
 function renderAtal(){
   const box=$('atal');
-  keep(box,()=>{box.innerHTML=ATAL.map(([k,l,on,poe])=>{const o=on(F),S=cloneS(F);if(!o){poe(S,true);if(k!=='free')S.from=S.to=''}const n=visible(S).length;return `<button type="button" class="at" data-q="${k}" aria-pressed="${o}">${l}${EV.length?`<b>${n}</b>`:''}</button>`}).join('')});
+  const x=box.scrollLeft;
+  $('pertoBtn').setAttribute('aria-pressed',String(!!F.perto));
+  keep(box,()=>{box.innerHTML=ATAL.map(([k,l,on,poe])=>{if(k==='perto')return `<button type="button" class="at" data-q="perto" aria-pressed="${!!F.perto}">${ic('pin')}${l}</button>`;const o=on(F),S=cloneS(F);if(!o){poe(S,true);if(k!=='free')S.from=S.to=''}const n=visible(S).length;return `<button type="button" class="at" data-q="${k}" aria-pressed="${o}">${l}${EV.length?`<b>${n}</b>`:''}</button>`}).join('')});
+  if(x)box.scrollLeft=x;
 }
 $('atal').addEventListener('click',ev=>{
   const a=ATAL.find(x=>x[0]===ev.target.closest('[data-q]')?.dataset.q);if(!a)return;
+  if(a[0]==='perto')return pertoLiga();
   a[3](F,!a[2](F));if(a[0]!=='free')F.from=F.to='';syncControls();render();snap();
 });
 function renderDias(){
@@ -1494,7 +1525,7 @@ function detail(e){
   <div class="dtop"><p class="tags">${tagsHtml(e,it)}</p><h2>${esc(e.name)}</h2></div>
   <dl class="dinfo">${fato('cal','Quando',esc(dia),esc(hora))}${fato('pin','Onde',esc(e.venue),esc(bairro))}${fato('tag',e.free?'Entrada':'Ingresso',e.free?'Entrada gratuita':e.inteira?(/^a partir/i.test(e.inteira)?nb(cap(e.inteira)):'Inteira '+nb(e.inteira)):'Preço não encontrado',e.pnote?nb(e.pnote):'',' class="wide"')}</dl>
   <p class="why">${esc(e.why)}</p>
-  <div class="vai"><div class="vl2"><h3>Você vai?</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
+  <div class="vai"><div class="vl2"><h3>${isPast(e)?'Você foi?':'Você vai?'}</h3><div class="dec" role="group" aria-label="Decisão">${dec}</div></div></div>
   <div class="dmais"><button type="button" data-a="envia">${ic('envia')}<span>${cvEnvia()?'Enviar para alguém':'Copiar link do evento'}</span></button></div>
   ${caixa(adUm('evento'),'adev')}
   <p class="credit">Fonte: ${esc(e.src)}. ${{oficial:'Fonte oficial',imprensa:'Imprensa ou venda de ingressos',confirmar:'A confirmar: confira antes de ir'}[e.ver]||''}.<br>${esc(ph.credit)}</p></div>
@@ -1534,8 +1565,103 @@ function render(){
   vazio(list.length);out.innerHTML=html;$('depois').innerHTML=later;$('depois').hidden=!later;
   if(fa)document.querySelector(`[data-id="${CSS.escape(fk.dataset.id)}"] [data-a="${fa}"]`)?.focus({preventScroll:true});
   if(!entered&&list.length){entered=true;[...out.querySelectorAll('.gz,.dg,.cz')].slice(0,12).forEach((c,i)=>{c.style.animation=`rise .7s cubic-bezier(.2,.7,.2,1) ${i*45}ms backwards`})}
-  renderAds(list.length);renderFacets();renderApplied();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();renderVolta();pgUrl();
+  renderAds(list.length);renderFacets();renderApplied();renderPerto();renderQuick();renderAtal();renderDias();renderSub();renderDlg();renderFoot();renderVolta();pgUrl();
 }
+/* ---------- perto de mim ---------- */
+/* a posição fica só na memória desta página: não vai para o serviço, nem para a contagem, nem para o localStorage.
+   locais.json traz a latitude e a longitude de cada casa; sem a casa, vale o centro do bairro. Só é pedido quando a pessoa usa o filtro */
+let aqui=null,LUG=null;
+const KMS=[2,5,10,20];
+function dist(e){
+  if(!aqui||!LUG)return null;
+  if(e._d!==undefined&&e._p===aqui)return e._d;
+  const c=LUG.casas[e.venue]||LUG.bairros[e.area];e._p=aqui;e._bairro=!LUG.casas[e.venue];
+  if(!c)return e._d=null;
+  const g=Math.PI/180,a=Math.sin((c[0]-aqui[0])*g/2)**2+Math.cos(aqui[0]*g)*Math.cos(c[0]*g)*Math.sin((c[1]-aqui[1])*g/2)**2;
+  return e._d=12742*Math.asin(Math.sqrt(a));
+}
+const kmTxt=d=>d<1?'menos de 1 km':(d<10?d.toFixed(1).replace('.',',').replace(',0',''):Math.round(d))+' km';
+const km=e=>{if(!F.perto)return '';const d=dist(e);return d===null?'':`<span class="km">${ic('pin')}${e._bairro?'cerca de '+Math.max(1,Math.round(d))+' km':kmTxt(d)}</span>`};
+function renderPerto(){
+  const b=$('perto');b.hidden=!F.perto;if(!F.perto)return;
+  const sem=visible(F,'perto').filter(e=>dist(e)===null).length;
+  keep(b,()=>{b.innerHTML=`<b>Até onde você vai?</b><div class="pkm">${KMS.map(k=>`<button type="button" class="q" data-q="km${k}" data-km="${k}" aria-pressed="${F.perto===k}">${k} km</button>`).join('')}</div><span>Distância em linha reta.${sem?` ${sem===1?'1 evento em vários lugares ou sem bairro ficou':sem+' eventos em vários lugares ou sem bairro ficaram'} de fora.`:''}</span>`});
+}
+$('perto').addEventListener('click',ev=>{const b=ev.target.closest('[data-km]');if(b){F.perto=+b.dataset.km;render();snap()}});
+$('pertoBtn').addEventListener('click',()=>pertoLiga());
+/* a janela explica o motivo antes de o navegador perguntar; quem já permitiu vai direto */
+let ptFaz=null;
+function ptAbre(t,x,ok,nao,faz,nota=true){
+  $('ptT').textContent=t;$('ptTx').textContent=x;$('ptOk').textContent=ok;$('ptNao').textContent=nao;$('ptNota').hidden=!nota;ptFaz=faz;
+  if(!$('ptDlg').open)$('ptDlg').showModal();$('ptT').focus({preventScroll:true});
+}
+$('ptDlg').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-pt]');if(!b&&ev.target!==$('ptDlg'))return;
+  $('ptDlg').close();if(b?.dataset.pt==='ok')ptFaz();
+});
+async function pertoLiga(){
+  if(F.perto){F.perto=0;syncControls();render();snap();return}
+  if(!navigator.geolocation)return pertoNao();
+  let st='';try{st=(await navigator.permissions.query({name:'geolocation'})).state}catch{}
+  if(st==='granted')return pertoPede();
+  if(st==='denied')return pertoNao();
+  ptAbre('O que tem perto de você?','Com a sua localização, a agenda mostra os eventos mais próximos e a distância até cada um.','Usar localização','Agora não',pertoPede);
+}
+/* sem a localização, a região faz o mesmo papel */
+const pertoRegiao=()=>{if(mqCel.matches)$('morePanel').hidden=false;$('fArea').scrollIntoView({block:'center'});(document.querySelector('#fArea .face')||$('area')).focus({preventScroll:true})};
+const pertoNao=()=>ptAbre('Escolha pela região','Não conseguimos ver sua localização. Você pode liberar nas permissões do navegador ou escolher uma região da cidade.','Escolher região','Agora não',pertoRegiao,false);
+let ptPede=false;
+async function pertoPede(){
+  if(ptPede)return;ptPede=true;toast('Procurando eventos perto de você...');
+  try{
+    const [p]=await Promise.all([new Promise((ok,ruim)=>navigator.geolocation.getCurrentPosition(ok,ruim,{timeout:12000,maximumAge:300000})),
+      LUG?0:fetch('/locais.json').then(r=>r.ok?r.json():Promise.reject(new Error('locais'))).then(d=>{LUG=d})]);
+    $('toast').classList.remove('on');
+    aqui=[p.coords.latitude,p.coords.longitude];
+    const D=visible(FDEF).map(dist).filter(d=>d!==null),min=Math.min(...D);
+    if(min>30){aqui=null;ptAbre('Você está longe da ilha',`O evento mais próximo fica a cerca de ${Math.round(min).toLocaleString('pt-BR')}\u00a0km. Para planejar a visita, escolha uma região da cidade.`,'Escolher região','Agora não',pertoRegiao,false);return}
+    /* começa em 5 km; se não houver nada, abre até a distância que tem evento */
+    F.perto=KMS.slice(1).find(k=>visible({...F,perto:k}).length)||20;
+    if(p.coords.accuracy>3000)toast('Seu aparelho informou uma localização aproximada. As distâncias podem variar.');
+    syncControls();render();snap();$('perto').scrollIntoView({block:'nearest'});
+  }catch(err){$('toast').classList.remove('on');if(err?.message==='locais')toast('Não conseguimos carregar os locais. Confira a internet e tente de novo.');else pertoNao()}
+  finally{ptPede=false}
+}
+/* ---------- você foi? ---------- */
+/* quem marcou "Vou" responde na visita seguinte, uma vez por dia. Fechar sem responder duas vezes encerra a pergunta daquele evento;
+   a faixa discreta (renderVolta) continua lá. O que já foi perguntado fica só neste aparelho */
+const foiLe=()=>{try{return JSON.parse(le('ilha-foi')||'{}')||{}}catch{return {}}};
+let foiF=[],foiN=0,foiT=0,foiResp=false;
+function perguntaFoi(){
+  if(semPerfil()||mode==='local'||!EV.length||document.querySelector('dialog[open]'))return;
+  const T=todayStr(),g=foiLe(),ontem=addDays(T,-1),cedo=new Date().getHours()<6;if(g.dia===T)return;
+  const v=g.vezes||{};
+  /* de madrugada, o evento de ontem ainda pode estar acontecendo */
+  foiF=EV.filter(e=>items[e.id]?.decision==='vou'&&e.end&&e.end<T&&!(cedo&&e.end===ontem)&&daysBetween(e.end,T)<=30&&(v[e.id]||0)<2).sort((a,b)=>b.end.localeCompare(a.end)).slice(0,5);
+  if(!foiF.length)return;
+  const nv={};for(const e of EV)if(v[e.id])nv[e.id]=v[e.id];
+  guarda('ilha-foi',JSON.stringify({dia:T,vezes:nv}));foiN=0;foiT=foiF.length;foiMostra();$('foiDlg').showModal();$('foiT').focus({preventScroll:true});
+}
+function foiMostra(){
+  const e=foiF[0],ph=photoFor(e),n=daysBetween(e.end,todayStr()),so=e.start===e.end,q=so?(n===1?'Ontem':cap(DIAS[dowOf(e.end)])+', '+dayLong(e.end)):'Terminou '+(n===1?'ontem':'em '+dayLong(e.end));
+  foiResp=false;
+  $('foiBody').innerHTML=`<div class="dph k-${SLUG[e.cat]}">${typeCover(e)}${ph.src?`<img src="${esc(ph.src)}" alt=""${ph.pos?` style="object-position:${esc(ph.pos)}"`:''}>`:''}<button type="button" class="xbtn" data-foi="x" aria-label="Fechar">${ic('x')}</button></div><div class="sybd"><div class="syf"><h2 id="foiT" tabindex="-1">E aí, você foi?</h2><p id="syFoi">Responda e mantenha seu histórico cultural em dia.${foiT>1?` ${foiN+1} de ${foiT}.`:''}</p></div><p class="fev"><b>${esc(e.name)}</b><span>${esc(q)}, ${esc(e.venue)}</span></p><div class="syac"><button type="button" class="btn pri" data-foi="fui">Fui</button><button type="button" class="btn" data-foi="">Não fui</button></div></div>`;
+}
+$('foiDlg').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-foi]');if(!b&&ev.target!==$('foiDlg'))return;
+  const r=b?b.dataset.foi:'x';
+  if(r==='x')return $('foiDlg').close();
+  if(r==='ver'){$('foiDlg').close();Object.assign(F,cloneS(FDEF));toggleChip('went',F);syncControls();render();snap();$('out').focus({preventScroll:true});document.querySelector('main').scrollIntoView();return}
+  const e=foiF.shift(),fui=r==='fui';if(fui)foiResp=true;foiN++;
+  patchItem(e.id,{decision:r,wentAt:fui?todayStr():''});
+  if(foiF.length){foiMostra();$('foiT').focus({preventScroll:true});return}
+  const S=cloneS(FDEF);toggleChip('went',S);const n=visible(S).length;
+  if(!n){$('foiDlg').close();toast('Pronto, tiramos do seu “Vou”.');return}
+  $('foiBody').innerHTML=`<div class="syph"><i aria-hidden="true"></i><img src="/img/hero/ilha.svg" alt=""><button type="button" class="xbtn" data-foi="x" aria-label="Fechar">${ic('x')}</button></div><div class="sybd"><div class="syf"><h2 id="foiT" tabindex="-1">Histórico em dia</h2><p>Você já marcou “Fui” em ${n} ${n===1?'evento':'eventos'}.</p></div><div class="syac"><button type="button" class="btn pri" data-foi="ver">Ver meu histórico</button><button type="button" class="btn" data-foi="x">Fechar</button></div></div>`;
+  $('foiT').focus({preventScroll:true});
+});
+/* fechou sem responder: conta uma vez para cada evento que faltou */
+$('foiDlg').addEventListener('close',()=>{const g=foiLe(),v=g.vezes||{};for(const e of foiF)v[e.id]=(v[e.id]||0)+1;foiF=[];guarda('ilha-foi',JSON.stringify({...g,vezes:v}))});
 /* ---------- motivos para voltar ---------- */
 /* a data da última visita fica só neste aparelho; "antes" é a última visita antes de hoje */
 let antes=null;
@@ -1813,7 +1939,7 @@ function contaEnvia(t){if(location.hostname==='ilhaemcartaz.com.br'&&!navigator.
 /* botões principais: quantas visitas usaram cada um, no celular ou no computador. Vai só o nome do botão; nunca o evento ou o que foi escrito.
    Uma vez por abertura da página. Desligar um botão que já estava ligado não conta. Botão novo entra aqui, em BOTOES do serviço e em BOTOES do painel */
 const BOTOES=[['#dias [data-dia]','calendario'],['[data-q=hoje],[data-q=today]','hoje'],['[data-q=fds],[data-q=weekend],[data-q=wk]','fim-de-semana'],['[data-q=free]','gratuitos'],['[data-q=new]','novidades'],['[data-q=fol],[data-q=vou],[data-q=went],#pfMeus','meus-eventos'],
-  ['[data-cat]','categoria'],['[data-tag]','estilo'],['#moreBtn','filtros'],['#clear,[data-rm]','limpar-filtros'],['#vGrid','ver-em-grade'],['#vList','ver-em-agenda'],['[data-vmais],[data-irec]','ver-mais'],
+  ['[data-cat]','categoria'],['[data-tag]','estilo'],['[data-q=perto]','perto-de-mim'],['[data-foi=fui],[data-foi=""]','voce-foi'],['#moreBtn','filtros'],['#clear,[data-rm]','limpar-filtros'],['#vGrid','ver-em-grade'],['#vList','ver-em-agenda'],['[data-vmais],[data-irec]','ver-mais'],
   ['[data-a=follow]','salvar'],['[data-a=dec]','vou-talvez-fui'],['[data-a=envia]','enviar-evento'],['#pfEntrar','entrar'],['#pfCriar','criar-perfil'],['#syOk','confirmar-perfil'],['#cvOk','convidar'],
   ['footer a[href*="instagram.com"]','instagram'],['#fNav a,#fNav button','atalhos-do-rodape'],['#topBtn,footer a[href="#"]','voltar-ao-topo'],['#fPriv,#syPriv','privacidade'],['a[href^="mailto:"]','e-mail']];
 const CAMPOS={q:'busca',when:'data',from:'data',to:'data',area:'regiao',venue:'local',price:'preco',sort:'ordem',ver:'situacao',showNo:'filtros'};
@@ -1823,7 +1949,10 @@ const PRECO={free:'Gratuitos',paid:'Pagos'},escolhe=(g,v)=>{if(v&&v!=='*')conta(
 /* busca ou filtro que não mostra nada: conta depois de 2,5 s, para não contar quem ainda está escrevendo. Nunca vai o que foi escrito */
 let vzT;function vazio(n){clearTimeout(vzT);if(n||F.onlyFollow||F.onlyNew||F.meus||F.dec)return;const o=F.q.trim()?'busca':'filtros';vzT=setTimeout(()=>conta('vazio',o),2500)}
 /* links marcados com ?de=: story, destaque, reel ou post do Instagram (com o nome da peça, se quiser), evento enviado (amigo) e convite. A marca sai do endereço em seguida */
-{const u=new URLSearchParams(location.search),d=u.get('de');if(d!==null){u.delete('de');history.replaceState(null,'',location.pathname+(String(u)?'?'+u:'')+location.hash);
+{const u=new URLSearchParams(location.search),d=u.get('de');
+  /* ?ontem: abre nos eventos de ontem */
+  if(u.has('ontem')){F.when='ontem';u.delete('ontem');const q=String(u);history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)}
+  if(d!==null){u.delete('de');history.replaceState(null,'',location.pathname+(String(u)?'?'+u:'')+location.hash);
   let adm=false;try{adm=!!JSON.parse(le('radar-perfil')||'null')?.dono}catch{}
   if(!adm&&/^((story|destaque|reel|post)(-[a-z0-9-]{1,40})?|amigo|convite)$/.test(d))conta('origem',d)}}
 document.addEventListener('click',ev=>{
@@ -2081,7 +2210,7 @@ $('cvOk').addEventListener('click',async()=>{
   b.textContent=ok?'Link copiado':'Selecione o link e copie';setTimeout(()=>{b.textContent='Copiar link'},2500);
 });
 addEventListener('hashchange',()=>{if(mode!=='db')lerConvite()});
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncJa(100)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){syncJa(100);if(mode==='sync')setTimeout(perguntaFoi,1500)}});
 addEventListener('online',()=>syncJa(100));
 setInterval(()=>{if(document.visibilityState==='visible')syncJa(0)},60000);
 
@@ -2154,7 +2283,7 @@ function useLocal(msg){
   syncMsg=msg;
   const k=le('radar-chave');
   if(k)try{perfil=JSON.parse(le('radar-perfil')||'null')}catch{}
-  if(API&&/^[0-9a-f]{64}$/.test(k||''))ligar(k,!!mk);
+  if(API&&/^[0-9a-f]{64}$/.test(k||''))ligar(k,!!mk).then(perguntaFoi);
   syUI();render();lerConvite();
 }
 
@@ -2257,7 +2386,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#out',sorted(visible()).ma
 function snap(){window.claude?.hot?.snapshot?.(()=>({F:{...F},view,v:2}))}
 function restore(d){
   if(!d)return;
-  if(d.F){const {cats,...rest}=d.F;Object.assign(F,rest);delete F.perf;delete F.ending;F.cat=Array.isArray(rest.cat)?[...rest.cat]:rest.cat?[rest.cat]:(cats&&cats.length===1?[cats[0]]:[]);F.tags=Array.isArray(rest.tags)?[...rest.tags]:[];F.area=rest.area||''}
+  if(d.F){const {cats,...rest}=d.F;Object.assign(F,rest);F.perto=0;delete F.perf;delete F.ending;F.cat=Array.isArray(rest.cat)?[...rest.cat]:rest.cat?[rest.cat]:(cats&&cats.length===1?[cats[0]]:[]);F.tags=Array.isArray(rest.tags)?[...rest.tags]:[];F.area=rest.area||''}
   if(!['date','end','pmin','pmax','name','venue'].includes(F.sort))F.sort='date';
   if(d.v===2&&d.view)view=d.view;
 }

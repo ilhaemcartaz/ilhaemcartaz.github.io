@@ -111,3 +111,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, `ag
 Depois da última mudança em `events.json` ou `status.json`, rode `python3 ferramentas/paginas.py`. Ele refaz `agenda-completa/` (a lista em texto que os buscadores e as ferramentas de IA leem) e o `sitemap.xml`. Envie os dois junto com a agenda.
 
 Rode `python3 ferramentas/validar.py`. Se falhar, corrija os dados, não o validador. Se não der para corrigir, não envie nada e avise.
+
+## Lugar no mapa (filtro "Perto de mim")
+
+Local novo na agenda: procure o endereço em fonte pública e o ponto no OpenStreetMap e acrescente em `locais.json`, em `casas`, com o nome igual ao do campo `venue`. Sem ponto certo, não chute: o site usa o centro do bairro e mostra "cerca de". Bairro novo entra em `bairros`. O validador avisa quando faltar um bairro.

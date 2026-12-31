@@ -83,8 +83,13 @@ if data(st.get('conferido')):
             if not data(b) or b > hoje[:10] or b < mais(-7): err.append(f"{e.get('id')}: sem valor; siga o botão de compra até a página dos ingressos e grave a data em compra")
             if not (e.get('pnote') or '').strip(): err.append(f"{e.get('id')}: sem valor; diga em pnote o que a página de compra mostrou")
 if not isinstance(st.get('curadoria'), str) or not 20 < len(st['curadoria']) < 400 or '\u2014' in st['curadoria']: err.append('status.json: curadoria inválida')
+# perto de mim: bairro novo precisa de um ponto em locais.json (aviso, não impede a publicação)
+lug = json.loads((R / 'locais.json').read_text('utf-8')) if (R / 'locais.json').exists() else None
+if lug:
+    fb = sorted({e['area'] for e in ev if (e.get('end') or '9999') >= hoje[:10] and e.get('ver') != 'confirmar' and e['venue'] not in lug['casas'] and e['area'] not in lug['bairros'] and e['area'] not in ('Florianópolis', 'Vários bairros')})
+    if fb: print('AVISO locais.json: bairro sem ponto no mapa, os eventos dele ficam fora do Perto de mim:', fb)
 mud = [l[3:] for l in git('status', '--porcelain', '-uall').splitlines()] + git('diff', '--name-only', 'origin/main', 'HEAD').split()
-fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json', 'sitemap.xml', 'agenda-completa/index.html') and not m.startswith('img/')})
+fora = sorted({m for m in mud if m not in ('events.json', 'status.json', 'fontes.json', 'sitemap.xml', 'locais.json', 'agenda-completa/index.html') and not m.startswith('img/')})
 if fora and '--manutencao' not in sys.argv: err.append(f'arquivos que não podem mudar: {fora}')
 try:
     fo = json.loads((R / 'fontes.json').read_text('utf-8')); vu = set()

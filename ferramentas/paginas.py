@@ -39,7 +39,7 @@ def gera(t, slug):
 def raiz(t):
     # a página fica numa pasta: os caminhos passam a partir da raiz
     t = re.sub(r'''(?<=["'`])img/''', '/img/', t)
-    t = re.sub(r"fetch\('(events|status|anuncios)\.json'", r"fetch('/\1.json'", t)
+    t = re.sub(r"fetch\('(events|status|anuncios|locais)\.json'", r"fetch('/\1.json'", t)
     return t
 
 def completa(t):

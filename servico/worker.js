@@ -143,7 +143,7 @@ async function sincronizar(env, p, c) {
 /* contagem por evento: aberturas e cliques na fonte. Só evento, dia, ação e total; nada sobre quem clicou.
    Os tetos impedem que alguém encha o banco com pedidos falsos */
 /* botões principais do site: a mesma lista de BOTOES e CAMPOS do index.html */
-const BOTOES = ['atalhos-do-rodape', 'busca', 'calendario', 'categoria', 'confirmar-perfil', 'convidar', 'criar-perfil', 'data', 'e-mail', 'entrar', 'enviar-evento', 'estilo', 'filtros', 'fim-de-semana', 'gratuitos', 'hoje', 'instagram', 'limpar-filtros', 'local', 'meus-eventos', 'novidades', 'ordem', 'preco', 'privacidade', 'regiao', 'salvar', 'situacao', 'ver-em-agenda', 'ver-em-grade', 'ver-mais', 'voltar-ao-topo', 'vou-talvez-fui'];
+const BOTOES = ['atalhos-do-rodape', 'busca', 'calendario', 'categoria', 'confirmar-perfil', 'convidar', 'criar-perfil', 'data', 'e-mail', 'entrar', 'enviar-evento', 'estilo', 'filtros', 'fim-de-semana', 'gratuitos', 'hoje', 'instagram', 'limpar-filtros', 'local', 'meus-eventos', 'novidades', 'ordem', 'perto-de-mim', 'preco', 'privacidade', 'regiao', 'salvar', 'situacao', 'ver-em-agenda', 'ver-em-grade', 'ver-mais', 'voce-foi', 'voltar-ao-topo', 'vou-talvez-fui'];
 /* contagens com lista ou formato fixo: opção escolhida nos filtros, link marcado, nada encontrado e agenda que não carregou */
 const FORMATOS = {
   escolheu: /^(tipo|estilo|regiao|preco):[\p{L}\d][\p{L}\d &'.-]{0,39}$/u,
