@@ -17,7 +17,7 @@ ANTES = '<div id="out" class="grid" tabindex="-1">'
 
 CSS = """
 /* página do evento: a janela do site, aberta numa página */
-main.w.evp{padding-top:20px;padding-bottom:96px}main.evp::before{display:none}
+main.w.evp{outline:none;padding-top:20px;padding-bottom:96px}main.evp::before{display:none}
 .evp .trilha{max-width:720px;margin:0 auto 14px;display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;font-weight:600;color:var(--mute)}.evp .trilha a{color:var(--act);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}.evp .trilha a:hover{text-decoration:underline;text-underline-offset:4px}.evp .trilha i{font-style:normal;display:inline-flex;align-items:center}
 .evc{max-width:720px;margin:0 auto;border-radius:24px;overflow:clip;background:var(--sheet);box-shadow:inset 0 0 0 1px var(--hair)}
 .evc .dbd h1{margin:10px 0 0;font:800 clamp(25px,4.4vw,36px)/1.1 var(--head);letter-spacing:-.04em;text-wrap:balance}
@@ -49,7 +49,51 @@ def data_txt(e, curta=False):
     return f'Em cartaz desde {dia(a)} de {a[:4]}' if a else 'Em cartaz'
 def preco_txt(e): return 'Entrada gratuita' if e.get('free') else (cap(e['inteira']) if str(e['inteira']).lower().startswith('a partir') else 'Inteira ' + e['inteira']) if e.get('inteira') else 'Preço não encontrado'
 
-def _ld(e, url, lug):
+def _data_curta(e):
+    c = lambda s, ano=True: f'{d(s).day}/{d(s).month}' + (f'/{s[:4]}' if ano else '')
+    a, b = e.get('start'), e.get('end')
+    if a and a == b: return c(a)
+    if a and b and (d(b) - d(a)).days <= 7: return f'{c(a, a[:4] != b[:4])} a {c(b)}'
+    return f'até {c(b)}' if b else 'em cartaz'
+
+def _corta(s, n):
+    # corta em palavra inteira, com reticências
+    if len(s) <= n: return s
+    s = s[:n].rsplit(' ', 1)[0]
+    while re.search(r'(^|\s)(\w{1,3}|[^\w\s]+)$', s): s = re.sub(r'\s*(\w{1,3}|[^\w\s]+)$', '', s)
+    return s.rstrip(' ,.;:') + '…'
+
+def titulos(lista):
+    """título de cada página para o Google: nome, cidade e data em até 60 letras, sem repetir. Com espaço, leva a marca no fim"""
+    sai = {}
+    for e in lista:
+        n = e['name']; cid = FORA.get(e['area'], 'Florianópolis')
+        em = '' if re.search('florian[óo]polis|floripa|' + cid, n, re.I) else f' em {cid}'
+        longa = data_txt(e, True); longa = longa[0].lower() + longa[1:]; dt = _data_curta(e); base = re.split(r', |: | \(', n)[0]
+        op = [f'{n}{em}, {longa} | Ilha em Cartaz', f'{n}{em}, {dt} | Ilha em Cartaz', f'{n}{em}, {longa}', f'{n}{em}, {dt}', f'{n}, {dt}']
+        if len(base) >= 8: op += [f'{base}{em}, {dt} | Ilha em Cartaz', f'{base}{em}, {dt}']
+        op += [_corta(n, 60 - len(dt) - 2) + f', {dt}']
+        op += [_corta(n, 58 - len(dt) - len(e['venue'])) + f', {e["venue"]}, {dt}', f'{n}, {e["venue"]}, {dt}']
+        sai[e['id']] = next((t for t in op if len(t) <= 60 and t not in sai.values()), None) or next(t for t in op if t not in sai.values())
+    return sai
+
+# frases de conferência ou de aviso ficam na página, mas não no resumo do Google
+AVISO = re.compile(r'segundo (o De Olho|a venda|a página)|[Dd]ata corrigida|data antiga|[Oo] texto d|[Aa] descrição|[Aa] página|título anuncia|[Aa] fonte|cadastro de venda|ainda não foram|listagem', re.I)
+def descricao(e):
+    """até 155 letras: quando, onde, preço e o começo do que é o evento"""
+    hora = (e.get('time') or '').rstrip('.'); hora = f', {hora[0].lower() + hora[1:]}' if hora and hora.lower() != 'a confirmar' and len(hora) <= 34 else ''
+    s = f'{data_txt(e)}{hora}. {e["venue"]}, {e["area"]}.' + ('' if preco_txt(e) == 'Preço não encontrado' else f' {preco_txt(e)}.')
+    for f in re.split(r'(?<!\bDr\.)(?<!\bDra\.)(?<!\bSr\.)(?<!\bSt\.)(?<=[.!?])\s+', e['why'].strip()):
+        if AVISO.search(f): continue
+        if len(s) + 1 + len(f) > 155:
+            if 155 - len(s) >= 35: s += ' ' + _corta(f, 153 - len(s))
+            break
+        s += ' ' + f
+    if len(s) > 155: s = s.replace(', Vários bairros.', '.')
+    if len(s) < 100: s += ' Veja horário, local e fonte no Ilha em Cartaz.'
+    return s
+
+def _ld(e, url, lug, img=''):
     tipo = TIPO[e['cat']]
     trilha = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate([('Agenda', SITE), (tipo[2], f'{SITE}{tipo[1]}/'), (e['name'], url)])]}
     g = [trilha]
@@ -58,7 +102,11 @@ def _ld(e, url, lug):
         lo = {'@type': 'Place', 'name': e['venue'], 'address': end}
         if e['venue'] in lug: lo['geo'] = {'@type': 'GeoCoordinates', 'latitude': lug[e['venue']][0], 'longitude': lug[e['venue']][1]}
         x = {'@type': tipo[3], 'name': e['name'], 'startDate': e['start'], 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'location': lo, 'description': e['why'], 'url': url}
-        if e.get('end'): x['endDate'] = e['end']
+        if img: x['image'] = [SITE + img.lstrip('/')]
+        # com um horário só, claro, a hora vai junto; o fim no mesmo dia sai, para não ficar antes do começo
+        h = re.match(r'(\d{1,2})h(\d\d)?(?= às |[.,]|$)', e.get('time') or '')
+        if h and e.get('end') == e['start'] and int(h[1]) < 24: x['startDate'] += f'T{int(h[1]):02}:{h[2] or "00"}:00-03:00'
+        elif e.get('end'): x['endDate'] = e['end']
         v = re.search(r'R\$ ([\d.]+,\d\d)', str(e.get('inteira') or ''))
         if e.get('free'): x['isAccessibleForFree'] = True
         if e.get('free') or v: x['offers'] = {'@type': 'Offer', 'price': 0 if e.get('free') else float(v[1].replace('.', '').replace(',', '.')), 'priceCurrency': 'BRL', 'url': e['url'], 'availability': 'https://schema.org/' + ('SoldOut' if e.get('esgotado') else 'InStock')}
@@ -87,7 +135,7 @@ def gera(base, eventos, status, lug, existentes):
     chave = lambda e: (max(e.get('start') or hoje, hoje), e['name'])
     liga = lambda e, aqui=None: f'<li><a href="/evento/{E(e["id"])}/"><b>{E(e["name"])}</b><span>{E(data_txt(e))}. {"" if e["venue"] == aqui else E(e["venue"]) + ". "}{nb(preco_txt(e))}.</span></a></li>'
     pe = ''.join(f'<div><h2>{h}</h2><ul>' + ''.join(f'<li><a href="{u}" class="fk"><span>{t}</span></a></li>' for t, u in l) + '</ul></div>' for h, l in (('O que ver', (('Shows', '/shows/'), ('Exposições', '/exposicoes/'), ('Teatro', '/teatro/'), ('Gratuitos', '/gratis/'))), ('Quando', (('Hoje', '/hoje/'), ('Fim de semana', '/fim-de-semana/'), ('Agenda inteira', '/')))))
-    sai = {'evento/estilo.css': css}
+    sai = {'evento/estilo.css': css}; TIT = titulos(sorted(vis, key=lambda e: e['id']))
     for e in vis:
         past = passou(e)
         if past and e['id'] not in existentes: continue
@@ -95,8 +143,7 @@ def gera(base, eventos, status, lug, existentes):
         te, il = temas.get(e['id']), locais.get(e['venue']); src = f'/img/e/{te}.svg' if te else f'/img/l/{il}.svg' if il else ''
         cred = 'Ilustração do Ilha em Cartaz, inspirada no tema. Não mostra as obras.' if te else 'Ilustração do Ilha em Cartaz, inspirada no local.' if il else 'A capa é um desenho do site com o nome do local.'
         dia = data_txt(e); hora = e['time'] if e.get('time') and e['time'].lower() != 'a confirmar' else 'Horário a confirmar'
-        tit = E(f'{e["name"]}, {data_txt(e, True)[0].lower() + data_txt(e, True)[1:]} | Ilha em Cartaz'); desc = f'{dia}, {hora}. {e["venue"]}, {e["area"]}. {preco_txt(e)}.'
-        desc = E(desc + ' ' + e['why'] if len(desc) < 110 else desc)
+        tit = E(TIT[e['id']]); desc = E(descricao(e))
         fato = lambda i, r, b, s, c='': f'<div{c}><dt>{ic(i)}<span class="sr">{r}</span></dt><dd><b>{b}</b>' + (f'<span>{s}</span>' if s else '') + '</dd></div>'
         rot = 'Ver página' if bilh.match(e['url']) and (e.get('esgotado') or past) else 'Ver ingressos' if bilh.match(e['url']) else 'Site oficial' if e['ver'] == 'oficial' else 'Ver fonte'
         mais = [('Mais em ' + e['venue'], [x for x in vivos if x['venue'] == e['venue'] and x['id'] != e['id']])]
@@ -107,7 +154,7 @@ def gera(base, eventos, status, lug, existentes):
         cabeca = f'<meta name="robots" content="noindex{",nofollow" if dev else ""}">\n' if dev or past else ''
         if not dev:
             cabeca += (f'<link rel="canonical" href="{url}">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Ilha em Cartaz">\n<meta property="og:locale" content="pt_BR">\n<meta property="og:url" content="{url}">\n<meta property="og:title" content="{E(e["name"])}">\n<meta property="og:description" content="{desc}">\n'
-                       f'<meta property="og:image" content="{SITE}img/compartilhar.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<script type="application/ld+json">{_ld(e, url, lug)}</script>\n')
+                       f'<meta property="og:image" content="{SITE}img/compartilhar.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<script type="application/ld+json">{_ld(e, url, lug, src)}</script>\n')
         conta = ''
         if mede:
             conta = (f"(()=>{{let o=false;try{{o=!!JSON.parse(localStorage.getItem('radar-perfil')||'null')?.dono}}catch{{}}\nif(o||location.hostname!=='ilhaemcartaz.com.br'||navigator.webdriver||/Headless|bot|crawl|spider/i.test(navigator.userAgent))return;const feito={{}},c=a=>{{if(!feito[a]){{feito[a]=1;try{{navigator.sendBeacon('{api[1]}/clique',JSON.stringify({{acao:a,evento:{json.dumps(e['id'])}}}))}}catch{{}}}}}};c('abriu');\n"
@@ -120,16 +167,17 @@ def gera(base, eventos, status, lug, existentes):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{tit.replace("| Ilha em Cartaz", "| Ilha em Cartaz: dev") if dev else tit}</title>
+<title>{tit + ": dev" if dev else tit}</title>
 <meta name="description" content="{desc}">
 {cabeca}{icones}
 <link rel="stylesheet" href="/evento/estilo.css?v={v}">
 </head>
 <body>
+<a class="skip" href="#evento">Pular para o evento</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">{simb}</svg>
 {barra}<div class="sheet">
 <header class="cab"><div class="w"><div class="bar">{marca}<a class="btn pri evv" href="/">Veja a agenda</a></div></div></header>
-<main class="w evp">
+<main class="w evp" id="evento" tabindex="-1">
 <nav class="trilha" aria-label="Você está em"><a href="/">Agenda</a><i aria-hidden="true">/</i><a href="/{slug}/">{plural}</a></nav>
 <article class="evc evd-p">
 <div class="dph k-{cls}">{_capa(e)}{f'<img src="{src}" alt="">' if src else ''}</div>

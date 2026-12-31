@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* stories que falam de um assunto abrem direto na página dele; a marca vai junto */
+{const m={'story-de-graca':'/gratis/','story-teatro-na-ilha':'/teatro/','story-ultimo-dia':'/exposicoes/','story-violao':'/shows/','story-novidades':'/fim-de-semana/','story-sol-foi-embora':'/hoje/'}[new URLSearchParams(location.search).get('de')];if(m&&location.pathname==='/'){window.INDO=1;location.replace(m+location.search+location.hash)}}</script>
 <title>Shows em Florianópolis | Ilha em Cartaz</title>
 <meta name="description" content="Shows em Florianópolis e região, com data, horário, local e preço. Agenda de música ao vivo atualizada todos os dias.">
 <link rel="canonical" href="https://ilhaemcartaz.com.br/shows/">
@@ -520,7 +522,7 @@ main.w{padding-top:0;padding-bottom:64px}main.w::before{content:"";display:block
 .rw:hover,.ln:hover{background:light-dark(#fdf1e4,#1a3d49)}
 .hr{flex:0 0 62px;padding-top:1px;font-weight:700;color:var(--act);font-variant-numeric:tabular-nums}
 .hr small{display:block;font-size:12px;font-weight:500;line-height:1.2;color:var(--soft)}
-.nm{display:inline;text-decoration:none;cursor:pointer;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;color:inherit;text-align:left;text-wrap:pretty}
+.nm{display:inline;text-decoration:none;cursor:pointer;padding:4px 0;border:0;background:none;font:inherit;letter-spacing:inherit;color:inherit;text-align:left;text-wrap:pretty}
 .nm:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .rw h3{font:700 18px/1.28 var(--head);letter-spacing:-.015em;cursor:pointer}
 .mt{margin:3px 0 0;display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;line-height:1.45;color:var(--soft)}
@@ -815,7 +817,7 @@ footer .fim{justify-content:flex-end}footer .fl .ic{width:16px;height:16px;strok
 @media(max-width:374px){.rside .vt{flex:none}}
 /* ---------- primeira tela, lista curta e botões fixos (28/12/2026) ---------- */
 .so-cel{display:none}#radar[hidden]{display:none}.bar2:has(#radar[hidden]) .rside{width:100%;justify-content:flex-end}.bar2:has(#radar[hidden]) .count{margin-right:auto}
-.vmais{display:flex;align-items:center;gap:8px;width:max-content;max-width:100%;min-height:44px;margin:24px auto 0;padding:0 18px;border-radius:999px;font-size:16px;font-weight:600}.vmais small{font-size:14px;font-weight:500;opacity:.75}
+.vmais{display:flex;align-items:center;gap:8px;width:max-content;max-width:100%;min-height:44px;margin:24px auto 0;padding:0 18px;border-radius:999px;font-size:16px;font-weight:600}.vmais small{font-size:14px;font-weight:500}
 .depois .vmais{margin-top:32px;background:transparent;color:#facc91;border:1px solid #facc9180;box-shadow:none}.depois .vmais:hover{background:#facc911f}
 .dfixo{position:sticky;bottom:0;z-index:5;padding:12px 40px calc(12px + env(safe-area-inset-bottom));background:var(--sheet);border-top:1px solid var(--hair)}.dfixo .btn{border-radius:12px;min-height:48px;font-weight:700}
 @media(min-width:641px){.hero{--hh:clamp(300px,25vw,360px);--pt:clamp(28px,2.8vw,40px)}.hero h1{font-size:clamp(40px,5vw,72px)}.cab .hero{--pb:84px}}
@@ -1957,7 +1959,7 @@ let vzT;function vazio(n){clearTimeout(vzT);if(n||F.onlyFollow||F.onlyNew||F.meu
 {const u=new URLSearchParams(location.search),d=u.get('de');
   /* ?ontem: abre nos eventos de ontem */
   if(u.has('ontem')){F.when='ontem';u.delete('ontem');const q=String(u);history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)}
-  if(d!==null){u.delete('de');history.replaceState(null,'',location.pathname+(String(u)?'?'+u:'')+location.hash);
+  if(d!==null&&!window.INDO){u.delete('de');history.replaceState(null,'',location.pathname+(String(u)?'?'+u:'')+location.hash);
   let adm=false;try{adm=!!JSON.parse(le('radar-perfil')||'null')?.dono}catch{}
   if(!adm&&/^((story|destaque|reel|post)(-[a-z0-9-]{1,40})?|amigo|convite)$/.test(d))conta('origem',d)}}
 document.addEventListener('click',ev=>{

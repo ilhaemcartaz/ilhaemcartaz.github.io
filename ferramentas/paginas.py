@@ -12,7 +12,7 @@ PAGINAS = {
                    desc='Programação cultural com entrada gratuita em Florianópolis, com data, horário e local. Agenda atualizada todos os dias.'),
     'hoje': dict(titulo='O que fazer hoje em Florianópolis', h1='O que fazer hoje <br>em Florianópolis', sub='Programação cultural do dia', f={'when': 'hoje'},
                  desc='Shows, teatro e exposições de hoje em Florianópolis, com horário, local e preço. Agenda gratuita, atualizada todos os dias.'),
-    'fim-de-semana': dict(titulo='O que fazer no fim de semana em Florianópolis', h1='Fim de semana <br>em Florianópolis', sub='Programação cultural de sexta a domingo', f={'when': 'weekend'},
+    'fim-de-semana': dict(titulo='Fim de semana em Florianópolis: o que fazer', h1='Fim de semana <br>em Florianópolis', sub='Programação cultural de sexta a domingo', f={'when': 'weekend'},
                           desc='Shows, teatro e exposições deste fim de semana em Florianópolis, de sexta a domingo, com horário, local e preço.'),
     'shows': dict(titulo='Shows em Florianópolis', h1='Shows <br>em Florianópolis', sub='Música ao vivo na ilha e região', f={'cat': ['Show']},
                   desc='Shows em Florianópolis e região, com data, horário, local e preço. Agenda de música ao vivo atualizada todos os dias.'),
