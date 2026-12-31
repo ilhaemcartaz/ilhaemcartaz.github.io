@@ -5,7 +5,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-25",
+    "visita": "2026-12-31",
     "nota": "Abriu no navegador em 25/12/2026, depois de falhar em 23 e 24/12. São 5 eventos por página, em ordem de data: foi lida só a primeira, com exposições já cadastradas. Para teatro, usar os calendários do CIC e do TAC."
   },
   {
@@ -23,8 +23,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-24",
-    "nota": "Abre no navegador. Em 24/12/2026 foi lida só a página inicial, sem evento novo; falta ler a Agenda Cultural. Em 30/12/2026 o endereço secarte.ufsc.br/events deu página não encontrada; procurar o da agenda a partir da página inicial."
+    "visita": "2026-12-31",
+    "nota": "Abre no navegador. Em 24/12/2026 foi lida só a página inicial, sem evento novo; falta ler a Agenda Cultural. Em 30/12/2026 o endereço secarte.ufsc.br/events deu página não encontrada; procurar o da agenda a partir da página inicial. Em 31/12/2026 foi lida a página inicial, sem evento novo."
   },
   {
     "nome": "Sesc SC",
@@ -50,7 +50,7 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Teatro. Abre no navegador. Traz data, local e link de venda. Mistura humor de clube, que fica de fora."
   },
   {
@@ -59,8 +59,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-26",
-    "nota": "Abre no navegador, em 4 páginas (?paged=2). Em 25 e em 26/12/2026 foi lida só a página 1. Mistura festas e réveillons."
+    "visita": "2026-12-31",
+    "nota": "Abre no navegador, em 4 páginas (?paged=2). Em 25 e em 26/12/2026 foi lida só a página 1. Mistura festas e réveillons. Em 31/12/2026 foi lida a página 1 de 5: levou ao Réveillon Outside e a Léo Foguete (02/01)."
   },
   {
     "nome": "Guia Floripa, exposições",
@@ -68,8 +68,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-25",
-    "nota": "Abre no navegador. Lista a data de fim de cada mostra. Mistura eventos de shopping e de outras cidades."
+    "visita": "2026-12-31",
+    "nota": "Abre no navegador. Lista a data de fim de cada mostra. Mistura eventos de shopping e de outras cidades. Em 31/12/2026 trazia a ação com arte do Passeio Sapiens, na Cachoeira do Bom Jesus (até 31/05/2027): falta abrir a página."
   },
   {
     "nome": "Pensa no Evento (Franz Cabaret e outros)",
@@ -77,7 +77,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Os preços só aparecem em navegador. Agenda do Franz: pensanoevento.com.br/locais/541/franz-cabaret. Em 27/12/2026 a agenda do Franz ia até maio de 2027. Em 29/12/2026 a banda 3afio seguia fora da agenda."
   },
   {
@@ -86,7 +86,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
   },
   {
@@ -123,7 +123,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": null,
-    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026. Em 29/12/2026 recusou de novo."
+    "nota": "Limita acessos automáticos. Vende o ARVO. Recusou o navegador em 23/12/2026 e em 24/12/2026. Em 29/12/2026 recusou de novo. Em 31/12/2026 recusou o navegador de novo."
   },
   {
     "nome": "De Olho na Ilha",
@@ -140,7 +140,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Abre no navegador. Em 25/12/2026 confirmou a programação do Réveillon oficial, palco por palco. Buscar por assunto: a página inicial não é agenda."
   },
   {
@@ -203,8 +203,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Concertos Candlelight no Teatro Dionísio e sessões no Floripa Comedy Club. Em 29/12/2026 a página do Teatro Dionísio foi cadastrada à parte."
+    "visita": "2026-12-31",
+    "nota": "Concertos Candlelight no Teatro Dionísio e sessões no Floripa Comedy Club. Em 29/12/2026 a página do Teatro Dionísio foi cadastrada à parte. Em 31/12/2026 trazia também The Jazz Room, tributo a Frank Sinatra e Louis Armstrong, a partir de 07/03: falta abrir."
   },
   {
     "nome": "Ingresse",
@@ -212,8 +212,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "O conteúdo só carrega em navegador."
+    "visita": "2026-12-31",
+    "nota": "O conteúdo só carrega em navegador. O valor aparece em Comprar ingresso; em 31/12/2026 a página de compra do P12 não carregou os valores."
   },
   {
     "nome": "Arena Opus",
@@ -230,7 +230,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Programação de jazz, MPB e tributos, com horário e preço."
   },
   {
@@ -266,7 +266,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Casa no Campeche com samba, pagode e rap acústico. Ignorar festas. Os preços só aparecem em navegador."
   },
   {
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-30",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 30/12/2026, janeiro trazia Marco Luque (24/01) e as exposições já cadastradas. Fevereiro em diante lido em 24/12."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 30/12/2026, janeiro trazia Marco Luque (24/01) e as exposições já cadastradas. Fevereiro em diante lido em 24/12. Em 31/12/2026, fevereiro trazia Tom na Fazenda e Ballet de Kiev, já na lista, e março só exposição."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -302,8 +302,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-27",
-    "nota": "Teatro. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026, janeiro a maio de 2027 estavam vazios. Em 26/12/2026 janeiro seguia vazio. Em 27/12/2026, sem mudança."
+    "visita": "2026-12-31",
+    "nota": "Teatro. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 24/12/2026, janeiro a maio de 2027 estavam vazios. Em 26/12/2026 janeiro seguia vazio. Em 27/12/2026, sem mudança. Em 31/12/2026 janeiro seguia vazio."
   },
   {
     "nome": "DiskIngressos, busca por Florianópolis",
@@ -311,8 +311,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-29",
-    "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo. Em 29/12/2026, sem peça nova."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Lista as peças à venda no CIC e no Pedro Ivo. Em 29/12/2026, sem peça nova. Em 31/12/2026, sem peça nova."
   },
   {
     "nome": "Sympla, teatro em Florianópolis",
@@ -320,8 +320,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-29",
-    "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora. Em 29/12/2026 trazia três itens; a página do Clube dos Canalhas (23/01) abriu sem conteúdo."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Abrir em navegador. Mistura stand-up de bar, que fica de fora. Em 29/12/2026 trazia três itens; a página do Clube dos Canalhas (23/01) abriu sem conteúdo. Em 31/12/2026 trazia sete itens: entrou Segredos Privados (10 a 15/01); a página do Clube dos Canalhas (23/01, 21h) abriu sem conteúdo de novo, sem mostrar o local."
   },
   {
     "nome": "Sesc SC, programação dos teatros",
@@ -338,8 +338,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
-    "nota": "Só abre em navegador. Mistura festas, que ficam de fora. Traz peças e shows gratuitos."
+    "visita": "2026-12-31",
+    "nota": "Só abre em navegador. Mistura festas, que ficam de fora. Traz peças e shows gratuitos. Em 31/12/2026 foi lida só a primeira tela, sem evento novo com data."
   },
   {
     "nome": "Bar DeRaiz (Pensa no Evento)",
@@ -347,7 +347,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Pedida por quem cuida da agenda. Entram shows de rap, reggae e bandas; festas só com DJ ficam de fora. Parte da agenda é vendida na Shotgun; o Rifferama também lista. Abrir em navegador."
   },
   {
@@ -356,7 +356,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-25",
+    "visita": "2026-12-31",
     "nota": "Pedida por quem cuida da agenda. Entram shows ao vivo (pagode, rap, bandas). Ficam de fora Green Go, Budah Tech, Organic Pieces, Sun Times e outras festas só com DJ. Abrir em navegador."
   },
   {
@@ -365,7 +365,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Pedida por quem cuida da agenda. Fica no Campeche. Entram luau, forró, samba e bandas; yoga e treino ficam de fora. Abrir em navegador."
   },
   {
@@ -374,7 +374,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Pedida por quem cuida da agenda, manter mesmo vazia. Fica na Lagoa da Conceição. Em 23/12/2026 não tinha nenhum evento publicado. A casa divulga mais em rede social, que não serve de fonte. Abrir em navegador."
   },
   {
@@ -383,8 +383,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-30",
-    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir."
+    "visita": "2026-12-31",
+    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir. Em 31/12/2026 a lista ia só até 03/01: para as datas seguintes, abrir a página de cada casa."
   },
   {
     "nome": "Balbúrdia Cervejeira (Pensa no Evento)",
@@ -392,8 +392,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-29",
-    "nota": "Show quase todo dia. Entram bandas e tributos; duos de música de bar ficam de fora. Abrir em navegador."
+    "visita": "2026-12-31",
+    "nota": "Show quase todo dia. Entram bandas e tributos; duos de música de bar ficam de fora. Abrir em navegador. Falta abrir James Python Duo (12/01/2027)."
   },
   {
     "nome": "Secreto Listening Bar (Pensa no Evento)",
@@ -401,7 +401,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-24",
+    "visita": "2026-12-31",
     "nota": "Shows intimistas, bandas locais e tributos. Abrir em navegador."
   },
   {
@@ -410,7 +410,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Jazz, MPB e samba. Abrir em navegador."
   },
   {
@@ -419,7 +419,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Entram os shows; competição musical e karaokê ficam de fora. Abrir em navegador."
   },
   {
@@ -428,7 +428,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Roda de samba às quartas no verão. Abrir em navegador."
   },
   {
@@ -437,7 +437,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Samba e pagode aos domingos. Abrir em navegador."
   },
   {
@@ -446,7 +446,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Só shows nacionais; festas com DJ ficam de fora. Abrir em navegador."
   },
   {
@@ -455,7 +455,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Só shows; festas com DJ ficam de fora. Abrir em navegador."
   },
   {
@@ -464,7 +464,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Pagode e samba no norte da Ilha. Abrir em navegador."
   },
   {
@@ -482,7 +482,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-23",
+    "visita": "2026-12-31",
     "nota": "Forró e shows na praia, no Campeche. Abrir em navegador."
   },
   {
@@ -491,7 +491,7 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-28",
+    "visita": "2026-12-31",
     "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir. Em 27/12/2026 a leitura simples mostrou o resumo da noite, com data e abertura, sem preço."
   },
   {
@@ -536,8 +536,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-27",
-    "visita": "2026-12-27",
-    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda."
+    "visita": "2026-12-31",
+    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda. Em 31/12/2026 o calendário de janeiro trazia Moscovis (9 e 10), Fábio Rabin (17) e Dra. Rosângela (23), com os mesmos horários da venda."
   },
   {
     "nome": "Teatro Ademir Rosa (CIC), agenda",
@@ -554,7 +554,7 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-28",
-    "visita": "2026-12-28",
+    "visita": "2026-12-31",
     "nota": "Rock, punk, metal e indie. A página de cada show traz abertura das portas, endereço, classificação e link de venda. Só abre no navegador. Cobre Desgosto, John Bull, Célula, O Baixo Centro, Stage, Arena Opus e Life Club. Bom para horários que a 101 Tickets não mostra. Em 28/12/2026 a agenda trocava o local da Bruna Foss: a página de venda diz Célula."
   },
   {
@@ -564,7 +564,7 @@
     "situacao": "ativa",
     "desde": "2026-12-29",
     "visita": "2026-12-29",
-    "nota": "Teatro. Sala de 384 lugares nos Ingleses, com os concertos Candlelight. Em 29/12/2026 havia dez programas até outubro de 2027. Falta abrir: Queen e ABBA (22/01), Disney (23/01), Senhor dos Anéis e Clássicos do Rock (29/01), Linkin Park e Mozart e Beethoven (26/02), Hans Zimmer e Michael Jackson (27/02)."
+    "nota": "Teatro. Sala de 384 lugares nos Ingleses, com os concertos Candlelight. Em 29/12/2026 havia dez programas até outubro de 2027. Falta abrir: Queen e ABBA (22/01), Disney (23/01), Senhor dos Anéis e Clássicos do Rock (29/01), Linkin Park e Mozart e Beethoven (26/02), Hans Zimmer e Michael Jackson (27/02). Em 31/12/2026 foram abertos Queen e ABBA, Clássicos do Rock e Senhor dos Anéis, sem horário na página: abrir Comprar ingressos. Os demais seguem por abrir."
   },
   {
     "nome": "Casa Floresta (Pensa no Evento)",
@@ -572,7 +572,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-29",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Casa nova no Rio Tavares, com inauguração em 01/01/2027 e bandas locais quase todo dia. Entram os shows; noites só com DJ ficam de fora. Abrir em navegador. Em 30/12/2026, cinco páginas repetiam o texto da inauguração. Falta abrir Gui Damadá e banda (10/01)."
   },
   {
@@ -599,8 +599,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
-    "nota": "Notícias de shows, festivais, exposições e carnaval da Grande Florianópolis, com várias por semana. Em 30/12/2026 foi lida a lista de títulos. Faltou abrir: Nando Reis no Pregoeiros Summit 2027, INFNTY Festival no Music Park, Folianópolis 2027 e a matéria das exposições gratuitas."
+    "visita": "2026-12-31",
+    "nota": "Notícias de shows, festivais, exposições e carnaval da Grande Florianópolis, com várias por semana. Em 30/12/2026 foi lida a lista de títulos. Faltou abrir: Nando Reis no Pregoeiros Summit 2027, INFNTY Festival no Music Park, Folianópolis 2027 e a matéria das exposições gratuitas. Em 31/12/2026 foi lida de novo só a lista de títulos."
   },
   {
     "nome": "P12 Jurerê, temporada 2027 (Ingresse)",
@@ -617,7 +617,7 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
+    "visita": "2026-12-31",
     "nota": "Centro. Pagode e sertanejo ao vivo no verão, com valor por lote."
   },
   {
@@ -671,8 +671,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
-    "nota": "Carnaval: Volta à Praça, Berbigão, arenas. Voltar para ver os horários dos shows, ainda não divulgados em 30/12/2026."
+    "visita": "2026-12-31",
+    "nota": "Carnaval: Volta à Praça, Berbigão, arenas. Voltar para ver os horários dos shows, ainda não divulgados em 30/12/2026. Em 31/12/2026 os horários seguiam sem divulgação."
   },
   {
     "nome": "Jornal Trindade",
