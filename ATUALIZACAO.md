@@ -11,6 +11,8 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, as 
 - Exceção: evento que o dono enviou por link entra e fica, mesmo fora do critério (ex.: Trip to Deep, Réveillon Bosque, Museu das Ilusões). A exceção vale só para o evento enviado, não para o gênero.
 - Teatro é a categoria mais vazia: procure sempre (CIC/Teatro Ademir Rosa, TAC, Teatro Pedro Ivo, Teatro da UFSC, Sesc Prainha, Casa Vermelha, grupos locais).
 - Em toda rodada, comece pelas fontes de `fontes.json` cuja nota começa com "Teatro.". No CIC e no TAC, leia o mês atual e os seis seguintes com `?iccaldate=AAAA-M-1`.
+- **Dança e ópera entram como `Teatro`** (regra de Heber, 31/12/2026): espetáculos de dança, balé, ópera e mostras de grupos e escolas abertas ao público, inclusive de grupos independentes. Procure em toda rodada nas mesmas fontes de teatro. Aulas, oficinas e bailes ficam de fora.
+- Literatura, cinema e oficinas ficam de fora (decisão de 31/12/2026). Exposição sobre livros entra como `Exposição`.
 - Humor em teatro (CIC, Pedro Ivo, TAC) entra como `Teatro`. Humor em bar, clube de comédia ou centro de convenções fica de fora.
 
 ## Onde procurar
@@ -95,7 +97,7 @@ Só mudam em uma atualização: `events.json`, `status.json`, `fontes.json`, as 
 - Preço que varia por setor: `inteira` recebe a menor inteira, como `"a partir de R$ 150,00"`, e `pnote` lista os outros setores.
 - `esgotado`: ponha `true` só quando a página de venda mostra **todos** os ingressos esgotados. Um lote ou setor esgotado não conta (vai em `pnote`). A lista mostra a etiqueta "Esgotado". Se voltar a ter ingresso, tire o campo. Confira de novo em toda rodada.
 - Entrada solidária sem preço (só 1 kg de alimento): `free: true`, `inteira: null`, e o alimento em `pnote`.
-- `cat`: `Teatro`, `Show` ou `Exposição`. Exposição sem fim informado: `end: null`. Show de um dia: `end` igual a `start`.
+- `cat`: `Teatro` (inclui dança e ópera), `Show` ou `Exposição`. Exposição sem fim informado: `end: null`. Show de um dia: `end` igual a `start`.
 - Campos: `id, name, cat, start, end, time, venue, area, why, url, src, ver, base, tags, added, updated, free, inteira, pnote`. `base` é a relevância de 1 a 5. `ilu` só existe em local sem desenho próprio. `checado` é a data da última conferência dupla. `compra` é a data da última busca do valor na página de compra, obrigatória em evento sem valor. `area` é o bairro, ou `Florianópolis` se não informado.
 - Reaproveite nomes de local, bairros e tags que já existem.
 - `why`: uma ou duas frases com fatos da página (quem, o quê, por que é diferente). Sem elogio vazio e sem copiar o texto da fonte.
