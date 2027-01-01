@@ -644,7 +644,7 @@
     "free": true,
     "pnote": null,
     "inteira": null,
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "muitas-maos-bpsc",
@@ -952,7 +952,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-21T12:00",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "hirax-ratos-de-porao-rattus-john-bull",
@@ -1199,7 +1199,7 @@
     "area": "Centro",
     "free": false,
     "inteira": null,
-    "why": "Noite de rock com a banda 3AFIO no Franz Cabaret. A página de venda saiu do ar em 23/12/2026 e, em 31/12/2026, o show seguia fora da agenda da casa, sem aviso de cancelamento. Confirme com o Franz antes de ir.",
+    "why": "Noite de rock com a banda 3AFIO no Franz Cabaret. A página de venda saiu do ar em 23/12/2026 e, em 01/01/2027, o show seguia fora da agenda da casa, sem aviso de cancelamento. Confirme com o Franz antes de ir.",
     "url": "https://www.pensanoevento.com.br/eventos/115382/banda-3afio-rock",
     "src": "Pensanoevento, agenda do Franz Cabaret (linkada pelo site do Franz). Preço não aparece na página",
     "ver": "confirmar",
@@ -1211,7 +1211,7 @@
     ],
     "added": "2026-12-21T12:00",
     "updated": "2026-12-23T08:13",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "delfino-146-arele-comadres-12-01",
@@ -1567,7 +1567,7 @@
       "alternativo"
     ],
     "added": "2026-12-21T12:00",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "updated": "2026-12-31T08:15"
   },
   {
@@ -1874,8 +1874,8 @@
     "updated": "2026-12-23T00:11",
     "free": false,
     "inteira": "R$ 60,00",
-    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "Assento individual. Taxa de 10% à parte. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "jazz-room-nova-orleans-24-01",
@@ -3066,8 +3066,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "dudu-fileti-balburdia-02-01",
@@ -3092,8 +3092,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "1º lote. No 2º lote, R$ 30,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote. No 2º lote, R$ 30,00. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "vintage-cult-balburdia-03-01",
@@ -3117,8 +3117,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "R$ 10,00",
-    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "1º lote. Taxa de R$ 2,50 à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "rolling-stones-a-folha-balburdia-06-01",
@@ -3580,8 +3580,8 @@
     "updated": "2026-12-29T07:04",
     "free": false,
     "inteira": "a partir de R$ 90,00",
-    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "3º lote: feminino R$ 90,00, masculino R$ 120,00. Taxa de 11% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "caio-luccas-espartano-surf-house-30-12",
@@ -3630,8 +3630,8 @@
     "updated": "2026-12-23T12:37",
     "free": false,
     "inteira": "a partir de R$ 56,00",
-    "pnote": "4º lote: feminino R$ 56,00, masculino R$ 88,00. Taxa de 12% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "4º lote: feminino R$ 56,00, masculino R$ 88,00. Taxa de 12% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "kamisa-10-virou-zueira-vilarejo-beach-30-12",
@@ -4612,7 +4612,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada livre, sem lista e sem ingresso. O consumo é pago na comanda. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "samba-diz-o-tom-calixto-o-araca-03-01",
@@ -4637,7 +4637,7 @@
     "free": false,
     "inteira": "R$ 25,00",
     "pnote": "Preço na porta depois das 20h. Antes disso, entrada grátis. Com nome na lista, R$ 20,00 depois das 20h; a lista fecha às 18h do dia. Antecipado R$ 15,00, com taxa de R$ 1,50 à parte. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "checado": "2027-01-01"
   },
   {
     "id": "cem-palavras-para-a-neve-cic-23-01",
@@ -4868,7 +4868,7 @@
     "free": false,
     "inteira": "R$ 60,00",
     "pnote": "Inteira do lote 1. Meia R$ 30,00 e solidário R$ 35,00 com 1 kg de alimento. Taxa de 12,5% à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "john-bull-jelusick-14-03",
@@ -5043,8 +5043,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "Ingresso feminino, 1º lote. Masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "Ingresso feminino, 1º lote. Masculino R$ 50,00. Taxa de 10% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "samba-madalena-garden-02-01",
@@ -5066,11 +5066,11 @@
       "pagode"
     ],
     "added": "2026-12-24T07:02",
-    "updated": "2026-12-24T07:02",
+    "updated": "2027-01-01T07:01",
     "free": false,
-    "inteira": "R$ 60,00",
-    "pnote": "Ingresso do 1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "inteira": "R$ 80,00",
+    "pnote": "3º lote. O 1º, de R$ 60,00, esgotou. Taxa de 10% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "quarteto-pe-de-cabra-tree-house-02-01",
@@ -5094,8 +5094,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "a partir de R$ 20,00",
-    "pnote": "1º lote. 2º lote R$ 35,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote. 2º lote R$ 35,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "nissin-oriente-deekapz-search-house-03-01",
@@ -5120,8 +5120,8 @@
     "updated": "2026-12-24T07:02",
     "free": false,
     "inteira": "R$ 90,00",
-    "pnote": "Feminino no 3º lote e masculino no 2º, mesmo valor. Taxa de 11% à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "Feminino no 3º lote e masculino no 2º, mesmo valor. Taxa de 11% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "entre-elas-bar-do-boni-06-01",
@@ -5677,8 +5677,8 @@
     "updated": "2026-12-27T07:03",
     "free": false,
     "inteira": "a partir de R$ 19,90",
-    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "1º lote: feminino R$ 19,90, masculino R$ 29,90. Taxa à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "judivan-galeria-lama-06-01",
@@ -5904,8 +5904,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "ed1000sons-casa-floresta-02-01",
@@ -5930,8 +5930,8 @@
     "updated": "2026-12-28T07:04",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Taxa de R$ 2,50 à parte. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "surto-coletivo-cranqz-desculpa-baixo-centro-16-01",
@@ -6034,7 +6034,7 @@
     "free": false,
     "inteira": "R$ 25,00",
     "pnote": "Lote promocional, único à venda. Taxa de R$ 3,13 à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30",
+    "checado": "2027-01-01",
     "compra": "2026-12-29"
   },
   {
@@ -6242,8 +6242,8 @@
     "updated": "2026-12-30T07:02",
     "free": false,
     "inteira": "R$ 15,00",
-    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "rock-n-groove-taberna-garten-03-01",
@@ -6268,8 +6268,8 @@
     "updated": "2026-12-30T07:02",
     "free": false,
     "inteira": "R$ 15,00",
-    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "Antecipado, 1º lote. Taxa de R$ 2,50 à parte. A casa cobra couvert a partir de R$ 20,00 na noite. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "luiz-meira-luiza-secreto-15-01",
@@ -6396,7 +6396,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "1º lote. Lotes seguintes a R$ 30,00 e R$ 40,00. Taxa a partir de R$ 2,50 à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "samba-da-vila-gui-damada-casa-floresta-03-01",
@@ -6419,8 +6419,8 @@
     "updated": "2026-12-30T07:02",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Taxa de R$ 2,50 à parte. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "Taxa de R$ 2,50 à parte. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "gus-duarte-casa-floresta-04-01",
@@ -6693,7 +6693,7 @@
     "free": false,
     "inteira": "a partir de R$ 280,00",
     "pnote": "Pista, inteira. Taxa de R$ 33,60 à parte. Há áreas VIP e premium mais caras. Os lotes mudam. Valor visto em 30/12/2026. Em 31/12/2026 a venda seguia aberta, mas a página de compra não mostrou o valor na leitura.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "nattan-p12-03-01",
@@ -6717,7 +6717,7 @@
     "free": false,
     "inteira": "a partir de R$ 180,00",
     "pnote": "Pista, inteira. Taxa de R$ 21,60 à parte. Há áreas VIP e premium mais caras. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "checado": "2027-01-01"
   },
   {
     "id": "simone-mendes-p12-06-01",
@@ -6961,8 +6961,8 @@
     "updated": "2026-12-30T21:51",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "natanzinho-barzin-02-01",
@@ -6986,8 +6986,8 @@
     "updated": "2026-12-30T21:51",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "igor-antonny-xande-passos-barzin-03-01",
@@ -7011,8 +7011,8 @@
     "updated": "2026-12-30T21:51",
     "free": false,
     "inteira": "a partir de R$ 30,00",
-    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 30/12/2026.",
-    "checado": "2026-12-30"
+    "pnote": "1º lote: feminino R$ 30,00, masculino R$ 50,00. Mesa na área interna R$ 300,00, com R$ 200,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "henrique-hames-bocaiuva-01-01",
@@ -7035,9 +7035,9 @@
     "updated": "2026-12-30T21:51",
     "free": false,
     "inteira": null,
-    "pnote": "A página de venda não mostra valor, só nome na lista. Pergunte à casa quanto custa a entrada. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
-    "compra": "2026-12-31"
+    "pnote": "A página de venda não mostra valor, só nome na lista. Pergunte à casa quanto custa a entrada. Visto em 01/01/2027.",
+    "checado": "2027-01-01",
+    "compra": "2027-01-01"
   },
   {
     "id": "andre-luis-bocaiuva-02-01",
@@ -7061,7 +7061,7 @@
     "free": false,
     "inteira": null,
     "pnote": "A página de venda não mostra valor, só nome na lista. Pergunte à casa quanto custa a entrada. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -7086,7 +7086,7 @@
     "free": false,
     "inteira": null,
     "pnote": "A página de venda não mostra valor, só nome na lista. Pergunte à casa quanto custa a entrada. Visto em 30/12/2026.",
-    "checado": "2026-12-30",
+    "checado": "2027-01-01",
     "compra": "2026-12-30"
   },
   {
@@ -7110,8 +7110,8 @@
     "updated": "2026-12-30T21:51",
     "free": false,
     "inteira": "R$ 40,00",
-    "pnote": "2º lote promocional. Os anteriores esgotaram. Taxa à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "2º lote promocional. Os anteriores esgotaram. Taxa à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "pagode-dos-amigos-pagode-dende-09-01",
@@ -7160,7 +7160,7 @@
     "free": false,
     "inteira": null,
     "pnote": "A página de venda não mostra valor, só nome na lista. Pergunte à casa quanto custa a entrada. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -7781,7 +7781,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "bloco-do-uni-mc-ig-07-02",
@@ -7806,7 +7806,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "bloco-pop-gay-luisa-sonza-08-02",
@@ -7831,7 +7831,7 @@
     "free": true,
     "inteira": null,
     "pnote": "Entrada gratuita.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "wagner-kuroiwa-tudo-e-sagrado-veras",
@@ -7934,7 +7934,7 @@
     "free": false,
     "inteira": null,
     "pnote": "Ingressos esgotados na página de venda, que não mostra mais o valor. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31",
     "esgotado": true
   },
@@ -7957,11 +7957,11 @@
       "sertanejo"
     ],
     "added": "2026-12-31T07:03",
-    "updated": "2026-12-31T07:03",
+    "updated": "2027-01-01T07:01",
     "free": false,
-    "inteira": "R$ 60,00",
-    "pnote": "3º lote, com um ingresso restante na leitura. Os anteriores esgotaram. Mesa para quatro R$ 800,00, com R$ 640,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "inteira": "R$ 70,00",
+    "pnote": "4º lote, com sete ingressos restantes na leitura. Os anteriores esgotaram. Mesa para quatro R$ 800,00, com R$ 640,00 de consumação. Taxa de 12% à parte. Os lotes mudam. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "reveillon-seu-antonio-rodrigo-real-31-12",
@@ -8114,7 +8114,7 @@
     "free": false,
     "inteira": null,
     "pnote": "A página ainda não mostra ingressos nem valor. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -8291,7 +8291,7 @@
     "free": false,
     "inteira": "R$ 20,00",
     "pnote": "Promocional, com um chope ou uma água. Na casa, R$ 30,00 antes da meia-noite e R$ 40,00 depois. Taxa de R$ 3,99 à parte no Sympla. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "checado": "2027-01-01"
   },
   {
     "id": "banda-edmilsons-ceu-de-floripa-03-01",
@@ -8316,8 +8316,8 @@
     "updated": "2026-12-31T08:15",
     "free": false,
     "inteira": "R$ 20,00",
-    "pnote": "Lote promocional, com dez ingressos restantes na leitura. Taxa de R$ 2,50 à parte. Visto em 31/12/2026.",
-    "checado": "2026-12-31"
+    "pnote": "Lote promocional, com nove ingressos restantes na leitura. Taxa de R$ 2,50 à parte. Visto em 01/01/2027.",
+    "checado": "2027-01-01"
   },
   {
     "id": "filhas-de-eva-ensaio-aberto-12-01",
@@ -8701,7 +8701,7 @@
     "free": false,
     "inteira": null,
     "pnote": "Valor não informado na programação. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -8727,7 +8727,7 @@
     "free": false,
     "inteira": null,
     "pnote": "Valor não informado na programação. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -8753,7 +8753,7 @@
     "free": false,
     "inteira": null,
     "pnote": "Valor não informado na programação. Visto em 31/12/2026.",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "compra": "2026-12-31"
   },
   {
@@ -8905,7 +8905,7 @@
     ],
     "added": "2026-12-31T16:49",
     "updated": "2026-12-31T16:49",
-    "checado": "2026-12-31",
+    "checado": "2027-01-01",
     "free": false,
     "inteira": "R$ 25,00",
     "pnote": "1º lote. Promocional R$ 20,00. Os lotes mudam. Visto em 31/12/2026."
@@ -9240,5 +9240,57 @@
     "free": false,
     "inteira": "R$ 180,00",
     "pnote": "Pista. Meia R$ 90,00, ou R$ 95,00 com 1 kg de alimento. Taxa de 15% à parte. Os lotes mudam. Visto em 31/12/2026."
+  },
+  {
+    "id": "filipe-ret-na-ilha-03-01",
+    "name": "Filipe Ret, no Na Ilha Réveillon",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "A partir das 17h. A página não informa a hora do show",
+    "venue": "Parque Náutico Walter Lange",
+    "area": "Centro",
+    "why": "O rapper carioca canta em fim de tarde de frente para a Ponte Hercílio Luz, com Calebe e DJ Tutu.",
+    "url": "https://www.ingresse.com/na-ilha-reveillon-2027-dia-03-01/",
+    "src": "Ingresse (venda de ingressos)",
+    "base": 3,
+    "tags": [
+      "rap",
+      "brasileira"
+    ],
+    "inteira": null,
+    "pnote": "Ingressos esgotados na página de venda, que não mostra mais o valor. Visto em 01/01/2027.",
+    "compra": "2027-01-01",
+    "esgotado": true,
+    "cat": "Show",
+    "ver": "imprensa",
+    "added": "2027-01-01T07:01",
+    "updated": "2027-01-01T07:01",
+    "free": false,
+    "checado": "2027-01-01"
+  },
+  {
+    "id": "naquela-mesa-sazon-nidus-02-01",
+    "name": "Naquela Mesa, na Sazón de Verão",
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "time": "17h às 3h. A página não informa a hora do show. 18+",
+    "venue": "Nidus",
+    "area": "Rio Tavares",
+    "why": "O Naquela Mesa toca ao vivo na primeira Sazón do ano, com os DJs Pablito, Guile e Sócrates, pintura ao vivo e feirinha de expositores a partir das 17h.",
+    "url": "https://www.pensanoevento.com.br/eventos/116116",
+    "src": "Pensa no Evento (plataforma de venda)",
+    "base": 2,
+    "tags": [
+      "bar",
+      "banda local"
+    ],
+    "inteira": "R$ 60,00",
+    "pnote": "3º lote, único à venda. Taxa de R$ 7,20 à parte. A venda pela internet fecha às 17h do dia. Visto em 01/01/2027.",
+    "cat": "Show",
+    "ver": "imprensa",
+    "added": "2027-01-01T07:01",
+    "updated": "2027-01-01T07:01",
+    "free": false,
+    "checado": "2027-01-01"
   }
 ]
