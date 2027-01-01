@@ -8882,7 +8882,6 @@
     "free": false,
     "inteira": null,
     "pnote": "A notícia não informa se há cobrança. Visto em 31/12/2026.",
-    "ilu": "brava",
     "compra": "2026-12-31"
   },
   {
@@ -8958,8 +8957,7 @@
     "checado": "2026-12-31",
     "free": false,
     "inteira": "R$ 100,00",
-    "pnote": "Meia social a partir de R$ 50,00, já no 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026.",
-    "ilu": "comedy"
+    "pnote": "Meia social a partir de R$ 50,00, já no 2º lote. Taxa de 10% à parte. Os lotes mudam. Visto em 31/12/2026."
   },
   {
     "id": "eichem-deraiz-13-01",
@@ -9035,8 +9033,7 @@
     "checado": "2026-12-31",
     "free": false,
     "inteira": "R$ 25,00",
-    "pnote": "Pré-venda. Na porta, R$ 30,00. Visto em 31/12/2026.",
-    "ilu": "underground"
+    "pnote": "Pré-venda. Na porta, R$ 30,00. Visto em 31/12/2026."
   },
   {
     "id": "britniks-cure-smiths-celula-15-01",
