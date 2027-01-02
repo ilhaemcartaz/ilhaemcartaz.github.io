@@ -24,7 +24,7 @@
     "situacao": "ativa",
     "desde": "2026-12-22",
     "visita": "2026-12-31",
-    "nota": "Abre no navegador. Em 24/12/2026 foi lida só a página inicial, sem evento novo; falta ler a Agenda Cultural. Em 30/12/2026 o endereço secarte.ufsc.br/events deu página não encontrada; procurar o da agenda a partir da página inicial. Em 31/12/2026 foi lida a página inicial, sem evento novo."
+    "nota": "Abre no navegador. Em 24/12/2026 foi lida só a página inicial, sem evento novo; falta ler a Agenda Cultural. Em 30/12/2026 o endereço secarte.ufsc.br/events deu página não encontrada; procurar o da agenda a partir da página inicial. Em 31/12/2026 foi lida a página inicial, sem evento novo. Em 02/01/2027 foi aberta só a página da mostra Entre o Corpo e o Traço."
   },
   {
     "nome": "Sesc SC",
@@ -41,8 +41,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-30",
-    "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve. Em 28/12/2026 a capa destacava Djavan em 21 de março."
+    "visita": "2027-01-02",
+    "nota": "Evento anual. Em 26/12/2026 a página inicial trazia 19 a 21 de março de 2027 e 20 bairros, com a programação em breve. Em 28/12/2026 a capa destacava Djavan em 21 de março. Em 02/01/2027 a capa seguia com Djavan em 21 de março, só na imagem do topo; ainda sem horários."
   },
   {
     "nome": "Guia Floripa, teatro e espetáculos",
@@ -59,8 +59,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2026-12-31",
-    "nota": "Abre no navegador, em 4 páginas (?paged=2). Em 25 e em 26/12/2026 foi lida só a página 1. Mistura festas e réveillons. Em 31/12/2026 foi lida a página 1 de 5: levou ao Réveillon Outside e a Léo Foguete (02/01)."
+    "visita": "2027-01-02",
+    "nota": "Abre no navegador, em 4 páginas (?paged=2). Em 25 e em 26/12/2026 foi lida só a página 1. Mistura festas e réveillons. Em 31/12/2026 foi lida a página 1 de 5: levou ao Réveillon Outside e a Léo Foguete (02/01). Em 02/01/2027 foi lida a página 1, com shows até 06/01, todos na agenda."
   },
   {
     "nome": "Guia Floripa, exposições",
@@ -86,8 +86,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2027-01-01",
-    "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura."
+    "visita": "2027-01-02",
+    "nota": "Endereço confirmado em 24/12/2026. Agenda completa da casa, com horário e preço no navegador. Ler em toda varredura. Em 02/01/2027 a casa listava 11 shows até 14/03, todos na agenda."
   },
   {
     "nome": "Sympla, Florianópolis",
@@ -95,8 +95,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-22",
-    "visita": "2027-01-01",
-    "nota": "As páginas bileto.sympla.com.br só carregam em navegador. Categoria teatro lida em 23/12/2026: só humor e stand-up. Em 31/12/2026 a categoria Música e balada foi lida inteira, com 48 eventos: entrou Rebobina. O resto é festa com DJ. Em 01/01/2027 a lista da cidade foi lida: falta abrir a Feijoada de Carnaval do Lira (06/02, sympla.com.br/evento/feijoada-de-carnaval-do-lira/3688864)."
+    "visita": "2027-01-02",
+    "nota": "As páginas bileto.sympla.com.br só carregam em navegador. Categoria teatro lida em 23/12/2026: só humor e stand-up. Em 31/12/2026 a categoria Música e balada foi lida inteira, com 48 eventos: entrou Rebobina. O resto é festa com DJ. Em 01/01/2027 a lista da cidade foi lida: falta abrir a Feijoada de Carnaval do Lira (06/02, sympla.com.br/evento/feijoada-de-carnaval-do-lira/3688864). Em 02/01/2027 a seção de música e balada trazia 35 eventos: entraram Kary Sanchez (09/01) e o Baile de Verão no Candeeiro (15/01)."
   },
   {
     "nome": "Blueticket",
@@ -212,17 +212,17 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2027-01-01",
-    "nota": "O conteúdo só carrega em navegador. O valor aparece em Comprar ingresso; em 31/12/2026 a página de compra do P12 não carregou os valores. Em 01/01/2027 trouxe Filipe Ret (03/01). Na página de compra do P12, os valores ficam dentro dos setores fechados: clicar em PISTA."
+    "visita": "2027-01-02",
+    "nota": "O conteúdo só carrega em navegador. O valor aparece em Comprar ingresso; em 31/12/2026 a página de compra do P12 não carregou os valores. Em 01/01/2027 trouxe Filipe Ret (03/01). Na página de compra do P12, os valores ficam dentro dos setores fechados: clicar em PISTA. Em 02/01/2027 a página de compra abriu e mostrou os valores por setor, clicando em cada um."
   },
   {
     "nome": "Arena Opus",
     "url": "https://www.arenaopus.com/",
     "tipo": "oficial",
-    "situacao": "ativa",
+    "situacao": "pausada",
     "desde": "2026-12-23",
     "visita": "2026-12-24",
-    "nota": "Agenda completa da casa em São José, com link do vendedor de cada show. Só atração de destaque. Em 31/12/2026 o endereço não respondeu. A agenda da casa foi vista pela Uhuu. Em 01/01/2027 não abriu de novo, na segunda rodada seguida."
+    "nota": "Agenda completa da casa em São José, com link do vendedor de cada show. Só atração de destaque. Em 31/12/2026 o endereço não respondeu. A agenda da casa foi vista pela Uhuu. Em 01/01/2027 não abriu de novo, na segunda rodada seguida. Em 02/01/2027 não abriu, na terceira rodada seguida: pausada. Ver a agenda da casa pela Uhuu e testar uma vez por mês."
   },
   {
     "nome": "Jazzinn Gastrobar",
@@ -284,8 +284,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2026-12-30",
-    "nota": "Teatro. Produtora de Florianópolis que traz peças e humor ao CIC e ao Pedro Ivo. A página de cada peça traz release, duração e classificação. Em 30/12/2026, sem peça nova; confirmou data, horário e local de Fábio Rabin, Marco Luque e Othon Bastos."
+    "visita": "2027-01-02",
+    "nota": "Teatro. Produtora de Florianópolis que traz peças e humor ao CIC e ao Pedro Ivo. A página de cada peça traz release, duração e classificação. Em 30/12/2026, sem peça nova; confirmou data, horário e local de Fábio Rabin, Marco Luque e Othon Bastos. Em 02/01/2027 confirmou Fábio Rabin (17/01), Marco Luque (24/01) e Othon Bastos (30 e 31/01), já na agenda."
   },
   {
     "nome": "CIC, calendário mensal",
@@ -293,8 +293,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2027-01-01",
-    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 30/12/2026, janeiro trazia Marco Luque (24/01) e as exposições já cadastradas. Fevereiro em diante lido em 24/12. Em 31/12/2026, fevereiro trazia Tom na Fazenda e Ballet de Kiev, já na lista, e março só exposição. Em 01/01/2027 janeiro não trazia evento novo."
+    "visita": "2027-01-02",
+    "nota": "Teatro. Inclui o Teatro Ademir Rosa. ?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido: para ver janeiro, pedir fevereiro. Em 30/12/2026, janeiro trazia Marco Luque (24/01) e as exposições já cadastradas. Fevereiro em diante lido em 24/12. Em 31/12/2026, fevereiro trazia Tom na Fazenda e Ballet de Kiev, já na lista, e março só exposição. Em 01/01/2027 janeiro não trazia evento novo. Em 02/01/2027 o calendário de janeiro só trazia exposições, já na agenda."
   },
   {
     "nome": "TAC, calendário mensal",
@@ -383,8 +383,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2027-01-01",
-    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir. Em 31/12/2026 a lista ia só até 03/01: para as datas seguintes, abrir a página de cada casa. Em 01/01/2027 foi lida até 16/01: rendeu a Sazón de Verão, no Nidus."
+    "visita": "2027-01-02",
+    "nota": "A lista mais completa: ler em toda rodada, no navegador, rolando até o fim. Mostra data, hora e casa. Ignorar restaurantes, clubes, festas só com DJ, stand-up, yoga e réveillons sem atração anunciada. Serve para achar casas novas. Em 28/12/2026 apareceu a Casa Floresta, no Rio Tavares: as páginas de Naquela Mesa, Banda Kush, Banda Navala e Piu Abreu traziam o texto da festa de abertura, de 01/01, e ficaram de fora até a casa corrigir. Em 31/12/2026 a lista ia só até 03/01: para as datas seguintes, abrir a página de cada casa. Em 01/01/2027 foi lida até 16/01: rendeu a Sazón de Verão, no Nidus. Em 02/01/2027 foi lida até o fim, com 816 itens até setembro: bastou uma página para comparar todas as datas. Rendeu o Boteco Quintino. Ficaram de fora, por só trazerem nome genérico ou DJ, No Class, The Roof, Floripa Mall, Mister Chopp e Bar do Espartano. Faltaram nela quatro noites da Casa Floresta (03 a 06/01), com a página do evento ainda no ar."
   },
   {
     "nome": "Balbúrdia Cervejeira (Pensa no Evento)",
@@ -491,8 +491,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-23",
-    "visita": "2027-01-01",
-    "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir. Em 27/12/2026 a leitura simples mostrou o resumo da noite, com data e abertura, sem preço. Em 01/01/2027 o navegador abriu as noites de 02 e 03/01."
+    "visita": "2027-01-02",
+    "nota": "Forró, choro aos sábados e samba aos domingos. O sitemap.xml lista todas as noites; preços só aparecem em navegador. Em 26/12/2026 recusou o navegador (verificação de segurança); não insistir. Em 27/12/2026 a leitura simples mostrou o resumo da noite, com data e abertura, sem preço. Em 01/01/2027 o navegador abriu as noites de 02 e 03/01. Em 02/01/2027 janeiro tinha só dois eventos marcados, já na agenda."
   },
   {
     "nome": "Minha Entrada",
@@ -527,8 +527,8 @@
     "tipo": "agregador",
     "situacao": "ativa",
     "desde": "2026-12-26",
-    "visita": "2027-01-01",
-    "nota": "Reúne eventos de bilheterias e produtoras por data, casa e bairro. A página do evento traz data, hora, endereço, preço e o texto da produção. Útil para eventos da Shotgun, que recusa o navegador. Mistura festas, trilhas e yoga: filtrar. Em 31/12/2026 janeiro foi lido dia a dia em /calendar/2027/01/DD: entraram 3 shows. Muito bom para os dias fracos."
+    "visita": "2027-01-02",
+    "nota": "Reúne eventos de bilheterias e produtoras por data, casa e bairro. A página do evento traz data, hora, endereço, preço e o texto da produção. Útil para eventos da Shotgun, que recusa o navegador. Mistura festas, trilhas e yoga: filtrar. Em 31/12/2026 janeiro foi lido dia a dia em /calendar/2027/01/DD: entraram 3 shows. Muito bom para os dias fracos. Em 02/01/2027 foram lidos os dias 2, 4, 5, 11 e 13/01, sem show novo; serviu para conferir dois eventos da Shotgun."
   },
   {
     "nome": "Teatro Pedro Ivo, agenda",
@@ -536,8 +536,8 @@
     "tipo": "oficial",
     "situacao": "ativa",
     "desde": "2026-12-27",
-    "visita": "2027-01-01",
-    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda. Em 31/12/2026 o calendário de janeiro trazia Moscovis (9 e 10), Fábio Rabin (17) e Dra. Rosângela (23), com os mesmos horários da venda. Em 01/01/2027 janeiro trazia os mesmos três espetáculos."
+    "visita": "2027-01-02",
+    "nota": "Teatro. Publica a agenda da semana do teatro, com data, horário e sinopse, e um calendário mensal (?iccaldate=AAAA-M-1 mostra o mês anterior ao pedido). Em 27/12/2026 a última agenda era a de 14 a 20/12 e janeiro de 2027 estava vazio no calendário, mesmo com peças já à venda. Em 31/12/2026 o calendário de janeiro trazia Moscovis (9 e 10), Fábio Rabin (17) e Dra. Rosângela (23), com os mesmos horários da venda. Em 01/01/2027 janeiro trazia os mesmos três espetáculos. Em 02/01/2027, calendário de janeiro lido; a agenda da semana ainda era a de 14 a 20/12."
   },
   {
     "nome": "Teatro Ademir Rosa (CIC), agenda",
@@ -563,8 +563,8 @@
     "tipo": "venda",
     "situacao": "ativa",
     "desde": "2026-12-29",
-    "visita": "2026-12-29",
-    "nota": "Teatro. Sala de 384 lugares nos Ingleses, com os concertos Candlelight. Em 29/12/2026 havia dez programas até outubro de 2027. Falta abrir: Queen e ABBA (22/01), Disney (23/01), Senhor dos Anéis e Clássicos do Rock (29/01), Linkin Park e Mozart e Beethoven (26/02), Hans Zimmer e Michael Jackson (27/02). Em 31/12/2026 foram abertos Queen e ABBA, Clássicos do Rock e Senhor dos Anéis, sem horário na página: abrir Comprar ingressos. Os demais seguem por abrir."
+    "visita": "2027-01-02",
+    "nota": "Teatro. Sala de 384 lugares nos Ingleses, com os concertos Candlelight. Em 29/12/2026 havia dez programas até outubro de 2027. Falta abrir: Queen e ABBA (22/01), Disney (23/01), Senhor dos Anéis e Clássicos do Rock (29/01), Linkin Park e Mozart e Beethoven (26/02), Hans Zimmer e Michael Jackson (27/02). Em 31/12/2026 foram abertos Queen e ABBA, Clássicos do Rock e Senhor dos Anéis, sem horário na página: abrir Comprar ingressos. Os demais seguem por abrir. Em 02/01/2027 havia dez programas Candlelight, de janeiro a outubro."
   },
   {
     "nome": "Casa Floresta (Pensa no Evento)",
@@ -662,8 +662,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2027-01-01",
-    "nota": "Sul da ilha: Campeche, Armação, Pântano do Sul, Ribeirão, Rio Tavares. Várias notícias de shows por semana. Em 31/12/2026 as duas primeiras páginas foram lidas: entrou o Réveillon na Tapera."
+    "visita": "2027-01-02",
+    "nota": "Sul da ilha: Campeche, Armação, Pântano do Sul, Ribeirão, Rio Tavares. Várias notícias de shows por semana. Em 31/12/2026 as duas primeiras páginas foram lidas: entrou o Réveillon na Tapera. Em 02/01/2027, primeira página lida, com notícias só até o Réveillon. Cita bares com samba no Carianos (Vô Dilóca e Ki Momento Assados): procurar a agenda deles."
   },
   {
     "nome": "Correio SC, programação do Carnaval 2027",
@@ -671,8 +671,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-31",
-    "nota": "Carnaval: Volta à Praça, Berbigão, arenas. Voltar para ver os horários dos shows, ainda não divulgados em 30/12/2026. Em 31/12/2026 os horários seguiam sem divulgação."
+    "visita": "2027-01-02",
+    "nota": "Carnaval: Volta à Praça, Berbigão, arenas. Voltar para ver os horários dos shows, ainda não divulgados em 30/12/2026. Em 31/12/2026 os horários seguiam sem divulgação. Em 02/01/2027, ainda sem os horários dos shows."
   },
   {
     "nome": "Jornal Trindade",
@@ -680,8 +680,8 @@
     "tipo": "imprensa",
     "situacao": "ativa",
     "desde": "2026-12-30",
-    "visita": "2026-12-30",
-    "nota": "Centro e Trindade. Traz a ordem dos desfiles do Carnaval 2027."
+    "visita": "2027-01-02",
+    "nota": "Centro e Trindade. Traz a ordem dos desfiles do Carnaval 2027. Em 02/01/2027, sem novidade de horário."
   },
   {
     "nome": "P12 Jurerê, agenda oficial",
@@ -727,5 +727,14 @@
     "desde": "2027-01-01",
     "visita": "2027-01-01",
     "nota": "Em inglês. Guia do mês, dia a dia, com shows, pré-carnaval e festas de rua, e link da fonte de cada um. Em 01/01/2027 tudo já estava na agenda. Cada mês tem uma página: procurar a do mês seguinte em riotimesonline.com/tag/florianopolis/."
+  },
+  {
+    "nome": "Boteco Quintino (Pensa no Evento)",
+    "url": "https://www.pensanoevento.com.br/locais/380/boteco-quintino",
+    "tipo": "venda",
+    "situacao": "ativa",
+    "desde": "2027-01-02",
+    "visita": "2027-01-02",
+    "nota": "Centro. Pagode ao vivo às sextas e aos sábados, das 23h às 5h, com atração no texto da página de cada noite. Não mostra valor, só nome na lista. Em 02/01/2027 havia noites até 30/01: entraram 02, 08 e 09/01; falta abrir 03/01 e as de 15/01 em diante."
   }
 ]
